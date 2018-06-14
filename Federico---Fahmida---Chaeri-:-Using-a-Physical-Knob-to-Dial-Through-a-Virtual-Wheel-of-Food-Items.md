@@ -9,9 +9,9 @@ This tutorial will take you through connecting two servo motors to a [Servo Hat]
 What we set out to do was to see if we could control two servo motors using the Servo Hat (attached to a Raspberry Pi) to send information to Unity via Spacebrew, so that a physical object could control a virtual output. Once we were able to get the servo motor readings on the Raspberry Pi, we were able to control one servo motor digitally by moving the other servo motor manually. That was super cool. We were then inspired to think about how both servo motors could play a role for a virtual experience. What we decided to do, and what this tutorial will walk through, is to use one servo motor (which will function as a physical knob) to influence the movement of the second servo motor (which will function as an indicator) to dial through a series of virtual items (scrumptious meals). 
 
 ## Hardware Needed
-1. 2 servo motors (https://www.adafruit.com/product/1450)
+1. [2 servo motors](https://www.adafruit.com/product/1450) 
 2. Raspberry Pi 3 Model B+ 
-3. 5v 2A Power Plug (https://www.adafruit.com/product/276)
+3. [5v 2A Power Plug](https://www.adafruit.com/product/276)
 4. Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi
 5. [MCP3008](https://www.adafruit.com/product/856) - Analog to Digital Converter for Raspberry Pi 
 
