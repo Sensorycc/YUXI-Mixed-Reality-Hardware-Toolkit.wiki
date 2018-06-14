@@ -1,14 +1,14 @@
 This tutorial will walk through setting up a simple mixed reality game using a motorized slide pot connected to Spacebrew. The motorized slide pot will be controlled through a second Raspberry Pi with a 10k potentiometer but the Spacebrew interface can be used as a replacement
 
 Items needed:
--1x Raspberry Pi
--1x Motorized Slide Pot
--1x Motor HAT
--1x MCP3008 ADC
--1x Additional Raspberry Pi (optional)
--1x Additional MCP3008 ADC (optional)
--1x 10k pot (optional)
--1x Pi Cobbler Plus Breakout Cable
+- 1x Raspberry Pi
+- 1x Motorized Slide Pot
+- 1x Motor HAT
+- 1x MCP3008 ADC
+- 1x Additional Raspberry Pi (optional)
+- 1x Additional MCP3008 ADC (optional)
+- 1x 10k pot (optional)
+- 1x Pi Cobbler Plus Breakout Cable
  
 
 ## Setting up slide pot as subscriber
