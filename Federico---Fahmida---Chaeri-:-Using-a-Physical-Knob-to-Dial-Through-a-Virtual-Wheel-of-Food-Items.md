@@ -4,4 +4,9 @@
 [normal speak name: Dialing through a virtual wheel of food items using a physical knob]
 
 
-This tutorial will take you through connecting two servo motors to a [Servo Hat](https://www.adafruit.com/product/2327) that sends information via Spacebrew to Unity. What we set out to do was to see if we could control two servo motors using the Servo Hat attached to a Raspberry Pi to send information to Unity via Spacebrew, so that a physical object could control a virtual output. We were able to control one servo motor digitally by moving the other servo motor manually. That inspired us to think about how one servo motor could act as a knob and the other as an indicator to the user in terms of which item they are dialing through virtually. 
+This tutorial will take you through connecting two servo motors to a [Servo Hat](https://www.adafruit.com/product/2327)that sends information via Spacebrew to Unity. 
+
+What we set out to do was to see if we could control two servo motors using the Servo Hat (attached to a Raspberry Pi) to send information to Unity via Spacebrew, so that a physical object could control a virtual output. Once we were able to get the servo motor readings on the Raspberry Pi, we were able to control one servo motor digitally by moving the other servo motor manually. That was super cool. We were then inspired to think about how both servo motors could play a role for a virtual experience. What we decided to do, and what this tutorial will walk through, is to use one servo motor (which will function as a physical knob) to influence the movement of the second servo motor (which will function as an indicator) to dial through a series of virtual items (scrumptious meals). 
+
+## Hardware Needed
+## Software Needed 
