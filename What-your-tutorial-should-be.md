@@ -8,7 +8,7 @@ _Your tutorial should explain clearly how to make your project and get people ex
 Each gif should be exactly 1080px x 1080px 
 additional images, gifs, video or other media are up to you.
   
-### Examples tutorials
+### Example tutorials
 These examples from the Spacebrew page show the level of detail and tone we are looking for from these tutorials:
 1. http://docs.spacebrew.cc/tutorials/2012/11/21/connecting-a-sparkfun-kit-to-spacebrew
 1. http://docs.spacebrew.cc/tutorials/2013/2/6/power-switch-tail-contorl-any-ac-electrical-device-remotely-via-spacebrew
