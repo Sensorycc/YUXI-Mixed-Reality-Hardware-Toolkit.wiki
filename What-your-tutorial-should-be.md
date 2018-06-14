@@ -1,4 +1,4 @@
-### What
+## What
 Each group is writing a tutorial that will clearly explain how to make your project and get people excited about doing it themselves.
 
 
