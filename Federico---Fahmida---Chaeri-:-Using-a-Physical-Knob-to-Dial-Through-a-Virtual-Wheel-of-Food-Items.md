@@ -13,5 +13,6 @@ What we set out to do was to see if we could control two servo motors using the 
 2. Raspberry Pi 3 Model B+ 
 3. 5v 2A Power Plug (https://www.adafruit.com/product/276)
 4. Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi
+5. [MCP3008](https://www.adafruit.com/product/856) - Analog to Digital Converter for Raspberry Pi 
 
 ## Software Needed 
