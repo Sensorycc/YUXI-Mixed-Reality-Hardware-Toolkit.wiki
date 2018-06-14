@@ -2,7 +2,7 @@ Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
 
 Introduction:
 
-[Useful tips and tricks](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tips-and-tricks)
+[Tutorial Requests](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-Requests)
 
 Tutorials: Each group should make their tutorial on their own wiki page
   What your tutorial should be
