@@ -11,7 +11,7 @@ Each group should make their tutorial on their own wiki page
   What your tutorial should be
 
 * [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
-* [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-2)
+* [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
 * [Fahmida & Federico](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-3)
 * [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
 * [Rina & Jing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-5)
