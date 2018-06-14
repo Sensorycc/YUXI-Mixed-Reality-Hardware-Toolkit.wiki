@@ -25,5 +25,21 @@ What we set out to do was to see if we could control two servo motors using the 
 Here's what ours looked like.
 ![](https://ibb.co/gC3d0J)
 
-### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi
+### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi. 
+
+### Step 3: Now connect two servo motors to the Servo Hat & Raspberry Pi. 
+
+### Step 4: Getting the readings from the servo motors in Raspberry Pi using an ADC  
+
+### Step 5: Controlling one servo motor digitally by moving the other servo motor manually 
+
+### Step 6: Sending the servo motor data to Spacebrew
+
+### Step 7: Unity -finding the 3d models using Google Poly
+
+### Step 8: Spatially organizing all the elements so it looks like dial 
+
+### Step 9: Code & Unity..and things 
+ 
+ 
  
