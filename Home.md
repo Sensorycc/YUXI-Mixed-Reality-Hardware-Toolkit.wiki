@@ -7,12 +7,12 @@ Introduction:
 Tutorials: Each group should make their tutorial on their own wiki page
 
 * [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
-* Alex & Mantas
-* Fahmida & Federico
-* Shalin & Abhishek
-* Rina & Jing
-* Surojit & Alex
-* Micol & Julius
-* Juliana & Sareena
-* Anna & Ruben
-* Sindhu & Sami
+* [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-2)
+* [Fahmida & Federico](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-3)
+* [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
+* [Rina & Jing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-5)
+* [Surojit & Alex](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
+* [Micol & Julius](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-7)
+* [Juliana & Sareena](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-8)
+* [Anna & Ruben](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-9)
+* [Sindhu & Sami](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-10)
