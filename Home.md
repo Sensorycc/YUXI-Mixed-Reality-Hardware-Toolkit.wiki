@@ -15,7 +15,7 @@ Each group should make their tutorial on their own wiki page
 * [Fahmida & Federico](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-3)
 * [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
 * [Rina & Jing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-5)
-* [Surojit & Alex](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
+* [Surojit & Axel](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
 * [Micol & Julius](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-7)
 * [Juliana & Sareena](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-8)
 * [Anna & Ruben](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-9)
