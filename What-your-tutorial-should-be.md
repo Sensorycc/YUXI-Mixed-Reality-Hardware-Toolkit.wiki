@@ -3,7 +3,7 @@ Each group is writing a tutorial that will clearly explain how to make your proj
 
 
 ### How
-Your tutorial should include anything someone would need to build your project including:
+Your tutorial will be a github wiki page and should include anything someone would need to build your project including: 
 * Step by step instructions
 * Code snippets
 * System Diagram of your project
@@ -16,7 +16,8 @@ Each project documentation needs at least 3 gifs. Each gif should be exactly 108
 * Hero gif explaining the project.
 
 additional images, gifs, video or other media are up to you.
-  
+
+notes on how to edit a 
 ### Examples
 These examples from the Spacebrew page show the level of detail and tone we are looking for from these tutorials:
 1. http://docs.spacebrew.cc/tutorials/2012/11/21/connecting-a-sparkfun-kit-to-spacebrew
