@@ -6,6 +6,13 @@ Introduction:
 
 Tutorials:
 
-Team A: Raunaq & Varenya _Power Relay _
-Team B: Alex & Mantas _Slide Pot - Motorized _
-Team C: Fahmida & Federico Project 5
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
