@@ -5,6 +5,7 @@ Introduction:
 [Useful tips and tricks](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tips-and-tricks)
 
 Tutorials: Each group should make their tutorial on their own wiki page
+  What your tutorial should be
 
 * [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
 * [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-2)
