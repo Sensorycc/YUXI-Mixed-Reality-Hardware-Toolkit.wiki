@@ -9,6 +9,7 @@ Your tutorial should include anything someone would need to build your project i
 * System Diagram of your project
 * Unity assets needs
 * Diagram or photos of your wiring and circuit
+
 Each project documentation needs at least 3 gifs. Each gif should be exactly 1080px x 1080px
 * gif showing physical interaction with the RPI
 * gif showing vistual interaction with Unity
