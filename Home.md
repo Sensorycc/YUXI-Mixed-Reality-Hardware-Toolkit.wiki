@@ -6,7 +6,7 @@ Introduction:
 
 Tutorials: Each group should make their tutorial on their own wiki page
 
-* [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Raunaq-&-Varenya)
+* [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
 * Alex & Mantas
 * Fahmida & Federico
 * Shalin & Abhishek
