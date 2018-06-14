@@ -4,8 +4,15 @@ Introduction:
 
 
 
-Tutorials:
+Tutorials: Each group should make their tutorial on their own wiki page
 
-* james
-* josh 
-* 
+* Raunaq & Varenya
+* Alex & Mantas
+* Fahmida & Federico
+* Shalin & Abhishek
+* Rina & Jing
+* Surojit & Alex
+* Micol & Julius
+* Juliana & Sareena
+* Anna & Ruben
+* Sindhu & Sami
