@@ -1,7 +1,7 @@
 
 ## Project Description
 [technical name: Connecting a servo hat with two servo motors to Unity via Spacebrew] 
-[normal speak name: Dialing through a virtual wheel of food items using a physical knob]
+[normal speak name: Using a Physical Knob to Dial Through a Virtual Wheel of Food Items]
 
 
 This tutorial will take you through connecting two servo motors to a [Servo Hat](https://www.adafruit.com/product/2327)that sends information via Spacebrew to Unity. 
