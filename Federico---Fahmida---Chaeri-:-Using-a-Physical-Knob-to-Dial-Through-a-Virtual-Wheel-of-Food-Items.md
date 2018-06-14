@@ -23,7 +23,7 @@ What we set out to do was to see if we could control two servo motors using the 
 
 ### Step 1: Make a diagram
 Here's what ours looked like.
-![](https://ibb.co/gC3d0J)
+
 
 ### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi. 
 
