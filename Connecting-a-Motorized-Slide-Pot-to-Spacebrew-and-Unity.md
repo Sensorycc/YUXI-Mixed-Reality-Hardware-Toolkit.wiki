@@ -4,12 +4,16 @@ Items needed:
 - 1x Raspberry Pi
 - 1x Motorized Slide Pot
 - 1x Motor HAT
-- 1x MCP3008 ADC
+- 1x MCP3008 ADC (or see below for components to create an ADC circuit)
 - 1x Additional Raspberry Pi (optional)
 - 1x Additional MCP3008 ADC (optional)
 - 1x 10k pot (optional)
-- 1x Pi Cobbler Plus Breakout Cable
- 
+- 1x Pi Cobbler Plus Breakout Cable (optional)
+
+If you do not to have an MCP3008 or decide to build your own ADC circuit, you will also need:
+- 1x 100nf capacitor
+- 2x 100k ohm resistors
+
 
 ## Setting up slide pot as subscriber
 The slide pot will subscribe to a Spacebrew publisher and be controlled externally by the values sent through Spacebrew.
@@ -25,16 +29,21 @@ NOTE: Instead of using an ADC chip, you can create your own ADC circuit followin
 
 5. Run test code to see if the pot moves
 
-
 ## Raspberry Pi 2 (Publisher)
+This is for setting up an external controller. If you wish to use the spacebrew web interface as an input, skip these steps and jump to connecting in spacebrew.
+
 ### Steps
-1. Wire up ADC
-2. Hook up pot to ADC
+1. Follow steps 2-4 from above on your second pi
+NOTE: You will need to install the libraries again on this pi as it is a different board
 3. Run code to push values to spacebrew
 -OR-
-Run spacebrew slider
+Run spacebrew cloudSlider to push values
 
-Connect publisher to listener and enjoy
+## Connect Publisher and Subscriber
+With everything connected and running, go to the spacebrew interface and connect your publisher to the subscriber.
+The motorized slide pot should move itself to match the position of the second pot (or the cloudSlider)
 
-Attach paper with image
-Run unity code
+## Connecting to Unity
+1. Attach paper with image from the Mixed Reality Hardware Toolkit
+2. Run unity code
+3. Throw trash at the target and avoid it
