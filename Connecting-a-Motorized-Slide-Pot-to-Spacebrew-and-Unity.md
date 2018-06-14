@@ -17,36 +17,36 @@ If you do not to have an MCP3008 or decide to build your own ADC circuit, you wi
 - 2x 100k ohm resistors
 
 ## Step 1: Setting up slide pot as subscriber
-The slide pot will subscribe to a Spacebrew publisher and be controlled externally by the values sent through Spacebrew.
-a. Attach the motor hat to the raspberry pi board following [this guide](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi) from Adafruit. Solder wire housing to make connecting components easier if desired. The motor hat will make controlling the slide pot's built in DC motor easier. This step is not necessary but our sample code provided will use the Adafruit Motor Hat library for python to control the motor.
-b. Attach the MCP3008 ADC to the motor hat following [this guide](https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008) from Adafruit. Make sure to follow through all the steps and download the python libraries needed to access the ADC. This tutorial used the software SPI and the code will reflect that. The hardware SPI may be used but the code must be updated (as seen in the Adafruit guide)
+The slide pot will subscribe to a Spacebrew publisher and be controlled externally by the values sent through Spacebrew.  
+a. Attach the motor hat to the raspberry pi board following [this guide](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi) from Adafruit. Solder wire housing to make connecting components easier if desired. The motor hat will make controlling the slide pot's built in DC motor easier. This step is not necessary but our sample code provided will use the Adafruit Motor Hat library for python to control the motor. 
+b. Attach the MCP3008 ADC to the motor hat following [this guide](https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008) from Adafruit. Make sure to follow through all the steps and download the python libraries needed to access the ADC. This tutorial used the software SPI and the code will reflect that. The hardware SPI may be used but the code must be updated (as seen in the Adafruit guide)  
 
-NOTE: If you will be building your own ADC circuit instead of using the MCP3008, follow [this guide](https://www.allaboutcircuits.com/projects/building-raspberry-pi-controllers-part-5-reading-analog-data-with-an-rpi/)
+NOTE: If you will be building your own ADC circuit instead of using the MCP3008, follow [this guide](https://www.allaboutcircuits.com/projects/building-raspberry-pi-controllers-part-5-reading-analog-data-with-an-rpi/)    
 
-c. Attach the potentiometer to the ADC by connecting terminals 1 and 3 to power and ground respectively and terminal 2 to channel 0 on the ADC. If connected properly, the value of the pot can be read by the ADC python library using mcp.read_adc(0)
+c. Attach the potentiometer to the ADC by connecting terminals 1 and 3 to power and ground respectively and terminal 2 to channel 0 on the ADC. If connected properly, the value of the pot can be read by the ADC python library using mcp.read_adc(0)  
 
-d. Attach the pot's DC motor to the motor hat using M1 and ground. Attach the motor hat to a power source and check that the green power light on the hat turns on. If you find the potentiometer is sliding in the undesired direction, simply switch the two wires. If you downloaded the full github repository for the MCP python library, you can now run one of the examples to check if the motor is powering the belt-drive. The code will simply pull the slide one way or another but it's a quick way to check if everything has been wired correctly.
+d. Attach the pot's DC motor to the motor hat using M1 and ground. Attach the motor hat to a power source and check that the green power light on the hat turns on. If you find the potentiometer is sliding in the undesired direction, simply switch the two wires. If you downloaded the full github repository for the MCP python library, you can now run one of the examples to check if the motor is powering the belt-drive. The code will simply pull the slide one way or another but it's a quick way to check if everything has been wired correctly.  
 
-e. Run the provided code to setup the slide pot as a subscriber. Using the Spacebrew web interface, check to see that the subscriber appears. 
+e. Run the provided code to setup the slide pot as a subscriber. Using the Spacebrew web interface, check to see that the subscriber appears.   
 
 ## Step 2: CloudSlide
 a. Open up the Spacebrew cloudSlide web interface to start a new client
-b. In another tab, navigate to the spacebrew page and connect the recently opened cloudSlide publisher to the subscriber created in step 1
-c. Adjust the top slider (slider1) in the cloudSlide interface, the motorized slide pot should move to match the position of the web slider. If the directions are flipped, simply swap terminals 1 and 3 of the slide pot.
+b. In another tab, navigate to the spacebrew page and connect the recently opened cloudSlide publisher to the subscriber created in step 1  
+c. Adjust the top slider (slider1) in the cloudSlide interface, the motorized slide pot should move to match the position of the web slider. If the directions are flipped, simply swap terminals 1 and 3 of the slide pot.  
 
 ## Step 3: Connecting to Unity
-a. Attach paper with image from the Mixed Reality Hardware Toolkit to the top of the motorized slide pot. This will be the tracker for your in game avatar.
-b. Run the provided unity project.
-c. Direct your camera at the motorized slider so that it recognizes the image and your avatar appears.
-d. Have your friends throw objects at the motorized slide and move your digital avatar with the web controller to avoid them!
+a. Attach paper with image from the Mixed Reality Hardware Toolkit to the top of the motorized slide pot. This will be the tracker for your in game avatar.  
+b. Run the provided unity project.  
+c. Direct your camera at the motorized slider so that it recognizes the image and your avatar appears.  
+d. Have your friends throw objects at the motorized slide and move your digital avatar with the web controller to avoid them!  
 
 ## Step 3: Using a second Raspberry Pi as a physical controller
-This is the optional step for setting up an external controller with another Raspberry Pi.
+This is the optional step for setting up an external controller with another Raspberry Pi.  
 
 ### Steps
-a. Follow steps 1a - 1c on your second pi
-NOTE: You will need to install the libraries again on this pi as it is a different board.
-b. Run the provided code to send the value of your potentiometer controller to spacebrew.
-c. In the spacebrew web interface, connect the newly created publisher to the subscriber created in step 1
-d. The motorized slide pot should now match the movements of your second potentiometer.
+a. Follow steps 1a - 1c on your second pi  
+NOTE: You will need to install the libraries again on this pi as it is a different board.  
+b. Run the provided code to send the value of your potentiometer controller to spacebrew.  
+c. In the spacebrew web interface, connect the newly created publisher to the subscriber created in step 1  
+d. The motorized slide pot should now match the movements of your second potentiometer.  
 e. Play the game with your friends, this time using a physical controller!
