@@ -24,8 +24,13 @@ What we set out to do was to see if we could control two servo motors using the 
 ### Step 1: Make a diagram
 Here's what ours looked like.
 
+![](https://drive.google.com/file/d/1J362V08TMI4kXpyVlbXuxoVdGVaDYd_Y/view?usp=sharing)
+
+This helped us understand the ways in which pieces of information would need to communicate to each other. It also helped us chunk the project so that we could work on one small piece at a time. 
 
 ### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi. 
+We soldered female headers to the Servo Hat so that it could be mounted on top of the Raspberry Pi. We also took additional female parts to solder it to ____ so that we could attach the servo pins a bit more easily. 
+[insert image of motor
 
 ### Step 3: Now connect two servo motors to the Servo Hat & Raspberry Pi. 
 
