@@ -3,6 +3,7 @@ This tutorial will demonstrate how to create a simple mixed reality game using a
 [Motorized slider pot](https://www.sparkfun.com/products/10976) is a standard slide pot belt-driven by a small DC motor. The slide contains two separate 10k linear taper potentiometers that can be used as servo-feedback and control. There is also a touch sense line which is electrically connected directly to the metal slider tab that can be interfaced with capacitive touch circuitry. Inspired by these properties, we use the motorized slide pot to control the movement of our virtual avatar. 
 
 ![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Animated%20GIF-source.gif)
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Animated%20GIF-source-2.gif)
 
 To connect the physical world with the virtual one we are going to use the Raspberry Pi. We need to read the analog value from the potentiometer, however, the Raspberry Pi is not able to read analog values directly. Thus, we chose to put an Arduino Uno in between the slider and the Raspberry Pi. This is just one of the applicable solutions.
 
@@ -34,7 +35,6 @@ To control the movement of the slider we used an H-bridge driver (L293D)
 
 ## Step 2: Connecting Arduino to Raspberry Pi
 ss
-
 
 
 
