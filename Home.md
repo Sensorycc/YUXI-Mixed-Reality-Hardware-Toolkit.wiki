@@ -8,7 +8,8 @@ Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
 
 ## Tutorials: 
 Each group should make their tutorial on their own wiki page
-  What your tutorial should be
+
+  [What-your-tutorial-should-be](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/What-your-tutorial-should-be)
 
 * [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
 * [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
