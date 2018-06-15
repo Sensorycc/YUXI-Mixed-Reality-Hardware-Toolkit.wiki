@@ -24,6 +24,8 @@ Instead of soldering them directly to each other, solder a set of header pins to
 * Make sure pySpacebrew is also in Adafruit_Python_MPR121 > Python > examples
 * Make sure Spacebrew folder from MRHT is copied to Adafruit_Python_MPR121 > Python > examples
 
+![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true)
+
 ### Step 3: Run the test of the sensor
 * Run 'simpletest.py' from the Adafruit_Python_MPR121 > examples
 * You should see the result printed in the console when you touch the different touch pins
