@@ -2,6 +2,8 @@ This tutorial will walk through setting up a simple mixed reality game using a m
 
 For this tutorial we will be using the motorized slide pot to control our virtual avatar. We will be making a second controller with a potentiometer to control the movement of our avatar. For the sake of our demo, a second raspberry pi is required, but the Spacebrew cloudSlider can also work as an input device. This tutorial will also focus on using the MCP3008 ADC to convert analog signals to digital but the schematics for building your own simple ADC circuit is provided.
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Unity2.gif)
+
 Hardware needed:
 - 1x Raspberry Pi
 - 1x Motorized Slide Pot
@@ -61,9 +63,6 @@ NOTE: You will need to install the libraries again on this pi as it is a differe
 3. In the spacebrew web interface, connect the newly created publisher to the subscriber created in step 1
 4. The motorized slide pot should now match the movements of your second potentiometer.
 5. Play the game with your friends, this time using a physical controller!
-
-![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Unity2.gif)
-
 ---
 
 
