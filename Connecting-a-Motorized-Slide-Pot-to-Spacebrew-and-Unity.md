@@ -36,6 +36,8 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 2. In another tab, navigate to the spacebrew page and connect the recently opened cloudSlide publisher to the subscriber created in step 1
 3. Adjust the top slider (slider1) in the cloudSlide interface, the motorized slide pot should move to match the position of the web slider. If the directions are flipped, simply swap terminals 1 and 3 of the slide pot.
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Cloud.gif)
+
 ## Step 3: Connecting to Unity
 1. Attach paper with image from the Mixed Reality Hardware Toolkit to the top of the motorized slide pot. This will be the tracker for your in game avatar.
 2. Run the provided unity project.
