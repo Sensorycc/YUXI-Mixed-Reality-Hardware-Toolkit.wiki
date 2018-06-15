@@ -59,6 +59,195 @@ What our readings looked like:
 
 ### Step 6: Sending the servo motor data to Spacebrew
 
+'''
+# Simple demo of of the PCA9685 PWM servo/LED controller library.
+# This will move channel 0 from min to max position repeatedly.
+# Author: Tony DiCola
+# License: Public Domain
+from __future__ import division
+import sys
+import time
+import subprocess
+from pySpacebrew.spacebrew import Spacebrew
+
+# Import the PCA9685 module.
+import Adafruit_PCA9685
+
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BCM)
+DEBUG = 0
+
+# read SPI data from MCP3008 chip, 8 possible adc's (0 thru 7)
+def readadc(adcnum, clockpin, mosipin, misopin, cspin):
+        if ((adcnum > 7) or (adcnum < 0)):
+                return -1
+        GPIO.output(cspin, True)
+
+        GPIO.output(clockpin, False)  # start clock low
+        GPIO.output(cspin, False)     # bring CS low
+
+        commandout = adcnum
+        commandout |= 0x18  # start bit + single-ended bit
+        commandout <<= 3    # we only need to send 5 bits here
+        for i in range(5):
+                if (commandout & 0x80):
+                        GPIO.output(mosipin, True)
+                else:
+                        GPIO.output(mosipin, False)
+                commandout <<= 1
+                GPIO.output(clockpin, True)
+                GPIO.output(clockpin, False)
+
+        adcout = 0
+        # read in one empty bit, one null bit and 10 ADC bits
+        for i in range(12):
+                GPIO.output(clockpin, True)
+                GPIO.output(clockpin, False)
+                adcout <<= 1
+                if (GPIO.input(misopin)):
+                        adcout |= 0x1
+
+        GPIO.output(cspin, True)
+        
+        adcout >>= 1       # first bit is 'null' so drop it
+        return adcout
+
+# change these as desired - they're the pins connected from the
+# SPI port on the ADC to the Cobbler
+SPICLK = 18
+SPIMISO = 23
+SPIMOSI = 24
+SPICS = 25
+
+# set up the SPI interface pins
+GPIO.setup(SPIMOSI, GPIO.OUT)
+GPIO.setup(SPIMISO, GPIO.IN)
+GPIO.setup(SPICLK, GPIO.OUT)
+GPIO.setup(SPICS, GPIO.OUT)
+
+# 10k trim pot connected to adc #0
+potentiometer_adc = 0;
+
+last_read = 0       # this keeps track of the last potentiometer value
+tolerance = 5       # to keep from being jittery we'll only change
+                    # volume when the pot has moved more than 5 'counts'
+
+# Initialise the PCA9685 using the default address (0x40).
+pwm = Adafruit_PCA9685.PCA9685()
+
+# Alternatively specify a different address and/or bus:
+#pwm = Adafruit_PCA9685.PCA9685(address=0x41, busnum=2)
+
+# Configure min and max servo pulse lengths
+servo_min = 118  # Min pulse length out of 4096
+servo_max = 600  # Max pulse length out of 4096
+
+#set servo potentiometers minimum and maximum reading values 
+pot_min = 37
+pot_max = 772
+#set servo potentiometers minimum and maximum values to be published
+degree_min = 0
+degree_max = 180
+
+# Helper function to make setting a servo pulse width simpler.
+def set_servo_pulse(channel, pulse):
+    pulse_length = 1000000    # 1,000,000 us per second
+    pulse_length //= 60       # 60 Hz
+    print('{0}us per period'.format(pulse_length))
+    pulse_length //= 4096     # 12 bits of resolution
+    print('{0}us per bit'.format(pulse_length))
+    pulse *= 1000
+    pulse //= pulse_length
+    pwm.set_pwm(channel, 0, pulse)
+
+# Set frequency to 60hz, good for servos.
+pwm.set_pwm_freq(60)
+
+def translate(value, leftMin, leftMax,  rightMin, rightMax):
+    # Figure out how 'wide' each range is
+    leftSpan = leftMax - leftMin
+    rightSpan = rightMax - rightMin
+
+    # Convert the left range into a 0-1 range (float)
+    valueScaled = float(value - leftMin) / float(leftSpan)
+
+    # Convert the 0-1 range into a value in the right range.
+    return rightMin + (valueScaled * rightSpan)
+
+# Setting up Spacebrew
+brew = Spacebrew("Servo_Carousel_RPI", description="Move a servo and let the other one follow",  server="sandbox.spacebrew.cc", port=9000)
+# publish servo 1 position - range
+brew.addPublisher("position", "range");
+# listen servo 2 position - range
+brew.addSubscriber("rotation", "range")
+#Spacebrew Server Status
+connected = False
+
+#CHECK_FREQ = 2 # check mail every 2 seconds
+
+def handleRotation(value):
+    if DEBUG:
+        print("Received: "+str(value))
+    servo2pos = translate(potValue, 0, 180, servo_min, servo_max)
+    servo2pos = round(servo2pos)
+    servo2pos = int(servo2pos)
+    pwm.set_pwm(4, 0, servo2pos)
+
+brew.subscribe("rotation", handleRotation)
+
+try:
+    brew.start()
+    print('Servo carousel is taking off...CTRL+C to exit')
+    
+    while True:
+        if (connected == True):
+
+            # we'll assume that the pot didn't move
+             trim_pot_changed = False
+
+            # read the analog pin
+             trim_pot = readadc(potentiometer_adc, SPICLK, SPIMOSI, SPIMISO, SPICS)
+            # how much has it changed since the last read?
+             pot_adjust = abs(trim_pot - last_read)
+            #print values to debug
+             if DEBUG:
+                     print "trim_pot:", trim_pot
+                     print "pot_adjust:", pot_adjust
+                     print "last_read", last_read
+            #adjust tolerance
+             if ( pot_adjust > tolerance ):
+                    trim_pot_changed = True
+            #print values for debug
+             if DEBUG:
+                     print "trim_pot_changed", trim_pot_changed
+            #if the servo has been moved
+             if ( trim_pot_changed ):
+                    #convert the readings from the servo into a value between 0 and 180 degrees
+                     potValue = translate(trim_pot, pot_min, pot_max, degree_min, degree_max )
+                     potValue = round(potValue)          # round out decimal value
+                     potValue = int(potValue)            # cast as integer
+                    #publish to spacebrew
+                     brew.publish("position", potValue)
+                     # servo2pos = translate(potValue, 0, 180, servo_min, servo_max)
+                     # servo2pos = round(servo2pos)
+                     # servo2pos = int(servo2pos)
+                     # pwm.set_pwm(4, 0, servo2pos)
+
+                     if DEBUG:
+                             print "potValue", potValue, "degrees"
+                             #print "tri_pot_changed", potValue
+
+                     # save the potentiometer reading for the next loop
+                     last_read = trim_pot
+
+        connected = True
+       # hang out and do nothing for a half second
+        time.sleep(0.2)
+finally:
+    GPIO.cleanup()
+    brew.stop()
+'''
 
 ### Step 7: Spatially organizing all the elements so it looks like dial 
 
