@@ -45,6 +45,8 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Slider2.gif)
+
 ### Steps
 1. Follow steps 1a - 1c on your second pi
 NOTE: You will need to install the libraries again on this pi as it is a different board.
@@ -52,3 +54,7 @@ NOTE: You will need to install the libraries again on this pi as it is a differe
 3. In the spacebrew web interface, connect the newly created publisher to the subscriber created in step 1
 4. The motorized slide pot should now match the movements of your second potentiometer.
 5. Play the game with your friends, this time using a physical controller!
+
+
+
+
