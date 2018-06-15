@@ -262,10 +262,10 @@ To move the avatar, you will use data from Skywriter HAT, but just for testing, 
 To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
 
 `void OnCollisionEnter(Collision collision) {
-if (collision.gameObject.name == "Wall") {            
-Debug.Log ("Hit Wall");
-shouldMove = false; 
-}
+    if (collision.gameObject.name == "Wall") {            
+    Debug.Log ("Hit Wall");
+    shouldMove = false; 
+    }
 }`
 
 # Unity to SpaceBrew to RPI(2)/PMW Servo Shield
