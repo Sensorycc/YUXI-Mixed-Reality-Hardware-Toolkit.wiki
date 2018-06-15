@@ -347,6 +347,98 @@ Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the d
 
 The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
 
+Each 3D model has a script to change the scale. That's the script with the function we will call from the OnSpacebrewEvent.
+
+All the model have the same script with different ranges in the Map functions:
+```C#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class SandwichScale : MonoBehaviour {
+
+	float maxScale = 80f; 
+	float minScale = 0f;
+
+	float currScale;
+
+	// Use this for initialization
+	void Start () {
+		
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		
+	}
+
+	static float Map (float from1, float to1, float from2, float to2, float value) {
+    	return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
+	}
+	public void controlScale(float _val){
+
+		if (_val > 130f && _val < 140f ) {
+			transform.localScale = new Vector3 (maxScale, maxScale, maxScale);
+		} else if (_val > 120f && _val <= 130f) {
+			currScale = Map(120f, 130f, minScale, maxScale, _val);
+			print("Current scale is: "+currScale);
+			transform.localScale = new Vector3  (currScale, currScale, currScale);
+		} else if (_val > 140f && _val <= 150f) {
+			currScale = Map(140f, 150f, maxScale, minScale, _val);
+			print("Current scale is: "+currScale);
+			transform.localScale = new Vector3  (currScale, currScale, currScale);
+		} else if (_val < 120f || _val > 150f ) {
+			transform.localScale = new Vector3 (minScale, minScale, minScale);
+		}
+	}
+}
+
+```
+The first and last 3d Objects have a slightly different code.
+```C#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+
+
+public class scaleHotdog_0 : MonoBehaviour {
+
+	float maxScale = 70f; 
+	float minScale = 0f;
+
+	float currScale;
+	public Renderer rend;
+
+	// Use this for initialization
+	void Start () {
+		rend = GetComponent<Renderer>();
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		
+	}
+
+	static float Map (float from1, float to1, float from2, float to2, float value) {
+    	return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
+	}
+	public void controlScale(float _val){
+
+		if (_val < 20f) {
+			transform.localScale = new Vector3 (maxScale, maxScale, maxScale);
+		} else if (_val >= 20f && _val <= 30f) {
+			currScale = Map(20f, 30f, maxScale, minScale, _val);
+			print("Current scale is: "+currScale);
+			transform.localScale = new Vector3  (currScale, currScale, currScale);
+		} else if (_val > 30) {
+			transform.localScale = new Vector3  (0f, 0f, 0f);
+		}
+	}
+}
+
+```
+
 ### Step 9: Create a physical container 
  
 We fit all of our electronics inside a small box made of MDF. 
