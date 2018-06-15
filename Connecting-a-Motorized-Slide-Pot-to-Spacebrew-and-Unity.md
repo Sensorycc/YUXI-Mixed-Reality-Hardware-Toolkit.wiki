@@ -51,6 +51,30 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 
 ![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Unity1.gif)
 
+Optional avatar parallax effect:
+Add this code to adjust the movements of the in game avatar. The parameters passed into the second and third arguments of the Map function can be changed to alter the sensitivity of the avatar's movement. Increasing the range will cause the avatar to make wider movements allowing the avatar to fill wider spaces.
+
+`public static float Map (float from1, float to1, float from2, float to2, float value) {
+    return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
+}
+
+	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
+		if (_msg.name == "Capsule")
+        {
+
+            GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Capsule2");
+          
+           print("String "+ "labadiena" +_msg.value);
+            int x = int.Parse(_msg.value);
+            print("Int " + x);
+            float objectPos = Map(0f, 1024f, 100f, -100f, (float)x);
+            float yPos = go.gameObject.transform.position.y; 
+            float zPos = go.gameObject.transform.position.z;
+
+            go.gameObject.transform.position = new Vector3(objectPos, yPos, zPos);
+
+}`
+
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
 
