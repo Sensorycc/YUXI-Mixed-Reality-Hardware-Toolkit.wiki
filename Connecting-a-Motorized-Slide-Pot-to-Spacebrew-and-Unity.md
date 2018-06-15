@@ -40,11 +40,14 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 
 ![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Cloud.gif)
 
+
 ## Step 3: Connecting to Unity
 1. Attach paper with image from the Mixed Reality Hardware Toolkit to the top of the motorized slide pot. This will be the tracker for your in game avatar.
 2. Run the provided unity project.
 3. Direct your camera at the motorized slider so that it recognizes the image and your avatar appears.
 4. Have your friends throw objects at the motorized slide and move your digital avatar with the web controller to avoid them!
+
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Unity2.gif)
 
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
