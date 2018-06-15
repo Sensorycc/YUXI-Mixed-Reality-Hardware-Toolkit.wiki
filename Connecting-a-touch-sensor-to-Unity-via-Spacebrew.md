@@ -31,7 +31,7 @@ Instead of soldering them directly to each other, solder a set of header pins to
 ### Step 3: Run the test of the sensor
 * Run 'simpletest.py' from the Adafruit_Python_MPR121 > examples
 * You should see the result printed in the console when you touch the different touch pins
-![](https://drive.google.com/open?id=1HuEI3X9-U2B_kCT7aptR0DvxLGT6HZoc)
+![](https://github.com/reubenxdsilva/tutorial-images/blob/master/IMG_0996.png?raw=true)
 * In our example we've used just one pin. If you want to use more pins, you can uncomment the code in this file
 
 ### Step 4: Create a Unity file
