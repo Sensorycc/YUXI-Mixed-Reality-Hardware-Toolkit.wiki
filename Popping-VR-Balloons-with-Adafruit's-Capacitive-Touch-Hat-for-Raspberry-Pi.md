@@ -43,7 +43,9 @@ Dimensions.
 * Left Balloon: Connect an alligator clip from Pin 4 to the base of the balloon (clip it onto the dog-eared fabric).
 * Right Balloon: Connect an alligator clip from Pin 11 to the base of the balloon (clip it onto the dog-eared fabric). 
 
-**Create balloon visuals in Unity**
+**Create AR visuals in Unity**
+
+_Create bubble visuals in Unity_
 1. Open MRHW_Proto001 file in Unity
 2. Create a new scene with a Bubbly name
 3. Create two new 3D sphere game objects, save as follows in the hierarchy:
@@ -53,6 +55,9 @@ Dimensions.
 ![](https://github.com/j00212/Pictures-/blob/master/IMG_0467.jpg)
 6. Disable baseboard and other visible objects. 
 
+_Define bubble behaviors_
 
+_Connect bubble behaviors to Spacebrew_
 
+**Connect Everything on Spacebrew**
 
