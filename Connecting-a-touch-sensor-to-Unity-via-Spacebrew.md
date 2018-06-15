@@ -12,6 +12,7 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 Instead of soldering them directly to each other, solder a set of header pins to the sensor so it's not a permanent attachment.
 ![](https://github.com/reubenxdsilva/tutorial-images/blob/master/IMG_0998.png?raw=true)
 
+
 ### Step 2: Connect the Raspberry Pi and set it up
 * Perform the software steps on Adafruit page: https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software
 * Load the MRHT folder
@@ -36,3 +37,7 @@ We have one publisher: `buttonPress` that is triggered when the sensor detects a
 We have two subscribers: spawn and toggleCapsule
 `spawn` corresponds to the function spiderLaunch() which is the message that makes new spiders
 `toggleCapsule` corresponds to the function spiderWalk() which is the message that makes the spider walk using the transform.Translate function
+
+![DEmo_GIF](https://github.com/reubenxdsilva/tutorial-images/blob/master/demo.gif?raw=true)
+
+
