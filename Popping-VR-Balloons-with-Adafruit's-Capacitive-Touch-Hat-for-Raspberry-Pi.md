@@ -35,8 +35,109 @@ import time
 #This is the Adafruit library for the shield
 import Adafruit_MPR121.MPR121 as MPR121
 from pySpacebrew.spacebrew import Spacebrew
+```
+
+First you need to import the appropriate libraries. Make sure the spacebrew library and Adafruit’s MPR121 library is in the same directory. 
 
 ```
+print('Adafruit MPR121 Capacitive Touch Sensor Test')
+
+# Create MPR121 instance.
+cap = MPR121.MPR121()
+
+# Initialize communication with MPR121 using default I2C bus of device, and
+# default I2C address (0x5A).  
+if not cap.begin():
+     print('Error initializing MPR121.  Check your wiring!')
+     sys.exit(1)
+```
+Create an instance of MPR121, and initialize i2c communication between your raspberry pi and capacitive touch hat shield
+
+```
+# Setting up Spacebrew
+# Create unique name (ex. "Juliana_Sareena") to identify your Raspberry Pi on Spacebrew
+# The server IP and port are also unique
+brew = Spacebrew("Juliana_Sareena", description="Popping VR Balloons", server="192.168.1.165", port=9000) 
+
+# Two balloons - left and right - need unique publishers
+brew.addPublisher("rightBalloon", "boolean")
+brew.addPublisher("leftBalloon", "boolean")
+```
+To set up spacebrew, create a new instance (we called ours brew). Make sure you have a unique identifier, and description for what you’re trying to send. Your server IP address and part are also unique and should be changed
+
+If you have more than one input (we have two balloons), then you need to publish each one to your Spacebrew variable (“brew”) in this case. We named our identifiers “right Balloon” and “leftBalloon.”
+
+```
+try:
+    brew.start() #start the connection to Spacebrew
+    print("Press Ctrl-C to quit.")
+    time.sleep(0.5)
+    while True:
+        time.sleep(0.1) #delay prevents overloading Spacebrew with too much data
+        if cap.is_touched(11):
+            print('The right balloon is being touched!')
+            brew.publish('rightBalloon',True)
+            time.sleep(1)
+        elif cap.is_touched(4):
+            print('The left balloon is being touched!')
+            brew.publish('leftBalloon',True)
+            time.sleep(1)
+
+finally:
+    brew.stop()
+```
+The last piece of code is the loop function. We started the connection to Spacebrew with “brew.start()”. The cap.is_touched() calls a function in the MPR121 library, and the pin number of the touched input is passed. The function returns True if the input has been touched, and then the if statement sends a boolean to Spacebrew.
+
+On the Spacebrew side - you can see from the screenshots below that our raspberry pi is now visible! And, when you touch either pins 4 or 11, it will show that the data has been sent to spacebrew. Huzzah!
+
+Below is the entire code:
+```
+import sys
+import time
+
+#This is the Adafruit library for the shield
+import Adafruit_MPR121.MPR121 as MPR121
+from pySpacebrew.spacebrew import Spacebrew
+
+print('Adafruit MPR121 Capacitive Touch Sensor Test')
+
+# Create MPR121 instance.
+cap = MPR121.MPR121()
+
+# Initialize communication with MPR121 using default I2C bus of device, and
+# default I2C address (0x5A).  
+if not cap.begin():
+     print('Error initializing MPR121.  Check your wiring!')
+     sys.exit(1)
+
+# Setting up Spacebrew
+# Create unique name (ex. "Juliana_Sareena") to identify your Raspberry Pi on Spacebrew
+# The server IP and port are also unique
+brew = Spacebrew("Juliana_Sareena", description="Popping VR Balloons", server="192.168.1.165", port=9000) 
+
+# Two balloons - left and right - need unique publishers
+brew.addPublisher("rightBalloon", "boolean")
+brew.addPublisher("leftBalloon", "boolean")
+
+try:
+    brew.start() #start the connection to Spacebrew
+    print("Press Ctrl-C to quit.")
+    time.sleep(0.5)
+    while True:
+        time.sleep(0.1) #delay prevents overloading Spacebrew with too much data
+        if cap.is_touched(11):
+            print('The right balloon is being touched!')
+            brew.publish('rightBalloon',True)
+            time.sleep(1)
+        elif cap.is_touched(4):
+            print('The left balloon is being touched!')
+            brew.publish('leftBalloon',True)
+            time.sleep(1)
+
+finally:
+    brew.stop()
+```
+
 
 **Set Up Experiment Space**
 
