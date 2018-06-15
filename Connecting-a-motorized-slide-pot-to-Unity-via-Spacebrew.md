@@ -4,7 +4,7 @@ This tutorial will demonstrate how to create a simple mixed reality game using a
 
 ![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Animated%20GIF-source.gif)
 
-This tutorial will focus on...
+To connect the physical world with the virtual one we are going to use the Raspberry Pi. We need to read the analog value from the potentiometer, however, the Raspberry Pi is not able to read analog values directly. Thus, we chose to put an Arduino Uno in between the slider and the Raspberry Pi. This is just one of the applicable solutions.
 
 Hardware needed:
 
@@ -13,20 +13,28 @@ Hardware needed:
 * 1x Raspberry Pi
 * 1x L293D H-bridge
 * 4x 10m ohm resistors
+* 1x DC Power Supply HY3003D
 
-Software needed:
+Software needed: 
 
 * Python
 * Spacebrew
 * Unity
 
 ## Step 1: Connecting the slide pot to Arduino
- ss
-***
+There are three things that connect from the slide pot to the Arduino board:
+1. the motor to move the slider;
+2. the potentiometer to read the position of the slider;
+3. the capacitive touch sensor to interact with the slider.
+
+To control the movement of the slider we used an H-bridge driver (L293D)
+
+
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1349.JPG)
 
 ## Step 2: Connecting Arduino to Raspberry Pi
 ss
-***
+
 
 
 
