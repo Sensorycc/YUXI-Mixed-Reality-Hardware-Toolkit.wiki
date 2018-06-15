@@ -41,7 +41,8 @@ We soldered female headers to the Servo Hat so that it could be mounted on top o
 
 ### Step 4: Getting the readings from the servo motors in Raspberry Pi using an ADC  
 
-The readings from the servo motors
+Here is how we connected the MCP3008 to our circuit. 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/soldered_wired.jpg?raw=true)
 
 
 
@@ -63,6 +64,7 @@ Inside the function onSpacebrewevent get the data from Spacebrew and parse the d
 [code snippet] 
 The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
 
+### Step 9: Create a physical container 
  
  
  
