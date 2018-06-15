@@ -6,6 +6,7 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 * Raspberry Pi
 * [MPR121 Capacitive Touch Sensor on Raspberry Pi & BeagleBone Black](https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/overview)
 
+
 ## Software needed
 * Terminal for Mac
 * Unity
@@ -21,17 +22,17 @@ Instead of soldering them directly to each other, solder a set of header pins to
 
 ### Step 2: Connect the Raspberry Pi and set it up
 * Perform the software steps on Adafruit page: https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software
-* Load the MRHT folder
+* [Download the MRHT folder](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit)
 
 ### Step 3: Organise the folders on your Pi
 * Log in to your Pi
-* In the root/home directory, Save the file (.py) downloaded to Adafruit_Python_MPR121 > Python > examples
-* Write `cp -r /yourFilePathGoesHere/* ./` in Terminal
-* Make sure pySpacebrew is also in Adafruit_Python_MPR121 > Python > examples
-* Make sure Spacebrew folder from MRHT is copied to Adafruit_Python_MPR121 > Python > examples
+* Navigate to the `Adafruit_Python_MPR121` folder.
+* Copy the folder `Spacebrew` from the `Mixed-Reality-Hardware-Toolkit` into Adafruit_Python_MPR121.
+* Make sure `pySpacebrew` is also in `Adafruit_Python_MPR121 > Python > examples`
+
 
 ### Step 3: Run the test of the sensor
-* Run 'simpletest.py' from the Adafruit_Python_MPR121 > examples
+* Run `simpletest.py` from `Adafruit_Python_MPR121 > examples` by entering `sudo python simpletest.py` in terminal.
 * You should see the result printed in the console when you touch the different touch pins
 ![](https://github.com/reubenxdsilva/tutorial-images/blob/master/IMG_0996.png?raw=true)
 * Download and place *this folder* in Adafruit_Python_MPR121 > Python > examples. In our example we've used just one pin. If you want to use more pins, you can uncomment the code in the file.
