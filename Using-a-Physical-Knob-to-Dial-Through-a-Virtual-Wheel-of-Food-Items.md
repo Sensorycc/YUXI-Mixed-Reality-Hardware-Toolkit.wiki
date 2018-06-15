@@ -3,7 +3,9 @@
 
 This tutorial will take you through connecting two servo motors to a [Servo Hat](https://www.adafruit.com/product/2327) that sends information via Spacebrew to Unity. 
 
-What we set out to do was to see if we could control two servo motors using the Servo Hat (attached to a Raspberry Pi) to send information to Unity via Spacebrew, so that a physical object could control a virtual output. Once we were able to get the servo motor readings on the Raspberry Pi, we were able to control one servo motor digitally by moving the other servo motor manually. That was super cool. We were then inspired to think about how both servo motors could play a role for a virtual experience. What we decided to do, and what this tutorial will walk through, is to use one servo motor (which will function as a physical knob) to influence the movement of the second servo motor (which will function as an indicator) to dial through a series of virtual items (scrumptious meals). 
+What we set out to do was to see if we could control two servo motors using the Servo Hat (attached to a Raspberry Pi) to send information to Unity via Spacebrew, so that a physical object could control a virtual output. 
+
+Once we were able to get the servo motor readings on the Raspberry Pi, we were able to control one servo motor digitally by moving the other servo motor manually. That was super cool. We were then inspired to think about how both servo motors could play a role for a virtual experience. What we decided to do, and what this tutorial will walk through, is to use one servo motor (which will function as a physical knob) to influence the movement of the second servo motor (which will function as an indicator) to dial through a series of virtual items (scrumptious meals). 
 
 ## Hardware Needed
 - [2 servo motors](https://www.adafruit.com/product/1450) 
@@ -39,6 +41,7 @@ We soldered female headers to the Servo Hat so that it could be mounted on top o
 ### Step 4: Getting the readings from the servo motors in Raspberry Pi using an ADC  
 
 Here is how we connected the MCP3008 to our circuit. 
+
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/soldered_wired.jpg?raw=true)
 
 
@@ -59,9 +62,16 @@ Make individual scripts for each item that will animate. Then you’ll have to u
 Inside the function onSpacebrewevent get the data from Spacebrew and parse the data  into a float. 
 
 [code snippet] 
+
 The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
 
 ### Step 9: Create a physical container 
  
+We fit all of our electronics inside a small box made of MDF. 
+
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/intheboxservohat.jpg?raw=true)
  
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/intheboxadc.jpg?raw=true)
+
+
  
