@@ -33,6 +33,8 @@ We soldered female headers to the Servo Hat so that it could be mounted on top o
 
 ![](https://raw.githubusercontent.com/fahmidazad/immersive_process_images/master/soldered_pins_servo_hat.jpg)
 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/oneservo.jpg?raw=true)
+
 
 ### Step 3: Now connect two servo motors to the Servo Hat & Raspberry Pi.
 
