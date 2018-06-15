@@ -9,4 +9,4 @@
 **Software Used**
 1. Python - Code for the shield communicating with Raspberry Pi
 2. [Unity](https://store.unity.com/download?ref=personal)
-3. [Spacebrew] (http://docs.spacebrew.cc/)
+3. [Spacebrew](http://docs.spacebrew.cc/)
