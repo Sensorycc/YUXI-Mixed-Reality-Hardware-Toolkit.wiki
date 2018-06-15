@@ -86,5 +86,5 @@ D. Edit the Spacebrew Event script to describe what kind of changing you want to
 
 **STEP 5** - Open your spacebrew admin and connect the correct input with the right output
 
-**STEP 6 **- Go back to Unity, set up your cam on top of your fiducial in a way that you 
+**STEP 6 ** - Go back to Unity, set up your cam on top of your fiducial in a way that you 
 have the perfect view and do some fishing with your best bud
