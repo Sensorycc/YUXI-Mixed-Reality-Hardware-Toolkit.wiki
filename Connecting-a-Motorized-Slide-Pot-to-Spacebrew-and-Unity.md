@@ -55,34 +55,28 @@ Optional avatar parallax effect:
 Add this code to adjust the movements of the in game avatar. The parameters passed into the second and third arguments of the Map function can be changed to alter the sensitivity of the avatar's movement. Increasing the range will cause the avatar to make wider movements allowing the avatar to fill wider spaces.
 
 ```
-        public static float Map (float from1, float to1, float from2, float to2, float value) {
-                return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
-        }
+public static float Map (float from1, float to1, float from2, float to2, float value) {
+    return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
+}
 
-	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
-		if (_msg.name == "Capsule")
-        {
+public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
+    if (_msg.name == "Capsule") {
+        GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Capsule2");
+        int x = int.Parse(_msg.value);
+        float objectPos = Map(0f, 1024f, 100f, -100f, (float)x);
+        float yPos = go.gameObject.transform.position.y; 
+        float zPos = go.gameObject.transform.position.z;
 
-            GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Capsule2");
-          
-           print("String "+ "labadiena" +_msg.value);
-            int x = int.Parse(_msg.value);
-            print("Int " + x);
-            float objectPos = Map(0f, 1024f, 100f, -100f, (float)x);
-            float yPos = go.gameObject.transform.position.y; 
-            float zPos = go.gameObject.transform.position.z;
+        go.gameObject.transform.position = new Vector3(objectPos, yPos, zPos);
+    }
 
-            go.gameObject.transform.position = new Vector3(objectPos, yPos, zPos);
-
-        }
+}
 ```
 
 ![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Parallax.gif)
 
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
-
-![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Slider2.gif)
 
 ### Steps
 1. Follow steps 1a - 1c on your second pi
@@ -91,6 +85,9 @@ NOTE: You will need to install the libraries again on this pi as it is a differe
 3. In the spacebrew web interface, connect the newly created publisher to the subscriber created in step 1
 4. The motorized slide pot should now match the movements of your second potentiometer.
 5. Play the game with your friends, this time using a physical controller!
+
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Slider2.gif)
+
 ---
 
 
