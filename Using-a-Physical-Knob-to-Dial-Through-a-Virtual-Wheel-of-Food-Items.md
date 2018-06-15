@@ -53,6 +53,8 @@ What our readings looked like:
 
 ### Step 5: Controlling one servo motor digitally by moving the other servo motor manually 
 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/remotemoving.gif?raw=true)
+
 
 ### Step 6: Sending the servo motor data to Spacebrew
 
@@ -60,6 +62,8 @@ What our readings looked like:
 ### Step 7: Spatially organizing all the elements so it looks like dial 
 
 Decide how many elements you’d like to have in  your scene, and use Google Poly to find the 3d models that you’d like to use. which elements you’d like to have in your scene. Then rotate each item so that they are spatially laid out in the order that you’d like. 
+
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/spatialfood.png?raw=true)
 
 ### Step 8: Set up a subscriber to be able to get the data range from raspberry pi through spacebrew
 
