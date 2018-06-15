@@ -16,7 +16,52 @@ Off the bat we noticed that the resolution of the (x,y,z) position coordinates t
 
 We pulled the test.py from the Skywriter examples and refitted it with a publish script from the native SpaceBrew examples. The python script below is what we used to publish our flicks to Spacebrew.
 
-// INSERT SCRIPT HERE
+`#!/usr/bin/env python
+
+import signal
+import skywriter
+
+import sys
+import time
+import subprocess
+from pySpacebrew.spacebrew import Spacebrew
+
+# some_value = 5000
+
+brew = Spacebrew("Bird & Worm", description="publish flicks",  server="sandbox.spacebrew.cc", port=9000)
+brew.addPublisher("move", "string")
+connected = False
+
+CHECK_FREQ = 2 # check mail every 60 seconds
+CURR_INDEX = 0 # Create a queue of items
+
+# @skywriter.move()
+# def move(x, y, z):
+#     print( x, y, z )
+
+print("sweet mercy, someone find me out here in cyberspace")
+
+try:
+    brew.start()
+    while True:
+        if (connected == True):
+            @skywriter.flick()
+            def flick(start,finish):
+                print('Got a flick!', start, finish)
+                if ((start == "north") and (finish == "south")):
+                    brew.publish("move", "down")
+                if ((start == "south") and (finish == "north")):
+                    brew.publish("move", "up")
+                if ((start == "west") and (finish == "east")):
+                    brew.publish("move", "right")
+                if ((start == "east") and (finish == "west")):
+                    brew.publish("move", "left")
+        connected = True
+        time.sleep(CHECK_FREQ)
+    signal.pause()
+
+finally:
+    brew.stop()`
 
 * NOTE: If you load the file into another folder, insure that there is a pySpacebrew folder in the level.
 * NOTE: At this point you should have your skywriter/RPI talking to Spacebrew at the server you specified. You can test the values using “http://spacebrew.github.io/spacebrew.js/spacebrew_string/index.html?server=sandbox.spacebrew.cc&name=cloudString”
@@ -25,6 +70,207 @@ We pulled the test.py from the Skywriter examples and refitted it with a publish
 
 Once we built our unity file with the proper “maze” (or in our case just a wall) with all the proper physics and collision events it was time to subscribe to the flicks of the skywriter to move the virtual object. The following c# script contains the code to listen to Spacebrew – this will involve a new script (that we call littleguy.cs) and an edit to SpacebrewEvents.cs. It is important to create a SpacebrewClient component in your space brew objects with all the proper naming and structure – the following photo shows how we filled that out.
 
+`// littleguy.cs
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class littleguy : MonoBehaviour {
+
+    public float moveSpeed;
+    public string virtualstep = "none"; 
+	GameObject remoteBrew;
+	SpacebrewEvents brewbrewSpace;
+    bool shouldMove = true; 
+
+	// Use this for initialization
+	void Start () {
+        print("yo I'm your guy"); 
+        moveSpeed = 100f;
+        // GameObject remoteBrew = GameObject.Find ("SpacebrewObject"); // the name of your client object
+	    // SpacebrewEvents brewbrewSpace = remoteBrew.GetComponent <SpacebrewEvents> ();
+	}
+	
+	// Update is called once per frame
+	void Update () {
+        if (virtualstep == "left") {
+            GameObject remoteBrew = GameObject.Find ("SpacebrewObject"); 
+            SpacebrewEvents brewbrewSpace = remoteBrew.GetComponent <SpacebrewEvents> ();
+            brewbrewSpace.moveL(); 
+            virtualstep = "none"; 
+        }
+        if (virtualstep == "right") {
+            GameObject remoteBrew = GameObject.Find ("SpacebrewObject"); 
+            SpacebrewEvents brewbrewSpace = remoteBrew.GetComponent <SpacebrewEvents> ();
+            brewbrewSpace.moveR(); 
+            virtualstep = "none"; 
+        }
+        if (virtualstep == "forward") {
+            if (shouldMove) {
+                GameObject remoteBrew = GameObject.Find ("SpacebrewObject"); 
+                SpacebrewEvents brewbrewSpace = remoteBrew.GetComponent <SpacebrewEvents> ();
+                brewbrewSpace.moveFore(); 
+                virtualstep = "none"; 
+            }
+        }
+            if (virtualstep == "back") {
+            GameObject remoteBrew = GameObject.Find ("SpacebrewObject"); 
+            SpacebrewEvents brewbrewSpace = remoteBrew.GetComponent <SpacebrewEvents> (); 
+            brewbrewSpace.moveBackward(); 
+            virtualstep = "none"; 
+        }
+	}
+
+    public void moveLeft() {
+        print("moveLEFT");
+        transform.Translate(Vector3.left * moveSpeed * Time.deltaTime);
+        virtualstep = "left"; 
+    }
+
+    public void moveRight()
+    {
+        print("moveRIGHT");
+        transform.Translate(Vector3.right * moveSpeed * Time.deltaTime);
+        virtualstep = "right"; 
+    }
+    public void moveForward()
+    {
+        print("moveFORWARD");
+        transform.Translate(Vector3.forward * moveSpeed * Time.deltaTime);
+        virtualstep = "forward"; 
+    }
+    public void moveBack()
+    {
+        print("moveBACK");
+        transform.Translate(Vector3.back * moveSpeed * Time.deltaTime);
+        virtualstep = "back"; 
+    }
+    void OnCollisionEnter(Collision collision) {
+        if (collision.gameObject.name == "theWall") {            
+            Debug.Log ("Hit a wall");
+            shouldMove = false; 
+            //virtualstep = "back"; 
+            }
+        }
+}`
+
+`using UnityEngine;
+using System.Collections;
+
+public class SpacebrewEvents : MonoBehaviour {
+
+	SpacebrewClient sbClient;
+	bool lightState = false;
+
+/*
+
+Ok, let's do this all in one script?
+
+BaseExample: None?
+HelloWorld
+	P: None
+	S: launchSatellite, string
+LightsButtons
+	P: buttonPress, boolean
+	S: flipLight, boolean
+SenseHat
+	P: letter, string
+	S: direction, string
+		up,down,left,right,middle (default)
+	S: layer, string
+
+p:2
+s:4
+
+ */
+
+
+	// Use this for initialization
+	void Start () {
+		GameObject go = GameObject.Find ("SpacebrewObject"); // the name of your client object
+		sbClient = go.GetComponent <SpacebrewClient> ();
+
+		sbClient.addEventListener (this.gameObject, "move");
+	}
+
+	// Update is called once per frame
+	void Update () {
+		if (Input.GetKeyDown ("space")) {
+			print ("Sending Spacebrew Message");
+			// name, type, value
+			// COMMON GOTCHA: THIS MUST MATCH THE NAME VALUE YOU TYPED IN THE EDITOR!!
+			sbClient.sendMessage("buttonPress", "boolean", "true");
+		}
+		foreach (char c in Input.inputString) {
+			print("Just pressed: "+c.ToString());
+			if (c >= 'a' && c <= 'z') {
+				sbClient.sendMessage("letters", "string", c.ToString());
+				GameObject go = GameObject.Find ("MatrixContainer"); // the name of your client object
+				MatrixMaker grid = go.GetComponent <MatrixMaker> ();
+				grid.ParseIncomingLetter(c.ToString());
+				grid.delayLayer();
+				//grid.CreateLayer(true);
+				
+			}
+		}
+
+		if (Input.touchCount > 0 && Input.touches[0].phase == TouchPhase.Began) {
+			sbClient.sendMessage("buttonPress", "boolean", "true");
+		}
+	}
+
+	public void moveFore() {
+		sbClient.sendMessage("move", "string", "forward");
+	}
+	public void moveBackward() {
+		sbClient.sendMessage("move", "string", "back");
+	}
+	public void moveL() {
+		sbClient.sendMessage("move", "string", "left");
+	}
+	public void moveR() {
+		sbClient.sendMessage("move", "string", "right");
+	}
+	
+	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
+
+		// print ("Received Spacebrew Message");
+		// print("message name" + _msg.name); 
+		// print("value" + _msg.value); 
+
+        // skywriter flicks test
+        if (_msg.name == "move") {
+            if (_msg.value == "up") {
+                //print("up detected");
+                GameObject go = GameObject.Find("littleguy");
+                littleguy s = go.GetComponent <littleguy> ();
+                s.moveForward();
+            }
+            if (_msg.value == "down")
+            {
+                print("down detected");
+                GameObject go = GameObject.Find("littleguy");
+                littleguy s = go.GetComponent <littleguy> ();
+                s.moveBack();
+            }
+            if (_msg.value == "left")
+            {
+                print("left detected");
+                GameObject go = GameObject.Find("littleguy");
+                littleguy s = go.GetComponent <littleguy> ();
+                s.moveLeft();
+            }
+            if (_msg.value == "right")
+            {
+                print("right detected");
+                GameObject go = GameObject.Find("littleguy");
+                littleguy s = go.GetComponent <littleguy> ();
+                s.moveRight();
+            }
+        }
+	}
+
+}`
 * NOTE: Remember your noodles (in Spacebrew) *
 
 # Unity
@@ -35,6 +281,97 @@ This is where things all come together, or fall apart. For much better reference
 
 * NOTE: Beware the cold solder * 
 
-// lsgduckfeet.py 
+`from __future__ import division
+
+import sys
+import time
+from pySpacebrew.spacebrew import Spacebrew
+
+import Adafruit_PCA9685
+pwm = Adafruit_PCA9685.PCA9685()
+
+# Configure min and max servo pulse lengths
+servo_min = 0  # Min pulse length out of 4096
+servo_max = 3000  # Max pulse length out of 4096
+
+letter = "emptystring"
+CHECK_FREQ = 0.2
+
+brew = Spacebrew("duckfeed", description="duckweed",  server="sandbox.spacebrew.cc", port=9000)
+brew.addSubscriber("thebeak", "string")
+brew.addPublisher("eyeoftheduck", "string")
+
+def handleString(value):
+    global letter
+    letter = value
+    print(letter)
+    print("this is a duck prayer")
+
+brew.subscribe("thebeak", handleString)
+
+def set_servo_pulse(channel, pulse):
+    pulse_length = 1000000    # 1,000,000 us per second
+    pulse_length //= 60       # 60 Hz
+    print('{0}us per period'.format(pulse_length))
+    pulse_length //= 4096     # 12 bits of resolution
+    print('{0}us per bit'.format(pulse_length))
+    pulse *= 1000
+    pulse //= pulse_length
+    pwm.set_pwm(channel, 0, pulse)
+
+pwm.set_pwm_freq(60)
+
+try:
+    
+    print("Press Ctrl-C to quit.")
+    brew.start()
+    
+    while True:
+        if (letter == "forward"):
+            pwm.set_pwm(3, 0, 200)
+            pwm.set_pwm(0, 0, 3000)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, servo_min)
+            pwm.set_pwm(0, 0, servo_min)
+            letter = "null"
+        if (letter == "back"):
+            pwm.set_pwm(3, 0, 3000)
+            pwm.set_pwm(0, 0, 3000)
+            time.sleep(2)
+            pwm.set_pwm(3, 0, 200)
+            pwm.set_pwm(0, 0, 3000)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, servo_min)
+            pwm.set_pwm(0, 0, servo_min)
+            letter = "null"
+        if (letter == "left"):
+            pwm.set_pwm(3, 0, 300)
+            pwm.set_pwm(0, 0, 300)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, 200)
+            pwm.set_pwm(0, 0, 3000)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, servo_min)
+            pwm.set_pwm(0, 0, servo_min)
+            letter = "null"
+        if (letter == "right"):
+            pwm.set_pwm(3, 0, 1000)
+            pwm.set_pwm(0, 0, 1000)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, 200)
+            pwm.set_pwm(0, 0, 3000)
+            time.sleep(1)
+            pwm.set_pwm(3, 0, servo_min)
+            pwm.set_pwm(0, 0, servo_min)
+            letter = "null"
+        if (letter == "null"):
+            pwm.set_pwm(3, 0, servo_min)
+            pwm.set_pwm(0, 0, servo_min)
+        time.sleep(CHECK_FREQ)
+
+finally:
+    brew.stop()`
 
 # Challenges, Traps & future directions. 
+
+****First and very foremost** – unless you're comfortable with internet protocol, OSC/UDP/Websockets and processing – We wouldn't recommend trying to connect a MKR1000 to Spacebrew via WiFi. **
