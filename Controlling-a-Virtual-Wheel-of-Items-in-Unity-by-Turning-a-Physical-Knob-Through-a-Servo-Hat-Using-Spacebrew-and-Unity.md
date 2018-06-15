@@ -21,6 +21,10 @@ Once we were able to get the servo motor readings on the Raspberry Pi, we were a
 - Unity 
 - Spacebrew
 
+## Additional resources
+- [Adafruit Servo Hat guide and library reference] (https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview)
+- [Analog Inputs for Raspberry Pi Using the MCP3008](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/overview)
+
 ### Step 1: Make a diagram
 Here's what ours looked like.
 
