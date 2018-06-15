@@ -14,6 +14,11 @@
 **Workflow**
 
 **Raspberry Pi and Cap Touch Hat**
-1. Solder the headers provided onto the shield and insert into the Raspberry Pi
-2. [Enable i2C on Raspberry Pi](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
+
+_Getting the Cap Hat sensor to work_
+1. Solder the headers provided onto the shield and insert into the Raspberry Pi.
+2. [Enable i2C on Raspberry Pi](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c).
 3. Follow [Adafruit's instructions](https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black) on getting the libraries for the touch hat installed onto your Raspberry Pi.
+4. Run Adafruit's "simplytest.py" and touch the sensor outputs on the board to make sure they're being read. You should see that when you touch each output (there are 12 total) - your terminal window should print out "[0] touched!" and when you let go, "[0] released!"
+
+_Connecting to Spacebrew_
