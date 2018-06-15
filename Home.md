@@ -12,7 +12,7 @@ Each group should make their tutorial on their own wiki page
   [What-your-tutorial-should-be](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/What-your-tutorial-should-be)
 
 * [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
-* [Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
+* [Connecting a Motorized Slide Pot to Spacebrew and Unitu by Alex & Mantas](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
 * [Fahmida & Federico & Cheri](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Using-a-Physical-Knob-to-Dial-Through-a-Virtual-Wheel-of-Food-Items)
 * [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
 * [Rina & Jing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-5)
