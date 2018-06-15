@@ -29,22 +29,40 @@ Here's what ours looked like.
 This helped us understand the ways in which pieces of information would need to communicate to each other. It also helped us chunk the project so that we could work on one small piece at a time. 
 
 ### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi. 
-We soldered female headers to the Servo Hat so that it could be mounted on top of the Raspberry Pi. We also took additional female parts to solder it to ____ so that we could attach the servo pins a bit more easily. 
-[insert image of motor
 
-### Step 3: Now connect two servo motors to the Servo Hat & Raspberry Pi. 
+We soldered female headers to the Servo Hat so that it could be mounted on top of the Raspberry Pi. 
+
+![](https://raw.githubusercontent.com/fahmidazad/immersive_process_images/master/soldered_pins_servo_hat.jpg)
+
+
+### Step 3: Now connect two servo motors to the Servo Hat & Raspberry Pi.
+
+[code snippet] 
 
 ### Step 4: Getting the readings from the servo motors in Raspberry Pi using an ADC  
 
+The readings from the servo motors
+
+
+
 ### Step 5: Controlling one servo motor digitally by moving the other servo motor manually 
+
 
 ### Step 6: Sending the servo motor data to Spacebrew
 
-### Step 7: Unity -finding the 3d models using Google Poly
 
-### Step 8: Spatially organizing all the elements so it looks like dial 
+### Step 7: Spatially organizing all the elements so it looks like dial 
 
-### Step 9: Code & Unity..and things 
+Decide how many elements you’d like to have in  your scene, and use Google Poly to find the 3d models that you’d like to use. which elements you’d like to have in your scene. Then rotate each item so that they are spatially laid out in the order that you’d like. 
+
+### Step 8: Set up a subscriber to be able to get the data range from raspberry pi through spacebrew
+
+Make individual scripts for each item that will animate. Then you’ll have to update the subscriber events with the controls for the specific script.
+Inside the function onSpacebrewevent get the data from Spacebrew and parse the data  into a float. 
+
+[code snippet] 
+The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
+
  
  
  
