@@ -90,7 +90,7 @@ The last piece of code is the loop function. We started the connection to Spaceb
 
 On the Spacebrew side - you can see from the screenshots below that our raspberry pi is now visible! And, when you touch either pins 4 or 11, it will show that the data has been sent to spacebrew. Huzzah!
 
-![](https://drive.google.com/file/d/1iS-Qb26-6sJsjCMcvu5zHi1wFx-WG64a/view)
+![](https://github.com/sareenaavadhany/Image/blob/master/Screen%20Shot%202018-06-15%20at%204.42.10%20PM.png?raw=true)
 
 Below is the entire code:
 ```
