@@ -55,9 +55,9 @@ Optional avatar parallax effect:
 Add this code to adjust the movements of the in game avatar. The parameters passed into the second and third arguments of the Map function can be changed to alter the sensitivity of the avatar's movement. Increasing the range will cause the avatar to make wider movements allowing the avatar to fill wider spaces.
 
 `
-public static float Map (float from1, float to1, float from2, float to2, float value) {
-    return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
-}
+        public static float Map (float from1, float to1, float from2, float to2, float value) {
+                return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
+        }
 
 	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
 		if (_msg.name == "Capsule")
@@ -74,7 +74,7 @@ public static float Map (float from1, float to1, float from2, float to2, float v
 
             go.gameObject.transform.position = new Vector3(objectPos, yPos, zPos);
 
-}
+        }
 `
 
 ## Using a second Raspberry Pi as a physical controller
