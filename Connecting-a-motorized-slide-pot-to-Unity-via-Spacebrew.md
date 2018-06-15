@@ -22,6 +22,8 @@ Software needed:
 * Spacebrew
 * Unity
 
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1359.JPG)
+
 ## Step 1: Connecting the slide pot to Arduino
 There are three things that connect from the slide pot to the Arduino board:
 1. the motor to move the slider;
@@ -33,8 +35,11 @@ To control the movement of the slider we used an H-bridge driver (L293D)
 
 ![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1349.JPG)
 
+Then to hook up everything we used the following scheme but without the motor shield:
+
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1358.JPG)
+
 ## Step 2: Connecting Arduino to Raspberry Pi
 ss
-
 
 
