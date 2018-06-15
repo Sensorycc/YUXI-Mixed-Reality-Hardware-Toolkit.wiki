@@ -59,7 +59,7 @@ NOTE: You will need to install the libraries again on this pi as it is a differe
 4. The motorized slide pot should now match the movements of your second potentiometer.
 5. Play the game with your friends, this time using a physical controller!
 
-![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Unity.gif)
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Unity2.gif)
 
 ---
 
