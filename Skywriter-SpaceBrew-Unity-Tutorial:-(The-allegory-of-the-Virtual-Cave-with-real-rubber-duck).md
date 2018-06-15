@@ -257,43 +257,16 @@ Add gravity to both the avatar and the wall. Than add plane as a ground to place
 
 To move the avatar, you will use data from Skywriter HAT, but just for testing, you can use KeyArrows. Code for it:
 
-`using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-public class MovingObjectCube : MonoBehaviour {
-public float moveSpeed=100f;
-public float moveTime = 0.1f; 
-bool shouldMove = true;
-
-void Start () {
-        }
-void Update () {
-	if (Input.GetKey (KeyCode.DownArrow)&&shouldMove) {
-	transform.Translate  (Vector3.back * moveSpeed * Time.deltaTime) 
-	print ("move back"); 
-	}
-	if (Input.GetKey (KeyCode.UpArrow)&&shouldMove) {
-        transform.Translate  (Vector3.forward * moveSpeed * Time.deltaTime) 
-	print ("move forward"); 
-	}
-	if (Input.GetKey (KeyCode.LeftArrow)&&shouldMove) {
-        transform.Translate  (Vector3.left * moveSpeed * Time.deltaTime);
-         print ("move left");    
-         }
-    	if (Input.GetKey (KeyCode.RightArrow)&&shouldMove) {
-            transform.Translate  (Vector3.right * moveSpeed * Time.deltaTime);
-            print ("move right")
-	 }
-}`
+``
 
 To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
 
 `void OnCollisionEnter(Collision collision) {
-	if (collision.gameObject.name == "Wall") {            
-       Debug.Log ("Hit Wall");
-       shouldMove = false;  
-	}
-   }`
+if (collision.gameObject.name == "Wall") {            
+Debug.Log ("Hit Wall");
+shouldMove = false; 
+}
+}`
 
 # Unity to SpaceBrew to RPI(2)/PMW Servo Shield
 
