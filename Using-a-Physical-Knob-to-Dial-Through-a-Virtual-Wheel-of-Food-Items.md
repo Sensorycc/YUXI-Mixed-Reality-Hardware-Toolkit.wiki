@@ -82,7 +82,8 @@ We fit all of our electronics inside a small box made of MDF.
  
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/intheboxadc.jpg?raw=true)
 
-Lining up our food items, the physical indicator with the fiducial image. 
+
+Lining up our food items and the physical indicator with the fiducial image. 
 
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/project.jpg?raw=true)
 
