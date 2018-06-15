@@ -16,6 +16,7 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 ### Step 1: Solder the Sensor chip to the Raspberry Pi
 Instead of soldering them directly to each other, solder a set of header pins to the sensor so it's not a permanent attachment.
 ![](https://github.com/reubenxdsilva/tutorial-images/blob/master/IMG_0998.png?raw=true)
+![](![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true))
 
 
 ### Step 2: Connect the Raspberry Pi and set it up
@@ -28,8 +29,6 @@ Instead of soldering them directly to each other, solder a set of header pins to
 * Write `cp -r /yourFilePathGoesHere/* ./` in Terminal
 * Make sure pySpacebrew is also in Adafruit_Python_MPR121 > Python > examples
 * Make sure Spacebrew folder from MRHT is copied to Adafruit_Python_MPR121 > Python > examples
-
-![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true)
 
 ### Step 3: Run the test of the sensor
 * Run 'simpletest.py' from the Adafruit_Python_MPR121 > examples
