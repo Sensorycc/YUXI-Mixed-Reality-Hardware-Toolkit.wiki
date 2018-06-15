@@ -304,12 +304,46 @@ Decide how many elements you’d like to have in  your scene, and use Google Pol
 
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/spatialfood.png?raw=true)
 
-### Step 8: Set up a subscriber to be able to get the data range from raspberry pi through spacebrew
+### Step 8: Set up a subscriber to be able to get the data range from raspberry pi through spacebrew 
 
+Add an event listener in the setup function of SpacebrewEvents.cs script:
+```C#
+sbClient.addEventListener (this.gameObject, "foodPointer"); 
+```
 Make individual scripts for each item that will animate. Then you’ll have to update the subscriber events with the controls for the specific script.
-Inside the function onSpacebrewevent get the data from Spacebrew and parse the data  into a float. 
+Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the data into a float.
 
-[code snippet] 
+```C#
+		if (_msg.name == "foodPointer") {
+			//print ("Messaggio Ricevuto: "+_msg.value);
+			
+			pointerRotation = float.Parse(_msg.value, System.Globalization.CultureInfo.InvariantCulture.NumberFormat);
+			
+			GameObject hotdog_0 = GameObject.Find("BaseBoARd/YourObjectsGoHere/hotdog_0");
+			scaleHotdog_0 scaleHD_0 = hotdog_0.GetComponent <scaleHotdog_0> ();
+			scaleHD_0.controlScale(pointerRotation);
+
+			GameObject hotdog_180 = GameObject.Find("BaseBoARd/YourObjectsGoHere/hotdog_180");
+			ScaleHotdog_180 scaleHD_180 = hotdog_180.GetComponent <ScaleHotdog_180> ();
+			scaleHD_180.controlScale(pointerRotation);
+
+			GameObject burrito = GameObject.Find("BaseBoARd/YourObjectsGoHere/burrito");
+			BurritoScale scaleBurrito = burrito.GetComponent <BurritoScale> ();
+			scaleBurrito.controlScale(pointerRotation);
+
+			GameObject taco = GameObject.Find("BaseBoARd/YourObjectsGoHere/taco");
+			TacoScale scaleTaco = taco.GetComponent <TacoScale> ();
+			scaleTaco.controlScale(pointerRotation);
+
+			GameObject burger = GameObject.Find("BaseBoARd/YourObjectsGoHere/burger");
+			BurgerScale scaleBurger = burger.GetComponent <BurgerScale> ();
+			scaleBurger.controlScale(pointerRotation);
+
+			GameObject sandwich = GameObject.Find("BaseBoARd/YourObjectsGoHere/sandwich");
+			SandwichScale scaleSandwich = sandwich.GetComponent <SandwichScale> ();
+			scaleSandwich.controlScale(pointerRotation);
+		}
+```
 
 The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
 
