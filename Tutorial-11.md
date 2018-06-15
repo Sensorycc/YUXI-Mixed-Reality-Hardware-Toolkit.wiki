@@ -6,11 +6,11 @@ This tutorial will focus on...
 
 Hardware needed:
 
-1x Raspberry Pi
-1x Arduino Uno
-1x Motorized Slide Pot
-1x H-bridge
-4x 10M ohm resistors
+* 1x Motorized Slide Pot
+* 1x Arduino Uno
+* 1x Raspberry Pi
+* 1x L293D H-bridge
+* 4x 10m ohm resistors
 
 ## Step 1: Connecting the slide pot to Arduino
  ss
@@ -19,7 +19,6 @@ Hardware needed:
 ## Step 2: Connecting Arduino to Raspberry Pi
 ss
 ***
-
 
 
 
