@@ -40,6 +40,8 @@ We soldered female headers to the Servo Hat so that it could be mounted on top o
 
 [code snippet] 
 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/bothservomove.gif?raw=true)
+
 ### Step 4: Getting the readings from the servo motors in Raspberry Pi using an ADC  
 
 Here is how we connected the MCP3008 to our circuit. 
