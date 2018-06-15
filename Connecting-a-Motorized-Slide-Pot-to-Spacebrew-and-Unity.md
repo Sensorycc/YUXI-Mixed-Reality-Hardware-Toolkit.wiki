@@ -47,7 +47,7 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 3. Direct your camera at the motorized slider so that it recognizes the image and your avatar appears.
 4. Have your friends throw objects at the motorized slide and move your digital avatar with the web controller to avoid them!
 
-![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Unity2.gif)
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Unity1.gif)
 
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
