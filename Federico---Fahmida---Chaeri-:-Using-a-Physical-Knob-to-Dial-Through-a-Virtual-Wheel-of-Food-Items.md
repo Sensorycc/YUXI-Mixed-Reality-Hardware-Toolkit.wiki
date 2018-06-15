@@ -24,7 +24,7 @@ What we set out to do was to see if we could control two servo motors using the 
 ### Step 1: Make a diagram
 Here's what ours looked like.
 
-![](https://drive.google.com/file/d/1J362V08TMI4kXpyVlbXuxoVdGVaDYd_Y/view?usp=sharing)
+![](https://raw.githubusercontent.com/fahmidazad/immersive_process_images/master/schematic.jpg)
 
 This helped us understand the ways in which pieces of information would need to communicate to each other. It also helped us chunk the project so that we could work on one small piece at a time. 
 
