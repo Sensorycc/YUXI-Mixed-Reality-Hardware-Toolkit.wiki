@@ -279,5 +279,7 @@ Lining up our food items and the physical indicator with the fiducial image.
 
 What we came up with! 
 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/finalproject.gif?raw=true)
+
 
  
