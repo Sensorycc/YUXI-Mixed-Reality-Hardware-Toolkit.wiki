@@ -89,7 +89,7 @@ finally:
 The last piece of code is the loop function. We started the connection to Spacebrew with “brew.start()”. The cap.is_touched() calls a function in the MPR121 library, and the pin number of the touched input is passed. The function returns True if the input has been touched, and then the if statement sends a boolean to Spacebrew.
 
 On the Spacebrew side - you can see from the screenshots below that our raspberry pi is now visible! And, when you touch either pins 4 or 11, it will show that the data has been sent to spacebrew. Huzzah!
-
+![](https://github.com/sareenaavadhany/Image/blob/master/Screen%20Shot%202018-06-15%20at%204.25.55%20PM.png)
 ![](https://github.com/sareenaavadhany/Image/blob/master/Screen%20Shot%202018-06-15%20at%204.42.10%20PM.png?raw=true)
 
 Below is the entire code:
@@ -167,7 +167,6 @@ _Create bubble visuals in Unity_
 ![](https://github.com/j00212/Pictures-/blob/master/Screen%20Shot%202018-06-15%20at%204.38.05%20PM.png) 
 4. Adjust size and texture to your liking
 5. Toggle between "play" and "edit" modes to align 3D spheres to the balloons
-![](Image/Screen Shot 2018-06-15 at 4.25.55 PM.png)
 ![](https://github.com/j00212/Pictures-/blob/master/IMG_0467.jpg)
 6. Disable baseboard and other visible objects. 
 
