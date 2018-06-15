@@ -317,7 +317,7 @@ Add an event listener in the setup function of SpacebrewEvents.cs script:
 sbClient.addEventListener (this.gameObject, "foodPointer"); 
 ```
 Make individual scripts for each item that will animate. Then you’ll have to update the subscriber events with the controls for the specific script.
-Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the data into a float.
+Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the data into a float. The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects.
 
 ```C#
 		if (_msg.name == "foodPointer") {
@@ -349,9 +349,7 @@ Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the d
 			SandwichScale scaleSandwich = sandwich.GetComponent <SandwichScale> ();
 			scaleSandwich.controlScale(pointerRotation);
 		}
-```
-
-The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects. 
+``` 
 
 Each 3D model has a script to change the scale. That's the script with the function we will call from the OnSpacebrewEvent.
 
