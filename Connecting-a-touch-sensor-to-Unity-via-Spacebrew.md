@@ -4,7 +4,7 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 
 ## Hardware needed
 * Raspberry Pi
-* Adafruit Capacitative Touch Sensor HAT [link :https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software]
+* 
 
 ## Software needed
 * Unity
