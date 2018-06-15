@@ -59,7 +59,7 @@ What our readings looked like:
 
 ### Step 6: Sending the servo motor data to Spacebrew
 
-'''
+```python
 # Simple demo of of the PCA9685 PWM servo/LED controller library.
 # This will move channel 0 from min to max position repeatedly.
 # Author: Tony DiCola
@@ -247,8 +247,8 @@ try:
 finally:
     GPIO.cleanup()
     brew.stop()
-'''
 
+```
 ### Step 7: Spatially organizing all the elements so it looks like dial 
 
 Decide how many elements you’d like to have in  your scene, and use Google Poly to find the 3d models that you’d like to use. which elements you’d like to have in your scene. Then rotate each item so that they are spatially laid out in the order that you’d like. 
