@@ -1,8 +1,15 @@
 # Introduction
 
 # Concept
+The concept is to create the experience of acknowledging the virtual world in the real world without looking into screens. There is a virtual maze and a real robot Duck. So, you need to figure out how to get out of the virtual maze that you can't see but you can feel it as a real Duck will stop when it hits the walls of the maze. For the demo, we built only one wall of the maze to demonstrate the idea and show how to work with software and hardware. 
 
 # Materials
+- 1x Skywriter HAT - Pimoroni
+Detect position data and gesture information (flicks, taps) and the motion of your hand with X, Y and Z positions.
+ Skywriter HAT Python library https://github.com/pimoroni/skywriter-hat
+- 2x Raspberry Pi 3 (Model B)
+- 1x Adafruit 16-Channel PWM/Servo HAT & Bonnet for Raspberry Pi
+- 2x Continuous Rotation Servos
 
 # Skywriter
 
@@ -274,6 +281,46 @@ s:4
 * NOTE: Remember your noodles (in Spacebrew) *
 
 # Unity
+In Unity, you need to create the maze (in our case only one wall) and a virtual avatar of robot Duck (Virtual Object), which can be just a sphere or any object. It is required to add Rigidbody to both objects. The mass of the wall should be much bigger than the mass of the avatar (100:1).
+Add gravity to both the avatar and the wall. Than add plane as a ground to place objects with gravity on it. Later you can disable plane (make it invisible) in Inspector. 
+
+To move the avatar, you will use data from Skywriter HAT, but just for testing, you can use KeyArrows. Code for it:
+`using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+public class MovingObjectCube : MonoBehaviour {
+public float moveSpeed=100f;
+public float moveTime = 0.1f; 
+bool shouldMove = true;
+
+void Start () {
+        }
+void Update () {
+	if (Input.GetKey (KeyCode.DownArrow)&&shouldMove) {
+	transform.Translate  (Vector3.back * moveSpeed * Time.deltaTime) 
+	print ("move back"); 
+	}
+	if (Input.GetKey (KeyCode.UpArrow)&&shouldMove) {
+        transform.Translate  (Vector3.forward * moveSpeed * Time.deltaTime) 
+	print ("move forward"); 
+	}
+	if (Input.GetKey (KeyCode.LeftArrow)&&shouldMove) {
+        transform.Translate  (Vector3.left * moveSpeed * Time.deltaTime);
+         print ("move left");    
+         }
+    	if (Input.GetKey (KeyCode.RightArrow)&&shouldMove) {
+            transform.Translate  (Vector3.right * moveSpeed * Time.deltaTime);
+            print ("move right")
+	 }
+}`
+
+To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
+`void OnCollisionEnter(Collision collision) {
+	if (collision.gameObject.name == "Wall") {            
+       Debug.Log ("Hit Wall");
+       shouldMove = false;  
+	}
+   }`
 
 # Unity to SpaceBrew to RPI(2)/PMW Servo Shield
 
