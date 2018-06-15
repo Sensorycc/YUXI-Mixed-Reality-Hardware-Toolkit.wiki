@@ -61,6 +61,8 @@ NOTE: You will need to install the libraries again on this pi as it is a differe
 
 ![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Slider-Unity.gif)
 
+---
+
 
 
 
