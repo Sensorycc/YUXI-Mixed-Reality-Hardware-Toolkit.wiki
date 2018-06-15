@@ -31,6 +31,8 @@ NOTE: If you will be building your own ADC circuit instead of using the MCP3008,
 
 5. Run the provided code to setup the slide pot as a subscriber. Using the Spacebrew web interface, check to see that the subscriber appears.
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Pot.jpg)
+
 ## CloudSlide
 1. Open up the Spacebrew cloudSlide web interface to start a new client
 2. In another tab, navigate to the spacebrew page and connect the recently opened cloudSlide publisher to the subscriber created in step 1
