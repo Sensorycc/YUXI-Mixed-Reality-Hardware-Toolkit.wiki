@@ -16,6 +16,8 @@ If you do not to have an MCP3008 or decide to build your own ADC circuit, you wi
 - 1x 100nf capacitor
 - 2x 100k ohm resistors
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Project1.jpg)
+
 ## Setting up slide pot as subscriber
 The slide pot will subscribe to a Spacebrew publisher and be controlled externally by the values sent through Spacebrew.  
 1. Attach the motor hat to the raspberry pi board following [this guide](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi) from Adafruit. Solder wire housing to make connecting components easier if desired. The motor hat will make controlling the slide pot's built in DC motor easier. This step is not necessary but our sample code provided will use the Adafruit Motor Hat library for python to control the motor.
