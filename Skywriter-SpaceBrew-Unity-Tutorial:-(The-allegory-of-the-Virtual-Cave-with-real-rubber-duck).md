@@ -248,7 +248,6 @@ public class SpacebrewEvents : MonoBehaviour {
             }
         }
 	}
-
 }`
 * NOTE: Remember your noodles (in Spacebrew) *
 
