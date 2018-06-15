@@ -77,8 +77,9 @@ finally:
 
 Once we built our unity file with the proper “maze” (or in our case just a wall) with all the proper physics and collision events it was time to subscribe to the flicks of the skywriter to move the virtual object. The following c# script contains the code to listen to Spacebrew – this will involve a new script (that we call littleguy.cs) and an edit to SpacebrewEvents.cs. It is important to create a SpacebrewClient component in your space brew objects with all the proper naming and structure – the following photo shows how we filled that out.
 
-`// littleguy.cs
-using System.Collections;
+**littleguy.cs **
+
+`using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -168,29 +169,6 @@ public class SpacebrewEvents : MonoBehaviour {
 
 	SpacebrewClient sbClient;
 	bool lightState = false;
-
-/*
-
-Ok, let's do this all in one script?
-
-BaseExample: None?
-HelloWorld
-	P: None
-	S: launchSatellite, string
-LightsButtons
-	P: buttonPress, boolean
-	S: flipLight, boolean
-SenseHat
-	P: letter, string
-	S: direction, string
-		up,down,left,right,middle (default)
-	S: layer, string
-
-p:2
-s:4
-
- */
-
 
 	// Use this for initialization
 	void Start () {
@@ -285,6 +263,7 @@ In Unity, you need to create the maze (in our case only one wall) and a virtual 
 Add gravity to both the avatar and the wall. Than add plane as a ground to place objects with gravity on it. Later you can disable plane (make it invisible) in Inspector. 
 
 To move the avatar, you will use data from Skywriter HAT, but just for testing, you can use KeyArrows. Code for it:
+
 `using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -315,6 +294,7 @@ void Update () {
 }`
 
 To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
+
 `void OnCollisionEnter(Collision collision) {
 	if (collision.gameObject.name == "Wall") {            
        Debug.Log ("Hit Wall");
