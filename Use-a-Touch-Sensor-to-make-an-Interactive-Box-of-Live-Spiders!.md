@@ -1,4 +1,4 @@
-This tutorial walks you through the process of connecting a Capacitive Touch Sensor Hat to Spacebrew and visualize the message in Unity. Make an interactive box of live spiders! The project was done on MacOS. This tutorial will walk you through how to install the Cap Hat on your Raspberry Pi, have it send messages to Spacebrew, and receive Spacebrew messages in Unity. 
+This tutorial walks you through the process of connecting a Capacitive Touch Sensor Hat to Spacebrew and visualize the message in Unity. The project was done on MacOS. This tutorial will walk you through how to install the Cap Hat on your Raspberry Pi, have it send messages to Spacebrew, and receive Spacebrew messages in Unity. 
 
 ![flowchart](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/overview.JPG)
 
@@ -46,10 +46,11 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 * Open the scene `WALKINGSPIDERS`.
 * We have one publisher: `buttonPress` that is triggered when the sensor detects a touch on pin 0
 * We have two subscribers: `spawn` and `toggleCapsule`
-`spawn` corresponds to the function `spiderLaunch()` which is the message that makes new spiders
-`toggleCapsule` corresponds to the function `spiderWalk()` which is the message that makes the spider walk using the `transform.Translate` function.
+`spawn` corresponds to the function `spiderLaunch()` which makes new spiders.
+`toggleCapsule` corresponds to the function `spiderWalk()` which makes the spider walk using the `transform.Translate` function.
 
-### Step 5: Set 
+
+### Step 5: Set
 ![](![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true))
 
 ![reaction gif](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/intro.gif)
