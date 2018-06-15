@@ -60,10 +60,10 @@ What our readings looked like:
 ### Step 6: Sending the servo motor data to Spacebrew
 
 ```python
-# Simple demo of of the PCA9685 PWM servo/LED controller library.
-# This will move channel 0 from min to max position repeatedly.
-# Author: Tony DiCola
-# License: Public Domain
+# RaspberryPi code to use a servo as input and broadcast/receive data via SpaceBrew
+# By moving one servo, the other will move to the same position.
+# Be sure to connect the Publisher and Subscriber in SpaceBrew
+
 from __future__ import division
 import sys
 import time
