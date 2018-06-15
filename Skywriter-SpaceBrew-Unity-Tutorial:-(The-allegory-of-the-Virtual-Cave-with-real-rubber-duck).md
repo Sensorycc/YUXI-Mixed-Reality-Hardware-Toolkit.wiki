@@ -33,18 +33,12 @@ import time
 import subprocess
 from pySpacebrew.spacebrew import Spacebrew
 
-# some_value = 5000
-
 brew = Spacebrew("Bird & Worm", description="publish flicks",  server="sandbox.spacebrew.cc", port=9000)
 brew.addPublisher("move", "string")
 connected = False
 
 CHECK_FREQ = 2 # check mail every 60 seconds
 CURR_INDEX = 0 # Create a queue of items
-
-# @skywriter.move()
-# def move(x, y, z):
-#     print( x, y, z )
 
 print("sweet mercy, someone find me out here in cyberspace")
 
