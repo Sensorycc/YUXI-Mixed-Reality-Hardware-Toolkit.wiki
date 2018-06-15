@@ -5,7 +5,7 @@ This is a tutorial to set up a mixed reality game using two analog feedback serv
 ![](mixedreality/IMG_20180615_114732124.jpg)
 
 Pic
-````
+
 ## Hardware parts
 * 1 X Raspberry Pi 
 * 1 X Servo/PMW Pi Hat
