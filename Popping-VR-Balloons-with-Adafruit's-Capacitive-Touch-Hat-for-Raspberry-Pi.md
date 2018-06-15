@@ -28,12 +28,14 @@ Everytime a sensor input is touched, that data is sent to Spacebrew. We connecte
 
 Below are step-by-step instructions on how to get data from the capacitive touch hat to Spacebrew. 
 
-`import sys
+`
+import sys
 import time
 
 #This is the Adafruit library for the shield
 import Adafruit_MPR121.MPR121 as MPR121
-from pySpacebrew.spacebrew import Spacebrew`
+from pySpacebrew.spacebrew import Spacebrew
+`
 
 **Set Up Experiment Space**
 
