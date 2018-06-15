@@ -34,9 +34,11 @@ This helped us understand the ways in which pieces of information would need to 
 
 ### Step 2: Connect one servo motor to the Servo Hat & Raspberry Pi. 
 
-We soldered female headers to the Servo Hat so that it could be mounted on top of the Raspberry Pi, male headers to plug the servos. Lastly we soldered more female headers on the hat to access the rest of the GPIO: this is necessary to work with the ADC later.  
+We soldered female headers to the Servo Hat so that it could be mounted on top of the Raspberry Pi, male headers to plug the servos.   
 
 ![](https://raw.githubusercontent.com/fahmidazad/immersive_process_images/master/soldered_pins_servo_hat.jpg)
+
+Lastly we soldered more female headers on the hat to access the rest of the GPIO: this is necessary to work with the ADC later.
 
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/oneservo.jpg?raw=true)
 
