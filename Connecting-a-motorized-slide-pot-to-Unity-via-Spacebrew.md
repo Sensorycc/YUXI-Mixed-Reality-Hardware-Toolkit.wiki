@@ -15,8 +15,9 @@ Hardware needed:
 
 Software needed:
 
-Spacebrew
-Unity
+* Python
+* Spacebrew
+* Unity
 
 ## Step 1: Connecting the slide pot to Arduino
  ss
