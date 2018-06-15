@@ -77,6 +77,8 @@ Add this code to adjust the movements of the in game avatar. The parameters pass
         }
 ```
 
+![](https://raw.githubusercontent.com/orlatom/Mixreality77/master/Parallax.gif)
+
 ## Using a second Raspberry Pi as a physical controller
 This is the optional step for setting up an external controller with another Raspberry Pi.  
 
