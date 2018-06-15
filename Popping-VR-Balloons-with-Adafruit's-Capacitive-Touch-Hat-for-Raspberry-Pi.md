@@ -5,7 +5,7 @@
 4. Conductive fabric
 5. Alligator Clips
 6. Webcam
-7. Printed out "Mixed Reality" image
+7. [Printed out "Mixed Reality" Image](https://github.com/j00212/Pictures-/blob/master/Screen%20Shot%202018-06-15%20at%204.19.38%20PM.png)
 
 **Software Used**
 1. Python - Code for the shield communicating with Raspberry Pi
@@ -25,7 +25,10 @@ _Getting the Cap Hat sensor to work_
 
 _Connecting to Spacebrew_
 
-**Set Up Sensor Space**
+
+**Set Up Experiment Space**
+
+![](https://github.com/j00212/Pictures-/blob/master/IMG_0465.jpg)
 
 1. Place two black pieces of construction paper on a table
 2. Tape the printed out anchor ( “Mixed Reality” with image of stones) onto the center of the paper 
@@ -34,4 +37,22 @@ Dimensions.
 4. Cut a slit at the end of the conductive fabric on each balloon, near the knotted base, and dog-ear the fabric (this is where you’ll be attaching the alligator clips)
 5. Tape the balloons onto the black paper. 
 6. Set up a webcam over the experiment area
+
+**Connect RaspberryPi to Balloons**
+
+* Left Balloon: Connect an alligator clip from Pin 4 to the base of the balloon (clip it onto the dog-eared fabric).
+* Right Balloon: Connect an alligator clip from Pin 11 to the base of the balloon (clip it onto the dog-eared fabric). 
+
+**Create balloon visuals in Unity**
+1. Open MRHW_Proto001 file in Unity
+2. Create a new scene with a Bubbly name
+3. Create two new 3D sphere game objects, save as follows in the hierarchy:
+![](https://github.com/j00212/Pictures-/blob/master/Screen%20Shot%202018-06-15%20at%204.38.05%20PM.png) 
+4. Adjust size and texture to your liking
+5. Toggle between "play" and "edit" modes to align 3D spheres to the balloons
+![](https://github.com/j00212/Pictures-/blob/master/IMG_0467.jpg)
+6. Disable baseboard and other visible objects. 
+
+
+
 
