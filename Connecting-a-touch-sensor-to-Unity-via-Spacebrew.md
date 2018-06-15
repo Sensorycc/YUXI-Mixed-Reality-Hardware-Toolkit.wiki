@@ -6,6 +6,11 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 * Raspberry Pi
 * [MPR121 Capacitive Touch Sensor on Raspberry Pi & BeagleBone Black](https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/overview)
 
+## Software needed
+* Terminal for Mac
+* Unity
+* Spacebrew
+
 ## Steps
 
 ### Step 1: Solder the Sensor chip to the Raspberry Pi
