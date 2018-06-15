@@ -167,6 +167,7 @@ _Create bubble visuals in Unity_
 ![](https://github.com/j00212/Pictures-/blob/master/Screen%20Shot%202018-06-15%20at%204.38.05%20PM.png) 
 4. Adjust size and texture to your liking
 5. Toggle between "play" and "edit" modes to align 3D spheres to the balloons
+![](Image/Screen Shot 2018-06-15 at 4.25.55 PM.png)
 ![](https://github.com/j00212/Pictures-/blob/master/IMG_0467.jpg)
 6. Disable baseboard and other visible objects. 
 
