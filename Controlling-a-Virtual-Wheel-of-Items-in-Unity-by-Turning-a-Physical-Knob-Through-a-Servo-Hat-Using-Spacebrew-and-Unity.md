@@ -321,18 +321,24 @@ Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the d
 
 ```C#
 		if (_msg.name == "foodPointer") {
-			//print ("Messaggio Ricevuto: "+_msg.value);
+			//print ("Message Received: "+_msg.value);
 			
 			pointerRotation = float.Parse(_msg.value, System.Globalization.CultureInfo.InvariantCulture.NumberFormat);
 			
+                        // Access the script of the Hotdogs on the left
+                        // First point at the Object
 			GameObject hotdog_0 = GameObject.Find("BaseBoARd/YourObjectsGoHere/hotdog_0");
-			scaleHotdog_0 scaleHD_0 = hotdog_0.GetComponent <scaleHotdog_0> ();
+			// then point at the script 
+                        scaleHotdog_0 scaleHD_0 = hotdog_0.GetComponent <scaleHotdog_0> ();
+                        // Lastly pass the float to the controlScale function of the script
 			scaleHD_0.controlScale(pointerRotation);
 
+                        // Access the script of the Hotdogs on the right
 			GameObject hotdog_180 = GameObject.Find("BaseBoARd/YourObjectsGoHere/hotdog_180");
 			ScaleHotdog_180 scaleHD_180 = hotdog_180.GetComponent <ScaleHotdog_180> ();
 			scaleHD_180.controlScale(pointerRotation);
-
+                        
+                        // Access the script of the burrito
 			GameObject burrito = GameObject.Find("BaseBoARd/YourObjectsGoHere/burrito");
 			BurritoScale scaleBurrito = burrito.GetComponent <BurritoScale> ();
 			scaleBurrito.controlScale(pointerRotation);
