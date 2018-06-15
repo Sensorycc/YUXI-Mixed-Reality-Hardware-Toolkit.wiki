@@ -1,4 +1,4 @@
-SenseHat Joystick Tutorial
+**SenseHat Joystick Tutorial**
 
 Every game needs a controller, the most common of all is, of course, the
 joystick. We used the integrated joystick of the SenseHat, mounted on 
@@ -11,23 +11,23 @@ SenseHat to Unity using Spacebrew. Once you are set up you can make your
 own fishing game or use the joystick of the SenseHat to controll your 
 interactive projects.
 
-HARDWARE NEEDED
+**HARDWARE NEEDED**
 - 2 Raspberry Pi 3 - Model B
 - 2 Raspberry Pi SenseHat
 
-SOFTWARE NEEDED
+**SOFTWARE NEEDED**
 - Unity
 - Mixed-Reality-Hardware-Kit Library
 - Spacebrew Library for Python
 - SenseHat Library for Python
 - A text editor - we used Visual Studio Code
 
-STEP 1 - Assemble the hardware
+**STEP 1** - Assemble the hardware
 Mount your SenseHat on your Raspberry Pi. We advice you to use stand offs
 for a more stable connection and to avoid shorting it, which may happen
 easily considering it is going to be our controller.
 
-STEP 2 - Get Raspberry to talk with Spacebrew
+**STEP 2** - Get Raspberry to talk with Spacebrew
 A. First of all, to use our Pi as a controller we want it to be as free as
    possible, and reduce to minimum the number of cables connecting to it.
    Therefore, we want it to talk with our computer through wi-fi instead of
@@ -43,9 +43,7 @@ C. In the MRHKLib Python folder we can either create a new python script
 D. In this script we want to:
 
        - create a spacebrew object with the name of our game
-
        - set the joystick directions as inputs
-
        - have spacebrew to publish value whenever the SenseHat joystick
          is used
 
@@ -58,7 +56,7 @@ a piece of data is published).
 
 NB: You have to repeat this process for both Pis - remember to give it unique names
 
-STEP 3 - Prepare your Unity file
+**STEP 3** - Prepare your Unity file
 
 A. Create a new Unity file by making a new copy of MRHW_Proto001 (you can find it in
    the Unity folder of the MRHT-master2)
@@ -70,10 +68,8 @@ C. Set up spacebrew subscribers - select SpacebrewObject and edit elements of
    Spacebrew Client script FROM UNITY
 
        - set the spacebrew admin ip address
-
        - add all the subscribers you need and have a specific name for each one - in
          our case we will have 8
-
        - edit your client name
 
 D. Edit the Spacebrew Event script to describe what kind of changing you want to
@@ -82,15 +78,13 @@ D. Edit the Spacebrew Event script to describe what kind of changing you want to
        - add as many event listeners as subscribers you have added in the previous
          step
          NB: the names must match
-
        - create if statements to isolate the event with each input - we are rotating
          our fishing poles according to the input using transform.Rotate
-
        - save the code
 
-STEP 4 - Run your FishingGame.py code on both your Pis and Play your Unity file
+**STEP 4** - Run your FishingGame.py code on both your Pis and Play your Unity file
 
-STEP 5 - Open your spacebrew admin and connect the correct input with the right output
+**STEP 5** - Open your spacebrew admin and connect the correct input with the right output
 
-STEP 6 - Go back to Unity, set up your cam on top of your fiducial in a way that you 
+**STEP 6 **- Go back to Unity, set up your cam on top of your fiducial in a way that you 
 have the perfect view and do some fishing with your best bud
