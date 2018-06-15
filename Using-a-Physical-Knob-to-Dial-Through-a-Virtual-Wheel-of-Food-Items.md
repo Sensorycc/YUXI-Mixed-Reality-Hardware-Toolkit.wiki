@@ -46,7 +46,8 @@ Here is how we connected the MCP3008 to our circuit.
 
 ![](https://github.com/fahmidazad/immersive_process_images/blob/master/soldered_wired.jpg?raw=true)
 
-
+What our readings looked like: 
+![](https://github.com/fahmidazad/immersive_process_images/blob/master/raspireadings.jpg?raw=true)
 
 ### Step 5: Controlling one servo motor digitally by moving the other servo motor manually 
 
