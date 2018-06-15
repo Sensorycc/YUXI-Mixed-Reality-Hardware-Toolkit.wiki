@@ -33,8 +33,7 @@ import time
 
 #This is the Adafruit library for the shield
 import Adafruit_MPR121.MPR121 as MPR121
-from pySpacebrew.spacebrew import Spacebrew
-`
+from pySpacebrew.spacebrew import Spacebrew`
 
 **Set Up Experiment Space**
 
