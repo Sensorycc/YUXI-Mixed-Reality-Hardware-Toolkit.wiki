@@ -24,7 +24,17 @@ _Getting the Cap Hat sensor to work_
 4. Run Adafruit's "simplytest.py" and touch the sensor outputs on the board to make sure they're being read. You should see that when you touch each output (there are 12 total) - your terminal window should print out "[0] touched!" and when you let go, "[0] released!"
 
 _Connecting to Spacebrew_
+Everytime a sensor input is touched, that data is sent to Spacebrew. We connected to balloons - one to pin 4 and another to pin 11 using alligator clips. You can connect anything, so long at it is conductive in nature (metals or even high water-content items like fruit). 
 
+Below are step-by-step instructions on how to get data from the capacitive touch hat to Spacebrew. 
+
+`import sys
+import time
+
+#This is the Adafruit library for the shield
+import Adafruit_MPR121.MPR121 as MPR121
+from pySpacebrew.spacebrew import Spacebrew
+`
 
 **Set Up Experiment Space**
 
