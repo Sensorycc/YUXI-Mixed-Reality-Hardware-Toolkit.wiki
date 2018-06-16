@@ -47,8 +47,6 @@ easily considering it is going to be our controller.
            - set the joystick directions as inputs
            - have spacebrew to publish value whenever the SenseHat joystick is used
 
-
-
     E. Save it
        Now, if you open the Spacebrew Admin you can see your Pi and its publishers and
        you can check if the data is coming through (the dot will turn black every time
