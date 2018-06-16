@@ -1,8 +1,10 @@
-# Gates and doors
+# Controlling and Monitoring the activity of a Marble in the digital World.
 
-This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. In this example, the servos are used as input devices allowing you to interact with virtual objects projected on your desk as well as output devices displaying the activity of virtual objects.
+This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. In this example, the servos are used as input devices allowing you to interact with virtual objects projected on your desk as well as output devices displaying the activity of a virtual object, a marble looping on a path.
 
  One of the servo motors is used as a physical and virtual gate input  to control flow of virtual objects. A second servo is used as a turnstile door acting as an output moving the servo whenever a virtual object comes in contact with it. 
+
+This example will let you build the grey box level of an experience giving you inputs an d outputs on the marble's activity that can be used as a base to build more complex input or output interactions with virtual objects living in unity.
 
 ![](mixedreality/IMG_20180615_114732124.jpg)
 
@@ -62,8 +64,12 @@ This is what it should look like
 
 4. Move servo2 depending on boolean from spacebrew ‘count peeps’: Follow the instructions on [here](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/using-the-python-library) to get the servo2 to move. Now you can get the servo to move a certain way when you click the button on spacebrew. 
 
-	
+## Part 2. Building a virtual environment in Unity.
 
+### Making a marble move along a path
 
+### Creating the turnstile
+
+### Creating the gate
 
 
