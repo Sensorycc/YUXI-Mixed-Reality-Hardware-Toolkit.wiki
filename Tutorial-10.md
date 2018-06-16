@@ -1,30 +1,59 @@
 # Gates and doors
 
-This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. One of the servo motors is used as a physical and virtual gate input  to control flow of virtual objects. A second servo is used as an output, that moves the servo whenever a virtual object comes in contact with it. 
+This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. In this example, the servos are used as input devices allowing you to interact with virtual objects projected on your desk as well as output devices displaying the activity of virtual objects.
+
+ One of the servo motors is used as a physical and virtual gate input  to control flow of virtual objects. A second servo is used as a turnstile door acting as an output moving the servo whenever a virtual object comes in contact with it. 
 
 ![](mixedreality/IMG_20180615_114732124.jpg)
 
 Pic
 
-## Hardware parts
+## Part 1. Setting up the hardware
+
+### Hardware parts
 * 1 X Raspberry Pi 
 * 1 X Servo/PMW Pi Hat
 * 1 X MCP3008 ADC
 * 2 X Analog feedback servo motors, Batan 2122
 * 2 X 5V, 2A power plugs
 
-## Circuit
-1. Solder female pins onto the Servo hat to enable it to be mounted onto the Raspberry pi. Also solder a few male pins on the Servo hat to enable connections to the two servo motors, ground and power.
+### Circuit
+
+1. Install the Servo Hat as explained here : https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview
+
+Make sure to : Solder male pins onto the Servo hat to enable it to be mounted onto the Raspberry pi. Also solder a few male pins on the Servo hat to enable connections to the two servo motors. 
+
+A few differences from the tutorial linked above :
+
+* You only need to install pins for servos 0,1,2,3. 
+* Make sure to install female pins over Ground, 3.3V and 5V on the Servo hat. 
+* Add an entire strip of female pins over the labeled row of the Servo hat to be able to access the Raspberry Pi's regular pins.
 
 2. Attach the servo hat onto Raspberry pi and connect the two servos on rows 0 and 1 of the servo hat . 
 
 (Pic)
 
-3. Place the MCP3008 on a breadboard and follow the instructions [here] to connect it to the Servo hat. 
+3. To read the servo's potentiometer values, you will need to set up a circuit that transform the analog values from the white wire of your servo into digital values. This is done by setting an Analog to Digital Converter (ADC) circuit using an MCP3008. 
 
-4. Power the raspberry pi and the servo hat using 5V,2A power plug.
+To do that Place the MCP3008 on a breadboard and follow the instructions in the link below to connect it to the Servo hat.
 
-## Code
+https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi?view=all
+
+What is different : 
+
+* Note that the example we built from is for a potentiometer. The fact that the Servos's pin's are already connected on the Servo Hat means that we need to power  and ground the MCP3008 directly from the Servo Hat. Use the 3.3V and the ground you set up with female pins on the Hat to do that.
+
+* Same goes with the Raspberry Pi's pin's access them directly from the row of female pins you mounted on the Servo Hat.
+
+* What is the potentiometer's middle pin in the example circuit used in the adafruit tutorial is equivalent to your servo's white cable.
+
+This is what it should look like 
+//Pic of MCP circuit
+
+4. Power the raspberry pi and the servo hat using 5V power plug. 2A are recommended but you can make it work with anything running 5V and at least 600mA for a couple of Servos ;)
+
+### Code
+
 1. To Move the servo1 to get a boolean value: Follow the library installations from [here](https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008 and run simplest.py). Of the 7 channel  values displayed, we are only interested in the values from channel 0, which is mcp.read_adc(0). Clean up the code to only display the values from channel 0 and store it in a variable x. Create a function gatestat() that prints gate open or gate close depending on whether the servo1 value is less than or greater than 350. These two values will now need to be sent to spacebrew as boolean values.
 
 2. Send the boolean to spacebrew: Add publisher ‘PMW ServoPot’ in the python code. In the spacebrew page you should be able to see the publisher PMW ServoPot. When you run the code, you should be able to see signal next to PMW Servo Pot every time the gate opens or closes on the servo. 
