@@ -1,4 +1,4 @@
-# Controlling and Monitoring the activity of a Marble in the digital World.
+# Controlling and Monitoring the activity of a Marble in the digital world.
 
 This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. In this example, the servos are used as input devices allowing you to interact with virtual objects projected on your desk as well as output devices displaying the activity of a virtual object, a marble looping on a path.
 
@@ -67,6 +67,65 @@ This is what it should look like
 ## Part 2. Building a virtual environment in Unity.
 
 ### Making a marble move along a path
+
+The first step is to create a GameObject and make it move on a loop following a defined path.
+
+First, create a Sphere (Game Object > 3D Object > Sphere and name it Player. 
+
+Player Setup :
+
+* Place the player on a plane
+
+* Add a Rigidbody Component to the player and uncheck gravity box. Make sure to check the Is Kinematic box or the Player will not be able to loop infinitely on its path.
+
+* Add A new Script Component to the player, name it MoveBall and give it the following C# code :
+ ```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class MoveBall : MonoBehaviour {
+
+	public Transform[] target;
+
+	public float speed;
+
+	private int current;
+
+//vessel to call a boolean from another script
+	private GateTriggerEvent Gte;
+
+
+	//public Rigidbody rb;
+
+	// Use this for initialization
+	void Start () {
+//call boolean and define
+		GameObject go = GameObject.Find ("Gate"); // the name of your client object
+		Gte = go.GetComponent <GateTriggerEvent> (); 
+	//rb = GetComponent<Rigidbody>();
+	}
+	
+	void Update () {
+		if (Gte.detectionGate == false) 
+		//	{
+			if (transform.position != target[current].position) 
+				{
+		Vector3 pos = Vector3.MoveTowards(transform.position,target[current].position, speed * Time.deltaTime);
+		GetComponent<Rigidbody>().MovePosition(pos);
+		//rb.MovePosition(pos);
+				} 
+			else 
+				{
+					current = (current + 1) % target.Length;
+				}
+			//}
+	}
+
+}
+```
+
+To do this, we use this example from youtube. https://www.youtube.com/watch?v=fKWTpi70a_E (turn the video sound off for your own sake).
 
 ### Creating the turnstile
 
