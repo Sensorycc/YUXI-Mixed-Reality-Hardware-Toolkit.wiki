@@ -208,13 +208,60 @@ public class TurnstileTriggerEvent : MonoBehaviour {
 
 The detectionTurnstile boolean box in the Script Component should now be checked when the Player touches the Turnstile. Now let's use it to send an event in SpaceBrew.
 
-If you want to add physics to the Turnstile, make the Turnstile invisible (no mesh) create another Game object and let it collide in the way you like with the Marble.
+If you want to add physics to the way the Turnstile is displayed, make the Turnstile Object we just built invisible (uncheck mesh) and create another Game object that will handle the pysics.
 
 ### Catching the boolean detectionTurnstile in SpaceBrewEvents Script. 
 
-Open SpaceBrewEvents
+First we need to set up the SpaceBrewEvents script so that it can read the public boolean detectionTurnstile.
 
+1. first, enter this at the top of public class SpacebrewEvents : MonoBehaviour 
+```
+public class SpacebrewEvents : MonoBehaviour {
 
+	SpacebrewClient sbClient;
+	//bool lightState = false;
+
+	// create an empty vessel to store the TurnstileTriggerEvent script here
+	private TurnstileTriggerEvent Tte;
+
+	// for debouncing
+	bool TurnstilePrevious;
+```
+
+_note that you don't always need bool TurnstilePrevious but it is part of the logic we will use here to send only once to spacebrew. You don't need that if you're reading an already debounced boolean._
+
+and in void start of the same script
+
+```
+	void Start () {
+
+	GameObject go = GameObject.Find ("SpacebrewObject"); // the name of your client object
+	sbClient = go.GetComponent <SpacebrewClient> ();
+
+	GameObject gogo = GameObject.Find ("Turnstile"); 
+	Tte = gogo.GetComponent <TurnstileTriggerEvent> ();	
+
+	TurnstilePrevious = false;
+}
+```
+The SpaceBrewEvents script can now access the script running on our Turnstile object. 
+
+**Now we can use the detectionTurnstile boolean for the logic of our Spacebrew publishing.**
+
+2. Simply put an if statement in the void update function to publish messages to spacebrew.
+
+```
+			if (Tte.detectionTurnstile == true && Tte.detectionTurnstile != TurnstilePrevious)
+			{ 
+			
+			sbClient.sendMessage("TurnstileEvent", "boolean", "true");
+			}
+			TurnstilePrevious = Tte.detectionTurnstile;
+```
+
+That's it, now everytime the Marble passes through our Turnstile Servo it makes the Servo move ! 
+
+(gif)
 
 ### Creating the gate
 
