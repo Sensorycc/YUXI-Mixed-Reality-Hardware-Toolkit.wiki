@@ -150,7 +150,7 @@ After compiling the code, your script box should look like this :
 
 _note : unity doesn't like this code even though it works for this task. Expect an error about ArrayIndex to print when you run the script._
 
-### Creating the turnstile and react to the passage of the Sphere.
+### Creating the turnstile and making it react to the passage of the Sphere.
 
 Now is time to create a turnstile that will react on each passage of the marble by activating the Servo. This could also be used to set a counter or trigger any event when the ball hit's the element !
 
@@ -263,6 +263,36 @@ That's it, now everytime the Marble passes through our Turnstile Servo it makes 
 
 (gif)
 
-### Creating the gate
+### Stopping the path of the Marble with a gate.
+
+We now want to create a gate that will interrupt the path of the Marble if it is close. The first step is to make the Player stop when it touches a GameObject we will call Gate.
+
+The logic we will use on the Gate size is the same as the one we used for the Turnstile. Reiterate the steps of the "**Creating the turnstile and making it react to the passage of the Sphere.**" part.
+
+Once you have done that :
+
+1. Look at this piece of the code in the MoveBall script, we already got everything set up and you should be able to understand the logic of how we access the boolean from what is done in step 1 of the previous section.
+
+In MoveBall.cs
+```
+public class MoveBall : MonoBehaviour {
+
+	private GateTriggerEvent Gte;
+
+
+	void Start () {
+//this part let us stop the ball when it touches the gate
+//call boolean from another script and define it in this script's vessel
+		GameObject go = GameObject.Find ("Gate"); // the name of the game object where the boolean is created object
+		Gte = go.GetComponent <GateTriggerEvent> (); 
+	}
+	
+	void Update () {
+		//if the ball is not touching gate
+		if (Gte.detectionGate == false) { 
+               ... }
+
+```
+
 
 
