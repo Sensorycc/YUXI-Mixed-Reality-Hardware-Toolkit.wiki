@@ -294,5 +294,8 @@ public class MoveBall : MonoBehaviour {
 
 ```
 
+### Moving the Gate when the Servo set up as Input is moved.
+
+The bits are here in the Python code sent and in the SpacebrewEvents Script of Unity but we are still working on the Unity GameObjects side. Feel free to add to this part!
 
 
