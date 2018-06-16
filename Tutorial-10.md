@@ -12,10 +12,10 @@ Pic
 
 ### Hardware parts
 * 1 X Raspberry Pi 
-* 1 X Servo/PMW Pi Hat
+* 1 X Servo/PMW Pi Hat https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview
 * 1 X MCP3008 ADC
-* 2 X Analog feedback servo motors, Batan 2122
-* 2 X 5V, 2A power plugs
+* 2 X Analog feedback servo motors, Batan 2122 https://learn.adafruit.com/analog-feedback-servos
+* 1 X 5V, 2A power plug (or less)
 
 ### Circuit
 
