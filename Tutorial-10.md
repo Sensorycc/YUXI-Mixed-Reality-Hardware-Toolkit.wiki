@@ -78,13 +78,13 @@ https://www.youtube.com/watch?v=fKWTpi70a_E (turn the video sound off for your o
 
 Player Setup :
 
-* Tag the player as Player
+1. Tag the player as Player
 
-* Place the player on a plane
+2. Place the player on a plane
 
-* Add a Rigidbody Component to the player and uncheck gravity box. Make sure to check the Is Kinematic box or the Player will not be able to loop infinitely on its path.
+3. Add a Rigidbody Component to the player and uncheck gravity box. Make sure to check the Is Kinematic box or the Player will not be able to loop infinitely on its path.
 
-* Add A new Script Component to the player, name it MoveBall and give it the following C# code :
+4. Add A new Script Component to the player, name it MoveBall and give it the following C# code :
 
 #### MoveBall.cs
  ```
@@ -138,23 +138,81 @@ After compiling the code, your script box should look like this :
 (pic of the script box)
 ![alt text](pic address "pic name")
 
-* You can set the speed to something that suits you, 50 should be enough
+5. You can set the speed to something that suits you, 50 should be enough
 
-* Set target size to 4. Now it's time to place targets to set your player's path !
+6. Set target size to 4. Now it's time to place targets to set your player's path !
 
-* Create an Empty Game Object. Name it target (**name must be similar to the one in the script**) and place it on the same Y as the Player. Then duplicate your target object so that you have target, target (1),...., target(3).
+7. Create an Empty Game Object. Name it target (**name must be similar to the one in the script**) and place it on the same Y as the Player. Then duplicate your target object so that you have target, target (1),...., target(3).
 
-* Drag the targets to the MoveBall script in Player's component panel.
+8. Drag the targets to the MoveBall script in Player's component panel.
 
-* Try your unity simulation. If the Player doesn't go from target make sure you are using kinematic and adjust the target's to make them on the same level as the player.
+9. Try your unity simulation. If the Player doesn't go from target make sure you are using kinematic and adjust the target's to make them on the same level as the player.
 
 _note : unity doesn't like this code even though it works for this task. Expect an error about ArrayIndex to print when you run the script._
 
-### Creating the turnstile
+### Creating the turnstile and react to the passage of the Sphere.
 
 Now is time to create a turnstile that will react on each passage of the marble by activating the Servo. This could also be used to set a counter or trigger any event when the ball hit's the element !
 
 The gist is that we will use collisions to send booleans to other unity scripts and trigger events, spacebrew events in our case.
+
+1. Create a game object and place it on the Player's path.
+
+2. Uncheck the mesh render box. The element is now invisible.
+
+3. Check the mesh box again, you'll need to see what you're doing when setting it up.
+
+4. Add a Box Collider Component to the Turnstile and check the Is Trigger box.
+
+5. Create a script named TurnstileTriggerEvent. The script will have a public boolean that could be used by other scripts as well as a public Game Object, which will make the Turnstile listen to our Player.
+
+#### TurnstileTriggerEvent.cs
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class TurnstileTriggerEvent : MonoBehaviour {
+
+
+	public bool detectionTurnstile;
+	
+	public GameObject PlayerObject;
+
+
+	void Start()
+	{
+		detectionTurnstile= false;
+	}
+
+	
+	void OnTriggerEnter(Collider other)
+	{
+		if(other.CompareTag("Player"))
+		{
+			detectionTurnstile = true ;
+		}
+
+	}
+
+	void OnTriggerExit(Collider other)
+	{
+		if(other.CompareTag("Player"))
+		{
+			detectionTurnstile= false ;
+		}
+
+	}
+}
+```
+
+The detectionTurnstile boolean box in the Script Component should now be checked when the Player touches the Turnstile. Now let's use it to send an event in SpaceBrew.
+
+If you want to add physics to the Turnstile, make the Turnstile invisible (no mesh) create another Game object and let it collide in the way you like with the Marble.
+
+### Catching the boolean detectionTurnstile in SpaceBrewEvents Script. 
+
+Open SpaceBrewEvents
 
 
 
