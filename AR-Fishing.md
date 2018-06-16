@@ -29,6 +29,7 @@ for a more stable connection and to avoid shorting it, which may happen
 easily considering it is going to be our controller.
 
 **STEP 2** - Get Raspberry to talk with Spacebrew
+
     A. First of all, to use our Pi as a controller we want it to be as free as
        possible, and reduce to minimum the number of cables connecting to it.
        Therefore, we want it to talk with our computer through wi-fi instead of
@@ -85,8 +86,7 @@ easily considering it is going to be our controller.
 
 ![spacebrew-01](https://user-images.githubusercontent.com/30903573/41499065-fe39a876-717a-11e8-8890-c55d157a6427.jpg)`
 
-**STEP 6 ** - Go back to Unity, set up your cam on top of your fiducial in a way that you 
-have the perfect view and do some fishing with your best bud
+**STEP 6 ** - Go back to Unity, set up your cam on top of your fiducial in a way that you have the perfect view and do some fishing with your best bud
 
 ![screen](https://user-images.githubusercontent.com/30903573/41499288-c77b163c-717d-11e8-93cd-80875bf58fc6.gif)
 
