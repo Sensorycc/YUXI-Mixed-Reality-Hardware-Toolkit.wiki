@@ -53,7 +53,7 @@ easily considering it is going to be our controller.
        you can check if the data is coming through (the dot will turn black every time
        a piece of data is published).
     
-    **NB:** You have to repeat this process for both Pis - remember to give it unique names
+    NB: You have to repeat this process for both Pis - remember to give it unique names
 
 **STEP 3** - Prepare your Unity file
 
