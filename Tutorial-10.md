@@ -79,6 +79,8 @@ Player Setup :
 * Add a Rigidbody Component to the player and uncheck gravity box. Make sure to check the Is Kinematic box or the Player will not be able to loop infinitely on its path.
 
 * Add A new Script Component to the player, name it MoveBall and give it the following C# code :
+
+#### MoveBall.cs
  ```
 using System.Collections;
 using System.Collections.Generic;
