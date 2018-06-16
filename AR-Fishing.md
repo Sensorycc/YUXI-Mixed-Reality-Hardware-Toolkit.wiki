@@ -86,7 +86,7 @@ easily considering it is going to be our controller.
 
 ![spacebrew-01](https://user-images.githubusercontent.com/30903573/41499065-fe39a876-717a-11e8-8890-c55d157a6427.jpg)`
 
-**STEP 6 ** - Go back to Unity, set up your cam on top of your fiducial in a way that you have the perfect view and do some fishing with your best bud
+**STEP 6** - Go back to Unity, set up your cam on top of your fiducial in a way that you have the perfect view and do some fishing with your best bud
 
 ![screen](https://user-images.githubusercontent.com/30903573/41499288-c77b163c-717d-11e8-93cd-80875bf58fc6.gif)
 
