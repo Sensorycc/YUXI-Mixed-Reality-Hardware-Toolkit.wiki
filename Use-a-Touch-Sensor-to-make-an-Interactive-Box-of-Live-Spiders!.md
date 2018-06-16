@@ -50,7 +50,10 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 `toggleCapsule` corresponds to the function `spiderWalk()` which makes the spider walk using the `transform.Translate` function.
 
 
-### Step 5: Set
+### Step 5: Putting it together in Spacebrew
+*link to basespacebrew file 
+
+### Step 6: 
 ![](![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true))
 
 ![reaction gif](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/intro.gif)
