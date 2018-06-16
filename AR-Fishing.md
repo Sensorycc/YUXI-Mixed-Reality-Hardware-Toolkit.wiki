@@ -5,11 +5,12 @@ joystick. We used the integrated joystick of the SenseHat, mounted on
 a Raspberry Pi 3 - Model B, and made a simple fishing game with
 two players out of it.
 
-
 In this tutorial you will find all the steps we went through to connect
 SenseHat to Unity using Spacebrew. Once you are set up you can make your 
 own fishing game or use the joystick of the SenseHat to controll your 
 interactive projects.
+
+![](https://user-images.githubusercontent.com/30903573/41499043-82218f7e-717a-11e8-9fb7-95ea53893d09.gif)
 
 **HARDWARE NEEDED**
 - 2 Raspberry Pi 3 - Model B
@@ -86,5 +87,15 @@ D. Edit the Spacebrew Event script to describe what kind of changing you want to
 
 **STEP 5** - Open your spacebrew admin and connect the correct input with the right output
 
+![spacebrew-01](https://user-images.githubusercontent.com/30903573/41499065-fe39a876-717a-11e8-8890-c55d157a6427.jpg)`
+
 **STEP 6 ** - Go back to Unity, set up your cam on top of your fiducial in a way that you 
 have the perfect view and do some fishing with your best bud
+
+![screen](https://user-images.githubusercontent.com/30903573/41499288-c77b163c-717d-11e8-93cd-80875bf58fc6.gif)
+
+![interaction](https://user-images.githubusercontent.com/30903573/41499373-81b98dfc-717f-11e8-9e45-58881feba2c1.gif)
+
+[Python Script for Rasperrby Pi](https://github.com/TheUnpaidIntern/Julius/blob/master/FishingGame-Joystick.py)`
+
+[C# Spacebrew events script for Unity](https://github.com/TheUnpaidIntern/Julius/blob/master/SpacebrewEvents.cs)
