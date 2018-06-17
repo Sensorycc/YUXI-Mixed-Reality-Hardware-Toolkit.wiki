@@ -10,6 +10,7 @@
 * Keep Talking and No One Explodes
 * Story & Ritual Design
 * ARKit in Unity Demo
+* Theta 360 Camera
 
 
 DONEZO:
