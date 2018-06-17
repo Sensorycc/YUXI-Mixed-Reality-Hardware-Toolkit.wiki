@@ -6,9 +6,7 @@ This is a tutorial to set up a mixed reality game using two analog feedback serv
 
 This example will let you build the grey box level of an experience giving you inputs an d outputs on the marble's activity that can be used as a base to build more complex input or output interactions with virtual objects living in unity.
 
-![](mixedreality/IMG_20180615_114732124.jpg)
-
-Pic
+![alt text](https://github.com/smandari/mixedreality/blob/master/IMG_20180615_114732124.jpg "Logo Title Text 1")
 
 ## Part 1. Setting up the hardware
 
