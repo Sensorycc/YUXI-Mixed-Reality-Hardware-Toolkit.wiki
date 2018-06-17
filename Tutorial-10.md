@@ -21,6 +21,8 @@ _To achieve this, we will use Raspberry Pi to connect to servos to Unity using S
 
 ### Circuit
 
+![alt text](https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215354043.jpg "The Circuit")
+
 1. Install the Servo Hat as explained here : https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview
 
 Make sure to : Solder male pins onto the Servo hat to enable it to be mounted onto the Raspberry pi. Also solder a few male pins on the Servo hat to enable connections to the two servo motors. 
@@ -33,9 +35,10 @@ A few differences from the tutorial linked above :
 
 2. Attach the servo hat onto Raspberry pi and connect the two servos on rows 0 and 1 of the servo hat . 
 
-(Pic)
 
 3. To read the servo's potentiometer values, you will need to set up a circuit that transform the analog values from the white wire of your servo into digital values. This is done by setting an Analog to Digital Converter (ADC) circuit using an MCP3008. 
+
+![alt text] (https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215413414.jpg "Connecting the MCP3008")
 
 To do that Place the MCP3008 on a breadboard and follow the instructions in the link below to connect it to the Servo hat.
 
