@@ -51,6 +51,123 @@ The two data that we are sending are the position of the slider and if someone i
 After reading the two values sent from Arduino we need to upload them from Raspberry Pi to Spacebrew.
 The position of the slider is of course a range type but the second value that we are sending from the Arduino is true or false that should be a boolean type, but because we are sending this value through the serial port the string is converted in numbers: 0 and 1. So for this reason we are going to send also this data as range type.
 
+Arduino code:
+
+```C++
+#include <CapacitiveSensor.h> //Simple library to read values from capacitive sensors
+
+const int controlPin1 = 2; //first direction pin - connected to pin 7 on the H-bridge
+const int controlPin2 = 3; //second direction pin - connected to pin 2 on the H-bridge
+const int enablePin = 9; //on/off pin
+const int potPin = A2; //potentiometer pin
+
+int motorEnabled = 0; // Turns the motor on/off
+int motorDirection = 1; // current direction of the motor
+int potVal;
+int i;
+unsigned long timeTo;
+int TOUCH_SENSE_THRESH = 35; //threshold for the touch sensor
+boolean touch;
+
+CapacitiveSensor cs = CapacitiveSensor(6, 7); //initialize the capacitive sensor on pins 6 and 7
+void setup() {
+  cs.set_CS_AutocaL_Millis(0xFFFFFFFF);     // turn off autocalibrate for the touch sensor
+  Serial.begin(9600);
+  pinMode(controlPin1, OUTPUT);
+  pinMode(controlPin2, OUTPUT);
+  pinMode(enablePin, OUTPUT);
+  digitalWrite(controlPin1, HIGH); //start the motor
+  digitalWrite(controlPin2, LOW); //with one direction
+  timeTo = millis();
+}
+
+void loop() {
+  potVal = analogRead(potPin);
+  if (cs.capacitiveSensor(30) > TOUCH_SENSE_THRESH) { //if someone is touching the sensor
+    touch = true;
+    if (potVal > 1010 || potVal < 15) { //when the slider reach one of the extremes change the direction
+      turnOff();
+      motorDirection = !motorDirection; //change direction
+      if (motorDirection == 1) {
+        digitalWrite(controlPin1, HIGH);
+        digitalWrite(controlPin2, LOW);
+      } else {
+        digitalWrite(controlPin1, LOW);
+        digitalWrite(controlPin2, HIGH);
+      }
+
+      while (i < 100) { //this loop is used to allow the slider to exit from the range where the code will change the direction, otherwise it could stuck.
+        i++;
+        turnOn();
+      }
+      i = 0;
+    }
+
+    turnOn(); //these four lines are used to control the speed, switching on and off quicly.
+    delay(5);
+    turnOff();
+    delay(40);
+  } else {
+    touch = false;
+  }
+  if (millis() - timeTo > 200) { //sending values through the serial every 200 milliseconds
+    timeTo = millis();
+    potVal = analogRead(potPin);
+    potVal = map(potVal, 0, 1023, 0, 100); //mapping the values of the potentiometer to the values needed to move the object in Unity
+    Serial.println(potVal); //sending the values through the serial port
+    Serial.println(touch);
+  }
+
+}
+
+void turnOff() { //turn off the motor
+  digitalWrite(enablePin, LOW);
+}
+
+void turnOn() { //turn on the motor
+  digitalWrite(enablePin, HIGH);
+}
+```
+
+Raspberry code:
+
+```python
+#!/usr/bin/env python
+
+import sys
+import time
+import subprocess
+import serial
+from pySpacebrew.spacebrew import Spacebrew
+
+brew = Spacebrew("Raspberry", description="Animate some wifi networks", server="192.168.1.165", port=9000) #initialize spacebrew
+#first argument is the name visualized in spacebrew, then change the server according to the address of your spacebrew server
+brew.addPublisher("touch", "range");
+brew.addPublisher("potVal", "range")
+
+CHECK_FREQ = 0.2 #check mail every 200 milliseconds
+
+ser = serial.Serial('/dev/ttyACM0',9600) #initialize the serial port
+
+try:
+    brew.start()
+    print("Press Ctrl-C to quit.")
+
+    while True:
+        time.sleep(CHECK_FREQ)
+        s = float(ser.readline()) #read the first value and convert from string to float
+        val = int(s) #convert from float to int
+        print val
+        f = ser.readline()
+        print f
+        brew.publish('touch',  f); #publish the two values
+        brew.publish('potVal', val)
+
+finally:
+    brew.stop()
+
+```
+
 ## Step 4: Subscribing data from Spacebrew to Unity
 To map the slider’s movement to the virtual world, we need to connect Unity to Spacebrew. For this project, we used the example MRHW_Proto001 in the Mixed Reality Hardware Toolkit as the basis and downloaded a cat model from the asset store. The movement of the slider will change the position of the cat. More specificly, slider's position controls the cat's x position, and the sense of touch controls the cat's z position, making it move forward. In doing so, we need to add subscribers in the SpacebrewEvents.cs script:
 
