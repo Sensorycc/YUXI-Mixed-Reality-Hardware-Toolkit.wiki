@@ -6,7 +6,9 @@ This is a tutorial to set up a mixed reality game using two analog feedback serv
 
 This example will let you build the grey box level of an experience giving you inputs an d outputs on the marble's activity that can be used as a base to build more complex input or output interactions with virtual objects living in unity.
 
-![alt text](https://github.com/smandari/mixedreality/blob/master/IMG_20180615_114732124.jpg "Logo Title Text 1")
+_To achieve this, we will use Raspberry Pi to connect to servos to Unity using Spacebrew as a broker and a standard computer webcam to project virtual elements on a Mixed Reality Fiducial_
+
+![alt text](https://github.com/smandari/mixedreality/blob/master/IMG_20180615_114732124.jpg "Schema")
 
 ## Part 1. Setting up the hardware
 
