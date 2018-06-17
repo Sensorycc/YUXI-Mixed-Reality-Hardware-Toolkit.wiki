@@ -320,7 +320,7 @@ Make individual scripts for each item that will animate. Then you’ll have to u
 Inside the function OnSpacebrewEvent get the data from Spacebrew and parse the data into a float. The float will then be sent to a custom function into each object’s specific script. We use the same function for all the objects.
 
 ```C#
-		if (_msg.name == "foodPointer") {
+if (_msg.name == "foodPointer") {
 			//print ("Message Received: "+_msg.value);
 			
 			pointerRotation = float.Parse(_msg.value, System.Globalization.CultureInfo.InvariantCulture.NumberFormat);
