@@ -218,5 +218,71 @@ if (_msg.name == "catlistener")
         }
 ```
 
+The overall SpacebrewEvents.cs code:
+
+```C# 
+using UnityEngine;
+using System.Collections;
+
+public class SpacebrewEvents : MonoBehaviour {
+
+	SpacebrewClient sbClient;
+	bool lightState = false;
+    float catpos;
+    float forward = 0.0f;
+
+	void Start () {
+		GameObject go = GameObject.Find ("SpacebrewObject"); // the name of your client object
+		sbClient = go.GetComponent <SpacebrewClient> ();
+
+		// register an event with the client and a callback function here.
+		// COMMON GOTCHA: THIS MUST MATCH THE NAME VALUE YOU TYPED IN THE EDITOR!!
+        sbClient.addEventListener (this.gameObject, "catlistener");
+        sbClient.addEventListener (this.gameObject, "catcatcher");
+	}
+
+	void Update () {
+		
+	}
+
+	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
+        
+		print ("Received Spacebrew Message");
+		print (_msg);
+
+        if (_msg.name == "catlistener")
+        {
+            GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/cat_Eat");
+            print("String "+_msg.value);
+            int x = int.Parse(_msg.value);
+            print("Int " + x);
+            catpos = -(float)x;
+            print(catpos);
+            go.gameObject.transform.position = new Vector3(catpos , 0.0f, forward);
+           
+
+        }
+
+        if (_msg.name == "catcatcher"){
+            print("our value: " + _msg.value);
+            int x = int.Parse(_msg.value);
+            print("Int " + x);
+            if (x == 0)
+            {
+                print("stop");
+                forward = 200.0f;
+
+            } else {
+                print("play");
+                forward = 0.0f;
+
+            }
+            print(forward);
+        }
+    }
+}
+```
+
+
 Now you can run Unity and play with the cat:
 ![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Screen%20Shot%202018-06-14%20at%205.25.11%20PM.png)
