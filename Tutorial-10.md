@@ -299,6 +299,8 @@ public class MoveBall : MonoBehaviour {
 
 ### Moving the Gate when the Servo set up as Input is moved.
 
-The bits are here in the Python code sent and in the SpacebrewEvents Script of Unity but we are still working on the Unity GameObjects side. Feel free to add to this part!
+The bits are here in the Python code and input from the Servos is sent to SpaceBrew. From there it is simple to receive the message in Unity using SpaceBrewEvent script in the SpaceBrew GameObject. 
+
+_We are still working on using that input to make the Gate GameObject move in Unity, but feel free to add to the tutorial if you get the last bit working!_
 
 
