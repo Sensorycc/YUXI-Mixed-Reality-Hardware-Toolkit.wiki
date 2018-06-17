@@ -39,7 +39,67 @@ Then to hook up everything we used the following scheme but without the motor sh
 
 ![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1358.JPG)
 
+We faced a problem in setting the speed of the motor using the analogWrite function so we achieved this using the digitalWrite function switching the motor on and off very quickly. The resulting movement of course is less smooth than what is achievable with the PWM.
+A probable solution to this issue could be the use of a better motor driver such as a motor shield.
+
+
 ## Step 2: Connecting Arduino to Raspberry Pi
-ss
+Now that we set up the Arduino to read the values from the slider we need to send this values to the Raspberry Pi. To do this we can connect the Arduino board to the Raspberry with the USB cable and send the data via Serial port.
+The two data that we are sending are the position of the slider and if someone is touching it or not. To read these values we run a python script into the Raspberry.
 
+## Step 3: Publishing slide pot values to Spacebrew
+After reading the two values sent from Arduino we need to upload them from Raspberry Pi to Spacebrew.
+The position of the slider is of course a range type but the second value that we are sending from the Arduino is true or false that should be a boolean type, but because we are sending this value through the serial port the string is converted in numbers: 0 and 1. So for this reason we are going to send also this data as range type.
 
+## Step 4: Subscribing data from Spacebrew to Unity
+To map the slider’s movement to the virtual world, we need to connect Unity to Spacebrew. For this project, we used the example MRHW_Proto001 in the Mixed Reality Hardware Toolkit as the basis and downloaded a cat model from the asset store. The movement of the slider will change the position of the cat. More specificly, slider's position controls the cat's x position, and the sense of touch controls the cat's z position, making it move forward. In doing so, we need to add subscribers in the SpacebrewEvents.cs script:
+
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Screen%20Shot%202018-06-17%20at%203.18.14%20PM.png)
+
+Define the cat position:
+
+```C# 
+float catpos;
+float forward = 0.0f;
+```
+
+Add event listeners in the setup function:
+
+```C# 
+sbClient.addEventListener (this.gameObject, "catlistener");
+sbClient.addEventListener (this.gameObject, "catcatcher");
+```
+
+Update the OnSpacebrewEvent:
+
+```C# 
+if (_msg.name == "catlistener")
+        {
+            GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/cat_Eat");
+            print("String "+_msg.value);
+            int x = int.Parse(_msg.value);
+            print("Int " + x);
+            catpos = -(float)x;
+            print(catpos);
+            go.gameObject.transform.position = new Vector3(catpos , 0.0f, forward);
+        }
+
+        if (_msg.name == "catcatcher"){
+            print("our value: " + _msg.value);
+            int x = int.Parse(_msg.value);
+            print("Int " + x);
+            if (x == 0)
+            {
+                print("stop");
+                forward = 200.0f;
+
+            } else {
+                print("play");
+                forward = 0.0f;
+            }
+                print(forward);
+        }
+```
+
+Now you can run Unity and play with the cat:
+![](https://github.com/lyxsix/SpacebrewUnity/blob/master/Screen%20Shot%202018-06-14%20at%205.25.11%20PM.png)
