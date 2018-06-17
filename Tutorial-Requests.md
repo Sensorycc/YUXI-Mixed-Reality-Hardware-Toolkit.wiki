@@ -7,6 +7,7 @@
 * Aframe.io and AR.js
 * Google Blocks
 * Job Simulator
+* Keep Talking and No One Explodes
 * Story & Ritual Design
 * ARKit in Unity Demo
 
