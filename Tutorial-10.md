@@ -53,7 +53,7 @@ What is different :
 
 This is what it should look like (refer to circuit photo above to see where the wires go)
 
-![alt text] (https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215413414.jpg "Connecting the MCP3008")
+![alt text](https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215413414.jpg "Connecting the MCP3008")
 
 4. Power the raspberry pi and the servo hat using 5V power plug. 2A are recommended but you can make it work with anything running 5V and at least 600mA for a couple of Servos ;)
 
