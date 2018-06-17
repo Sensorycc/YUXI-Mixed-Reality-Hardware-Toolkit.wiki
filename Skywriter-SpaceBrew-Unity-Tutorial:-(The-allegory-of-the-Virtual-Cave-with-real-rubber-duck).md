@@ -23,7 +23,7 @@ Off the bat we noticed that the resolution of the (x,y,z) position coordinates t
 
 We pulled the test.py from the Skywriter examples and refitted it with a publish script from the native SpaceBrew examples. The python script below is what we used to publish our flicks to Spacebrew.
 
-`#!/usr/bin/env python
+```#!/usr/bin/env python
 
 import signal
 import skywriter
@@ -62,7 +62,7 @@ try:
     signal.pause()
 
 finally:
-    brew.stop()`
+    brew.stop()```
 
 * NOTE: If you load the file into another folder, insure that there is a pySpacebrew folder in the level.
 * NOTE: At this point you should have your skywriter/RPI talking to Spacebrew at the server you specified. You can test the values using “http://spacebrew.github.io/spacebrew.js/spacebrew_string/index.html?server=sandbox.spacebrew.cc&name=cloudString”
@@ -73,7 +73,7 @@ Once we built our unity file with the proper “maze” (or in our case just a w
 
 **littleguy.cs **
 
-`using System.Collections;
+```using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -154,9 +154,9 @@ public class littleguy : MonoBehaviour {
             //virtualstep = "back"; 
             }
         }
-}`
+}```
 
-`using UnityEngine;
+```using UnityEngine;
 using System.Collections;
 
 public class SpacebrewEvents : MonoBehaviour {
@@ -248,7 +248,7 @@ public class SpacebrewEvents : MonoBehaviour {
             }
         }
 	}
-}`
+}```
 * NOTE: Remember your noodles (in Spacebrew) *
 
 # Unity
@@ -257,7 +257,7 @@ Add gravity to both the avatar and the wall. Than add plane as a ground to place
 
 To move the avatar, you will use data from Skywriter HAT, but just for testing, you can use KeyArrows. Code for it:
 
-`using System.Collections;
+```using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 public class MovingObjectCube : MonoBehaviour {
@@ -284,7 +284,7 @@ void Update () {
             transform.Translate  (Vector3.right * moveSpeed * Time.deltaTime);
             print ("move right")
 	 }
-}`
+}```
 
 To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
 
@@ -301,7 +301,7 @@ This is where things all come together, or fall apart. For much better reference
 
 * NOTE: Beware the cold solder * 
 
-`from __future__ import division
+```from __future__ import division
 
 import sys
 import time
@@ -390,7 +390,7 @@ try:
         time.sleep(CHECK_FREQ)
 
 finally:
-    brew.stop()`
+    brew.stop()```
 
 # Challenges, Traps & future directions. 
 
