@@ -33,11 +33,13 @@ There are three things that connect from the slide pot to the Arduino board:
 To control the movement of the slider we used an H-bridge driver (L293D)
 
 
-![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1349.JPG)
+![](https://github.com/Adesign92/SpacebrewUnity/blob/master/dcmotor_bb.png)
+
+
 
 Then to hook up everything we used the following scheme but without the motor shield:
 
-![](https://github.com/lyxsix/SpacebrewUnity/blob/master/DSCF1358.JPG)
+![](https://github.com/Adesign92/SpacebrewUnity/blob/master/DIY_Diagram.jpg)
 
 We faced a problem in setting the speed of the motor using the analogWrite function so we achieved this using the digitalWrite function switching the motor on and off very quickly. The resulting movement of course is less smooth than what is achievable with the PWM.
 A probable solution to this issue could be the use of a better motor driver such as a motor shield.
