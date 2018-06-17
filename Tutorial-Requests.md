@@ -11,6 +11,8 @@
 * Story & Ritual Design
 * ARKit in Unity Demo
 * Theta 360 Camera
+* Brainstorming
+
 
 
 DONEZO:
