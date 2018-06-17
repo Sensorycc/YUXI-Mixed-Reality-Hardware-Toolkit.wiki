@@ -3,6 +3,13 @@
 * Audio in Unity
 * Collide Objects in Unity
 * How to deploy on iPad / iPhone
+* Projection Mapping
+* Aframe.io and AR.js
+* Google Blocks
+* Job Simulator
+* Story & Ritual Design
+* ARKit in Unity Demo
+
 
 DONEZO:
 * Python Basics
