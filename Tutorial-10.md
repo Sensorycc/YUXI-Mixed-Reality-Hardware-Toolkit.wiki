@@ -38,7 +38,6 @@ A few differences from the tutorial linked above :
 
 3. To read the servo's potentiometer values, you will need to set up a circuit that transform the analog values from the white wire of your servo into digital values. This is done by setting an Analog to Digital Converter (ADC) circuit using an MCP3008. 
 
-![alt text] (https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215413414.jpg "Connecting the MCP3008")
 
 To do that Place the MCP3008 on a breadboard and follow the instructions in the link below to connect it to the Servo hat.
 
@@ -52,8 +51,9 @@ What is different :
 
 * What is the potentiometer's middle pin in the example circuit used in the adafruit tutorial is equivalent to your servo's white cable.
 
-This is what it should look like 
-//Pic of MCP circuit
+This is what it should look like (refer to circuit photo above to see where the wires go)
+
+![alt text] (https://github.com/smandari/mixedreality/blob/master/IMG_20180614_215413414.jpg "Connecting the MCP3008")
 
 4. Power the raspberry pi and the servo hat using 5V power plug. 2A are recommended but you can make it work with anything running 5V and at least 600mA for a couple of Servos ;)
 
@@ -66,6 +66,7 @@ This is what it should look like
 3. Add subscriber for servo2, create dummy ping : Add subscriber ‘count_peeps’ in the python code. Go to http://spacebrew.github.io/spacebrew.js/spacebrew_button/index.html?server=192.168.1.165&name=count_peeps. When you click on the button, it creates a dummy ping on the spacebrew page next to subscriber count peeps.
 
 4. Move servo2 depending on boolean from spacebrew ‘count peeps’: Follow the instructions on [here](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/using-the-python-library) to get the servo2 to move. Now you can get the servo to move a certain way when you click the button on spacebrew. 
+
 
 ## Part 2. Building a virtual environment in Unity.
 
@@ -138,8 +139,7 @@ public class MoveBall : MonoBehaviour {
 ```
 After compiling the code, your script box should look like this :
 
-(pic of the script box)
-![alt text](pic address "pic name")
+![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/Screen%20Shot%202018-06-16%20at%2018.52.39.png "Moveball. cs Script Component")
 
 5. You can set the speed to something that suits you, 50 should be enough
 
