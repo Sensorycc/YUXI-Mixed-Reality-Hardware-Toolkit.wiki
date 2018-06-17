@@ -30,7 +30,7 @@ There are three things that connect from the slide pot to the Arduino board:
 2. the potentiometer to read the position of the slider;
 3. the capacitive touch sensor to interact with the slider.
 
-To control the movement of the slider we used an H-bridge driver (L293D)
+To control the movement of the slider we used an H-bridge driver (L293D) hooked up as in the following picture:
 
 
 ![](https://github.com/Adesign92/SpacebrewUnity/blob/master/dcmotor_bb.png)
