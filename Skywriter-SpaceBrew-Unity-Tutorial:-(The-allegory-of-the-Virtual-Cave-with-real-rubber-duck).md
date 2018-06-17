@@ -160,6 +160,7 @@ public class littleguy : MonoBehaviour {
 }
 ```
 
+**littleguy.cs **
 ```
 using UnityEngine;
 using System.Collections;
