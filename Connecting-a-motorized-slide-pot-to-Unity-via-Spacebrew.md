@@ -58,8 +58,8 @@ Arduino code:
 ```C++
 #include <CapacitiveSensor.h> //Simple library to read values from capacitive sensors
 
-const int controlPin1 = 2; //first direction pin - connected to pin 7 on the H-bridge
-const int controlPin2 = 3; //second direction pin - connected to pin 2 on the H-bridge
+const int controlPin1 = 3; //first direction pin - connected to pin 7 on the H-bridge
+const int controlPin2 = 4; //second direction pin - connected to pin 2 on the H-bridge
 const int enablePin = 9; //on/off pin
 const int potPin = A2; //potentiometer pin
 
