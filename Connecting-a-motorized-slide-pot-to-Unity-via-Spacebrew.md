@@ -61,7 +61,7 @@ Arduino code:
 const int controlPin1 = 3; //first direction pin - connected to pin 7 on the H-bridge
 const int controlPin2 = 4; //second direction pin - connected to pin 2 on the H-bridge
 const int enablePin = 9; //on/off pin
-const int potPin = A2; //potentiometer pin
+const int potPin = A0; //potentiometer pin
 
 int motorEnabled = 0; // Turns the motor on/off
 int motorDirection = 1; // current direction of the motor
