@@ -13,7 +13,7 @@ Each group should make their tutorial on their own wiki page
 
   [What-your-tutorial-should-be](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/What-your-tutorial-should-be)
 
-* [Raunaq & Varenya](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-1)
+* [Controlling a Power Relay from Mixed Reality](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Powering-any-device-on-and-off-using-Raspberry-Pi,-SpaceBrew-and-Mixed-Reality)
 * [Connecting a Motorized Slide Pot to Spacebrew and Unity](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
 * [Virtual Wheel of Items with a Physical Knob](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Controlling-a-Virtual-Wheel-of-Items-in-Unity-by-Turning-a-Physical-Knob-Through-a-Servo-Hat-Using-Spacebrew-and-Unity)
 * [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
