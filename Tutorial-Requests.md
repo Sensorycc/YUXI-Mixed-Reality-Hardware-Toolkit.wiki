@@ -7,7 +7,7 @@
 * Aframe.io and AR.js
 * Google Blocks
 * Job Simulator
-* Keep Talking and No One Explodes
+* Keep Talking and Nobody Explodes
 * Story & Ritual Design
 * ARKit in Unity Demo
 * Theta 360 Camera
