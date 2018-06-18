@@ -1,5 +1,7 @@
 This tutorial walks you through the process of connecting a Capacitive Touch Sensor Hat to Spacebrew and visualize the message in Unity. The project was done on MacOS. This tutorial will walk you through how to install the Cap Hat on your Raspberry Pi, have it send messages to Spacebrew, and receive Spacebrew messages in Unity. 
 
+![DEmo_GIF](https://github.com/reubenxdsilva/tutorial-images/blob/master/demo.gif?raw=true)
+
 ![flowchart](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/overview.JPG)
 
 ***
@@ -51,12 +53,15 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 
 
 ### Step 5: Putting it together in Spacebrew
-*link to basespacebrew file 
+* From the Spacebrew server page, link your Raspberry Pi publisher (here named `MRHT_Light_Button`) to both the Unity subscribers `spawn` and `toggleCapsule`. 
 
-### Step 6: 
+### Step 6: Putting it together in real life.
+* Take an alligator clip, clip one end to pin 0 on the hat, and the other to a gross conductive material of your choice.
+* Slip gross thing inside a box, make your friends touch it and watch them squeal in disgust!
+
 ![](![](https://github.com/reubenxdsilva/tutorial-images/blob/master/connect.gif?raw=true))
 
 ![reaction gif](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/intro.gif)
-![DEmo_GIF](https://github.com/reubenxdsilva/tutorial-images/blob/master/demo.gif?raw=true)
+
 
 
