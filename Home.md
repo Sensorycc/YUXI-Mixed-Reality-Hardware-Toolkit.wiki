@@ -22,6 +22,5 @@ Each group should make their tutorial on their own wiki page
 * [AR-Fishing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/AR-Fishing)
 * [Juliana & Sareena](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-8)
 * [Touch Virtual Spiders](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Use-a-Touch-Sensor-to-make-an-Interactive-Box-of-Live-Spiders!)
-* [Using Feedback Servos to influence and monitor the activity of a marble living in Unity.
-](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-10)
+* [Servos Control a Virtual Marble](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-10)
 * [Andrea & Yuxi](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-11)
