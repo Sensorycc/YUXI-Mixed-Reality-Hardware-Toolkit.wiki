@@ -7,7 +7,7 @@ This is a tutorial on how to connect mixed reality world with the physical world
 1x Small Screwdriver (for the PowerSwitch Tail screw terminals)
 
 ### Connecting Raspberry to Spacebrew
-For that you will need to first download [PySpacebrew](https://github.com/Spacebrew/pySpacebrew) library into your project folder in Raspbberry Pi. The code for the Raspberry Pi to intitialize the objects (Raspbberry Pi and Spacebrew) will be as follows.
+For that, you will need to first download [PySpacebrew](https://github.com/Spacebrew/pySpacebrew) library into your project folder in Raspberry Pi. The code for the Raspberry Pi to initialize the objects (Raspberry Pi and Spacebrew) will be as follows.
 
 
 ```
@@ -40,4 +40,33 @@ finally:
 # Image for TailSwitch
 ### Connect PowerSwitch Tail II to Pi
 We will be connecting PowerSwitch Tail II to the Raspberry Pi on the Pin 24.
-You can read more about how it works and its Data sheet at : [Adafruit Website](https://cdn-learn.adafruit.com/downloads/pdf/adafruits-raspberry-pi-lesson-13-power-control.pdf)
+You can read more about how it works and its Datasheet at [Adafruit Website](https://cdn-learn.adafruit.com/downloads/pdf/adafruits-raspberry-pi-lesson-13-power-control.pdf)
+And the code to set the pin 24 as output is as below
+Paste this in #Raspberry Pi Section:
+```
+powerSwitchPin = 24
+GPIO.setup(powerSwitchPin, GPIO.OUT)
+GPIO.output(powerSwitchPin, GPIO.LOW) #To set output as low initially
+```
+
+### Switch On off using Spacebrew Data
+Now we need to connect the spacebrew data to turn the switch on and off.
+We subscribe to 'flipLight' Event in spacebrew, and this will receive true or false as an argument.
+So we will need to create a function to store that value in some global value from which we can turn the light on or off.
+
+```
+#Raspberry Pi
+isLightOn = False #A global variable to call later for switching the lamp on or off
+CHECK_FREQ = 0.1 #Sleep time for the loop
+
+#function to handle the spacebrew data
+def handleBoolean(value):
+    print("Received: "+str(value))
+    global isLightOn
+    if (value == 'true' or str(value) == 'True'):
+        isLightOn = True
+    if (value == 'false' or str(value)== 'False'):
+        isLightOn = False    
+
+#Suscribing to FlipLight and calling handleBoolean when we receive any data.
+brew.subscribe("flipLight", handleBoolean)
