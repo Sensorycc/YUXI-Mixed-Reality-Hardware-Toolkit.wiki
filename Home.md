@@ -16,7 +16,7 @@ Each group should make their tutorial on their own wiki page
 * [Controlling a Power Relay from Mixed Reality](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Powering-any-device-on-and-off-using-Raspberry-Pi,-SpaceBrew-and-Mixed-Reality)
 * [Connecting a Motorized Slide Pot to Spacebrew and Unity](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-Motorized-Slide-Pot-to-Spacebrew-and-Unity)
 * [Virtual Wheel of Items with a Physical Knob](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Controlling-a-Virtual-Wheel-of-Items-in-Unity-by-Turning-a-Physical-Knob-Through-a-Servo-Hat-Using-Spacebrew-and-Unity)
-* [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
+* [weathAR: Weather AR with Motorized Contorl](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/weathAR:-Weather-AR-simulation-using-Raspberry-pi,-Unity-and-Spacebrew)
 * [Skywriter Hat, RPI and the Allegory of the duck](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Skywriter-SpaceBrew-Unity-Tutorial:-(The-allegory-of-the-Virtual-Cave-with-real-rubber-duck))
 * [Surojit & Axel](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
 * [AR-Fishing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/AR-Fishing)
