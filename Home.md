@@ -19,7 +19,7 @@ Each group should make their tutorial on their own wiki page
 * [Shalin & Abhishek](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-4)
 * [Skywriter Hat, RPI and the Allegory of the duck](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Skywriter-SpaceBrew-Unity-Tutorial:-(The-allegory-of-the-Virtual-Cave-with-real-rubber-duck))
 * [Surojit & Axel](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
-* [Micol & Julius](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-7)
+* [AR-Fishing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/AR-Fishing)
 * [Juliana & Sareena](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-8)
 * [Anna & Ruben](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-9)
 * [Using Feedback Servos to influence and monitor the activity of a marble living in Unity.
