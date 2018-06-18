@@ -2,7 +2,6 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 
 ![DEmo_GIF](https://github.com/reubenxdsilva/tutorial-images/blob/master/demo.gif?raw=true)
 
-![flowchart](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/overview.JPG)
 
 ***
 
@@ -54,6 +53,8 @@ This tutorial walks you through the process of connecting a Capacitive Touch Sen
 
 ### Step 5: Putting it together in Spacebrew
 * From the Spacebrew server page, link your Raspberry Pi publisher (here named `MRHT_Light_Button`) to both the Unity subscribers `spawn` and `toggleCapsule`. 
+
+![flowchart](https://raw.githubusercontent.com/reubenxdsilva/tutorial-images/master/overview.JPG)
 
 ### Step 6: Putting it together in real life.
 * Take an alligator clip, clip one end to pin 0 on the hat, and the other to a gross conductive material of your choice.
