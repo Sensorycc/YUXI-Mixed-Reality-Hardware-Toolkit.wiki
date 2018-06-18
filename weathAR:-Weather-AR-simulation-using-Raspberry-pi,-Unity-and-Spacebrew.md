@@ -59,12 +59,10 @@ DCTEST3.py
 `# -*- coding: utf-8 -*-`
 `from Adafruit_MotorHAT import Adafruit_MotorHAT, Adafruit_DCMotor`
 `from pySpacebrew.spacebrew import Spacebrew`
-
 `import time`
 `import atexit`
 `import random`
 `import sys,tty`
-
 `# publish start status - bool`
 `# listen for input to motor - bool`
 `# double check server address`
@@ -77,8 +75,6 @@ DCTEST3.py
 `# key captures the key-code `
     `# based on the input we do something - in this case print something`
 `#not needed for this code`
-
-
 `# create a default object, no changes to I2C address or frequency`
 `mh = Adafruit_MotorHAT(addr=0x60)`
 `lightOn = False`
@@ -89,20 +85,15 @@ DCTEST3.py
     `mh.getMotor(2).run(Adafruit_MotorHAT.RELEASE)`
     `mh.getMotor(3).run(Adafruit_MotorHAT.RELEASE)`
     `mh.getMotor(4).run(Adafruit_MotorHAT.RELEASE)`
-
 `atexit.register(turnOffMotors)`
-
 `################################# DC motor test!`
 `myMotor = mh.getMotor(3)`
-
 `# set the speed to start, from 0 (off) to 255 (max speed)`
 `myMotor.setSpeed(150)`
 `myMotor.run(Adafruit_MotorHAT.FORWARD);`
 `# turn on motor`
 `myMotor.run(Adafruit_MotorHAT.RELEASE);`
-
 `#print(randomTime);`
-
 `def handleBoolean(value):`
     `global lightOn`
     `global keyPress`
@@ -152,7 +143,6 @@ DCTEST3.py
             `myMotor.run(Adafruit_MotorHAT.RELEASE)`
             `brew.publish('startOn',False)`
             `time.sleep(1.0)`
-
 `finally:`
     `brew.stop()`
 
