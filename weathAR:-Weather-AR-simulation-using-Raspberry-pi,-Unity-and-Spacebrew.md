@@ -52,7 +52,7 @@ Make sure pySpacebrew.spacebrew is in the same folder as the python script.
 https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg
 
 
-```````
+
 `DCTEST3.py`
 `#!/usr/bin/python`
 `# -*- coding: utf-8 -*-`
@@ -154,7 +154,7 @@ https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg
 
 `finally:`
     `brew.stop()`
-`````
+
 
 2. PLATFORM CONSTRUCTION
 
