@@ -3,7 +3,7 @@ This is a tutorial on how to connect mixed reality world with the physical world
 # Hardware Needed
 1x Rasberry Pi
 
-1x PowerSwitch Tail II
+[1x PowerSwitch Tail II](https://www.adafruit.com/product/268)
 
 1x Lamp 
 
