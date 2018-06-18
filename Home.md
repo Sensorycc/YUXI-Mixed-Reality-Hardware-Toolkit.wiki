@@ -23,4 +23,4 @@ Each group should make their tutorial on their own wiki page
 * [Popping AR Balloons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Popping-VR-Balloons-with-Adafruit's-Capacitive-Touch-Hat-for-Raspberry-Pi)
 * [Touch Virtual Spiders](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Use-a-Touch-Sensor-to-make-an-Interactive-Box-of-Live-Spiders!)
 * [Servos Control a Virtual Marble](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-10)
-* [Andrea & Yuxi](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-11)
+* [Cat and Mouse: with a motorized slide pot](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-motorized-slide-pot-to-Unity-via-Spacebrew)
