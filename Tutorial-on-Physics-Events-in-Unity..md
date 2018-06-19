@@ -35,6 +35,8 @@ add a new gameObject of a box and position it as a platform in between the egg a
 ### Make a Collision Events Script on the Egg object
 to this script we will add 3 methods:
 
+```C#
+
 	void OnCollisionEnter(Collision collision){
 		Debug.Log("colliion started");
 	}
@@ -47,12 +49,12 @@ to this script we will add 3 methods:
 	{
 		Debug.Log("Exit called...");
 	}
-	
+```
 
 ### Create a Clone Script to add more eggs
 create this script on an empty game object that you can rename cloner. We will make this script with public variables for the GameObjects so that we can drag and drop what we want to clone. Lets start by just making sure we can get spacebar input by adding this to your new Clone Script
 
-```			
+```C#		
     void Update()
     {
         if (Input.GetKeyDown("space"))
@@ -64,7 +66,7 @@ create this script on an empty game object that you can rename cloner. We will m
 
 
 ### Create Public Game Objects for Object to Clone and Start
-```
+```C#
 public class AddElements : MonoBehaviour {
 	public GameObject startGo;
 	public GameObject copyGo;
@@ -72,7 +74,7 @@ public class AddElements : MonoBehaviour {
 
 
 ### Create Instantiate on Spacebar
-```
+```C#
 public class AddElements : MonoBehaviour {
 	public GameObject startGo;
 	public GameObject copyGo;
@@ -94,7 +96,7 @@ public class AddElements : MonoBehaviour {
 
 
 ### Move Instantiate to its own Method
-```
+```C#
 	public void makeObject ()
 	{
 		//Debug.Log("space key was pressed");
@@ -111,7 +113,7 @@ public class AddElements : MonoBehaviour {
 
 ### Use Cloning Script from Egg Object
 
-```
+```C#
 	public GameObject cloneScript;
 	
 	void OnCollisionExit (Collision collision)
@@ -124,7 +126,7 @@ public class AddElements : MonoBehaviour {
 
 ### Activate on exit of floor
 
-```
+```C#
      if(collide.gameObject.name == "floor")        
      {
          //Do Something 
@@ -138,5 +140,7 @@ https://unity3d.com/learn/tutorials/topics/physics/detecting-collisions-oncollis
 https://unity3d.com/learn/tutorials/topics/physics/rigidbodies
 
 https://unity3d.com/learn/tutorials/topics/scripting/getbutton-and-getkey
+
+* Gravity seems slow in unity demo? check here: https://answers.unity.com/questions/619364/gravity-seems-slow.html
 
 -end
