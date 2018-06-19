@@ -177,517 +177,518 @@ Here are the scripts
 
 1. Cloud animation:
 
-`using UnityEngine;`
-`using System.Collections;`
-`public class cloudExperiment2 : MonoBehaviour`
-`{`
-   `public AnimationCurve myCurve;`
+> `using UnityEngine;`
+> `using System.Collections;`
+> `public class cloudExperiment2 : MonoBehaviour`
+> `{`
+>    `public AnimationCurve myCurve;`
 
-    `public float speed = 2f;`
-    `float height = 2.4f;`
-    `float newy = 0f;`
-    
-    `void Update() {`
-            `//get the objects current position and put it in a variable so we can access it later with less code`
-            `Vector3 pos = transform.position;`
-            `//calculate what the new Y position will be`
-            
-            `if(pos.y > -40f){`
-                `newy = pos.y - speed;`
-            `}`
-            `else{`
-                `newy = 30f;`
-            `}`
-            `transform.position = new Vector3(pos.x, newy, pos.z);`
+>     `public float speed = 2f;`
+>     `float height = 2.4f;`
+>     `float newy = 0f;`
+>     
+>     `void Update() {`
+>             `//get the objects current position and put it in a variable so we can access it later with less code`
+>             `Vector3 pos = transform.position;`
+>             `//calculate what the new Y position will be`
+>             
+>             `if(pos.y > -40f){`
+>                 `newy = pos.y - speed;`
+>             `}`
+>             `else{`
+>                 `newy = 30f;`
+>             `}`
+>             `transform.position = new Vector3(pos.x, newy, pos.z);`
 
-            `float newY = Mathf.Sin(Time.deltaTime * speed);`
-            `//set the object's Y to the new calculated Y`
-    `}`
-`}`
+>             `float newY = Mathf.Sin(Time.deltaTime * speed);`
+>             `//set the object's Y to the new calculated Y`
+>     `}`
+> `}`
 
 
 Tornado animation:
 
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using UnityEngine;`
+> `using System.Collections;`
+> `using System.Collections.Generic;`
+> `using UnityEngine;`
 
-`public class capsuleExperiments : MonoBehaviour {`
+> `public class capsuleExperiments : MonoBehaviour {`
 
-    `public float speed = 100.0f;`
-        `public Renderer rend;`
-
-
-    `// Use this for initialization`
-    `void Start () {`
-        `rend = GetComponent<Renderer>();`
-
-    `}`
-    
-    `// Update is called once per frame`
-    `void Update () {`
-        
-
-        `// rotation example`
-        `transform.Rotate(Vector3.up, speed * Time.deltaTime);`
-        
-    `}`
-`}`
-
-4. ADD INTERACTION SCRIPTS TO THE UNITY SOFTWARE: 
-
-To be able to just see the weather for the edge closest to the camera, a script is written in C# and attached to associated game objects.
-
-4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
-
-The associated scripts are attached:
-FindClosest.cs (attached to main camera and calculates closest distance)
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using UnityEngine;`
-
-`public class FindClosest : MonoBehaviour {`
-
-	`void Start () {`
-
-	`}`
-	`// Update is called once per frame`
-	`void Update () {`
-		`FindClosestEnemy ();`
-	`}`
-
-	`void FindClosestEnemy()`
-	`{`
-		
-`// define and locate your gameobjects`
-`GameObject triangleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/triangle/");`
-		
-`GameObject squareEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/square");`
-		
-`GameObject circleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/circle/");`
-		
-`GameObject polygonEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/polygon/");`
-
-`// gameobjects for weather assets	`
-`GameObject rainEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/rain/");`
-		
-`GameObject sunEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/sun");`
-		
-`GameObject lightEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Lightning2/");`
-		
-`GameObject tornadoesEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Container/Capsule/Tornadoes");`
-
-`// set all objects to Active initially`
-		`sunEnemy.gameObject.SetActive(true);`
-		`rainEnemy.gameObject.SetActive(true);`
-		`lightEnemy.gameObject.SetActive(true);`
-		`tornadoesEnemy.gameObject.SetActive(true);`
+>     `public float speed = 100.0f;`
+>         `public Renderer rend;`
 
 
-		`Enemy something1;`
-		`Enemy something2;`
-		`Enemy something3;`
-		`Enemy something4;`
+>     `// Use this for initialization`
+>     `void Start () {`
+>         `rend = GetComponent<Renderer>();`
+
+>     `}`
+>     
+>     `// Update is called once per frame`
+>     `void Update () {`
+>         
+
+>         `// rotation example`
+>         `transform.Rotate(Vector3.up, speed * Time.deltaTime);`
+>         
+>     `}`
+> `}`
+
+> 4. ADD INTERACTION SCRIPTS TO THE UNITY SOFTWARE: 
+
+> To be able to just see the weather for the edge closest to the camera, a script is written in C# and attached to associated game objects.
+
+> 4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
+
+> The associated scripts are attached:
+> FindClosest.cs (attached to main camera and calculates closest distance)
+> `using System.Collections;`
+> `using System.Collections.Generic;`
+> `using UnityEngine;`
+
+> `public class FindClosest : MonoBehaviour {`
+
+> 	`void Start () {`
+
+> 	`}`
+> 	`// Update is called once per frame`
+> 	`void Update () {`
+> 		`FindClosestEnemy ();`
+> 	`}`
+
+> 	`void FindClosestEnemy()`
+> 	`{`
+> 		
+> `// define and locate your gameobjects`
+> `GameObject triangleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/triangle/");`
+> 		
+> `GameObject squareEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/square");`
+> 		
+> `GameObject circleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/circle/");`
+> 		
+> `GameObject polygonEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/polygon/");`
+
+> `// gameobjects for weather assets	`
+> `GameObject rainEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/rain/");`
+> 		
+> `GameObject sunEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/sun");`
+> 		
+> `GameObject lightEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Lightning2/");`
+> 		
+> `GameObject tornadoesEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Container/Capsule/Tornadoes");`
+
+> `// set all objects to Active initially`
+> 		`sunEnemy.gameObject.SetActive(true);`
+> 		`rainEnemy.gameObject.SetActive(true);`
+> 		`lightEnemy.gameObject.SetActive(true);`
+> 		`tornadoesEnemy.gameObject.SetActive(true);`
 
 
-
-`// calculate closest distance		`
-`float distanceToClosestEnemy = Mathf.Infinity;`
-		
-`Enemy closestEnemy = null;`
-		
-`Enemy[] allEnemies = GameObject.FindObjectsOfType<Enemy>();`
-
-		`foreach (Enemy currentEnemy in allEnemies) {`
-			`float distanceToEnemy = (currentEnemy.transform.position - this.transform.position).sqrMagnitude;`
-			`if (distanceToEnemy < distanceToClosestEnemy) {`
-				`distanceToClosestEnemy = distanceToEnemy;`
-				`closestEnemy = currentEnemy;`
-			`}`
-		`}`
-
-		
-            `// print on screen to test `
-		`print ("nearesrt enemy is "+closestEnemy);`
-		`print ("triangle is "+triangleEnemy);`
-
-		`something1 = triangleEnemy.GetComponent<Enemy>();`
-		`something2 = squareEnemy.GetComponent<Enemy>();`
-		`something3 = circleEnemy.GetComponent<Enemy>();`
-		`something4 = polygonEnemy.GetComponent<Enemy>();`
-
-		`if (closestEnemy == something1){`
-			`print("do a thing with the triange!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");`
-			`//set all other objects to inactive`
-
-			`sunEnemy.gameObject.SetActive(false);`
-			`rainEnemy.gameObject.SetActive(false);`
-			`lightEnemy.gameObject.SetActive(false);`
-			
-		`}`
-
-				
-		`if (closestEnemy == something2){`
-			`print("do a thing with the Square/////////////////./../.s/./s.ds/.");`
-                  `// set other objects to inactive`
-
-			`sunEnemy.gameObject.SetActive(false);`
-			`lightEnemy.gameObject.SetActive(false);`
-			`tornadoesEnemy.gameObject.SetActive(false);`
-
-		`}`
-
-				
-		`if (closestEnemy == something3){`
-			`print("do a thing with the circle!0000000000000000000");`
-                  `// set other objects to inactive`
-
-			`sunEnemy.gameObject.SetActive(false);`
-			`tornadoesEnemy.gameObject.SetActive(false);`
-			`rainEnemy.gameObject.SetActive(false);`
-
-
-		`}`
-
-
-		`if (closestEnemy == something4){`
-			`print("do a thing with the polygon____________________________");`
-                  `// set other objects to inactive`
-
-			`tornadoesEnemy.gameObject.SetActive(false);`
-			`rainEnemy.gameObject.SetActive(false);`
-			`lightEnemy.gameObject.SetActive(false);`
+> 		`Enemy something1;`
+> 		`Enemy something2;`
+> 		`Enemy something3;`
+> 		`Enemy something4;`
 
 
 
-		`}`
+> `// calculate closest distance		`
+> `float distanceToClosestEnemy = Mathf.Infinity;`
+> 		
+> `Enemy closestEnemy = null;`
+> 		
+> `Enemy[] allEnemies = GameObject.FindObjectsOfType<Enemy>();`
+
+> 		`foreach (Enemy currentEnemy in allEnemies) {`
+> 			`float distanceToEnemy = (currentEnemy.transform.position - this.transform.position).sqrMagnitude;`
+> 			`if (distanceToEnemy < distanceToClosestEnemy) {`
+> 				`distanceToClosestEnemy = distanceToEnemy;`
+> 				`closestEnemy = currentEnemy;`
+> 			`}`
+> 		`}`
+
+> 		
+>             `// print on screen to test `
+> 		`print ("nearesrt enemy is "+closestEnemy);`
+> 		`print ("triangle is "+triangleEnemy);`
+
+> 		`something1 = triangleEnemy.GetComponent<Enemy>();`
+> 		`something2 = squareEnemy.GetComponent<Enemy>();`
+> 		`something3 = circleEnemy.GetComponent<Enemy>();`
+> 		`something4 = polygonEnemy.GetComponent<Enemy>();`
+
+> 		`if (closestEnemy == something1){`
+> 			`print("do a thing with the triange!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");`
+> 			`//set all other objects to inactive`
+
+> 			`sunEnemy.gameObject.SetActive(false);`
+> 			`rainEnemy.gameObject.SetActive(false);`
+> 			`lightEnemy.gameObject.SetActive(false);`
+> 			
+> 		`}`
+
+> 				
+> 		`if (closestEnemy == something2){`
+> 			`print("do a thing with the Square/////////////////./../.s/./s.ds/.");`
+>                   `// set other objects to inactive`
+
+> 			`sunEnemy.gameObject.SetActive(false);`
+> 			`lightEnemy.gameObject.SetActive(false);`
+> 			`tornadoesEnemy.gameObject.SetActive(false);`
+
+> 		`}`
+
+> 				
+> 		`if (closestEnemy == something3){`
+> 			`print("do a thing with the circle!0000000000000000000");`
+>                   `// set other objects to inactive`
+
+> 			`sunEnemy.gameObject.SetActive(false);`
+> 			`tornadoesEnemy.gameObject.SetActive(false);`
+> 			`rainEnemy.gameObject.SetActive(false);`
 
 
-		`//Debug.DrawLine (this.transform.position, closestEnemy.transform.position);`
-	`}`
+> 		`}`
 
-`}`
 
-Enemy.cs (placed on the invisible gameobjects. Does not do anything)
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using UnityEngine;`
+> 		`if (closestEnemy == something4){`
+> 			`print("do a thing with the polygon____________________________");`
+>                   `// set other objects to inactive`
 
-`public class Enemy : MonoBehaviour {`
+> 			`tornadoesEnemy.gameObject.SetActive(false);`
+> 			`rainEnemy.gameObject.SetActive(false);`
+> 			`lightEnemy.gameObject.SetActive(false);`
 
-	`// Use this for initialization`
-	`void Start () {`
-		
-	`}`
-	
-	`// Update is called once per frame`
-	`void Update () {`
-		
-	`}`
-`}`
+
+
+> 		`}`
+
+
+> 		`//Debug.DrawLine (this.transform.position, closestEnemy.transform.position);`
+> 	`}`
+
+> `}`
+
+> Enemy.cs (placed on the invisible gameobjects. Does not do anything)
+> `using System.Collections;`
+> `using System.Collections.Generic;`
+> `using UnityEngine;`
+
+> `public class Enemy : MonoBehaviour {`
+
+> 	`// Use this for initialization`
+> 	`void Start () {`
+> 		
+> 	`}`
+> 	
+> 	`// Update is called once per frame`
+> 	`void Update () {`
+> 		
+> 	`}`
+> `}`
 
 5. SPACEBREW FILES for interfacing with the spacebrew server
 
 The associated SpacebrewEvents.cs and SpacebrewClient.cs scripts are also included to help unity connect to the spacebrew or a local server. Make sure you have the right server address and portnumbers when connecting to spacebrew or a local server. 
+
 SpacebrewClient.cs
-`using UnityEngine;`
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using WebSocketSharp;`
-`using SimpleJSON;`
-`using System;`
-`using System.Reflection;`
+> ```using UnityEngine;```
+> ```using System.Collections;```
+> ```using System.Collections.Generic;```
+> ```using WebSocketSharp;```
+> ```using SimpleJSON;```
+> ```using System;```
+> ```using System.Reflection;```
 
-`public class SpacebrewClient : MonoBehaviour {`
+> ```public class SpacebrewClient : MonoBehaviour {```
 
-	`[Serializable]`
-	`public class Publisher`
-		`{`
-			`public string name;`
-			`public enum type{`
-				`BOOLEAN = 0,`
-				`STRING = 1,`
-				`RANGE = 2`
-			`};`
-			`public type pubType;`
-			`//public string defaultValue;`
-		`}`
+> 	```[Serializable]```
+> 	```public class Publisher```
+> 		```{```
+> 			```public string name;```
+> 			```public enum type{```
+> 				```BOOLEAN = 0,```
+> 				```STRING = 1,```
+> 				```RANGE = 2```
+> 			```};```
+> 			```public type pubType;```
+> 			```//public string defaultValue;```
+> 		```}```
 
-	`[Serializable]`
-	`public class Subscriber`
-	`{`
-		`public string name;`
-		`public enum type{`
-			`BOOLEAN = 0,`
-			`STRING = 1,`
-			`RANGE = 2`
-		`};`
-		`public type subType;`
-	`}`
+> 	```[Serializable]```
+> 	```public class Subscriber```
+> 	```{```
+> 		```public string name;```
+> 		```public enum type{```
+> 			```BOOLEAN = 0,```
+> 			```STRING = 1,```
+> 			```RANGE = 2```
+> 		```};```
+> 		```public type subType;```
+> 	```}```
 
-	`public class SpacebrewMessage`
-	`{`
-		`public string name;`
-		`public string type;`
-		`public string value;`
-		`public string clientName;`
-	`}`
+> 	```public class SpacebrewMessage```
+> 	```{```
+> 		```public string name;```
+> 		```public string type;```
+> 		```public string value;```
+> 		```public string clientName;```
+> 	```}```
 
-	`public class SpacebrewEvent`
-	`{`
-		`public GameObject sbGo;`
-		`public string sbEvent;`
-	`}`
+> 	```public class SpacebrewEvent```
+> 	```{```
+> 		```public GameObject sbGo;```
+> 		```public string sbEvent;```
+> 	```}```
 
-	`public WebSocket conn;`
-	`public string serverAddress; // you can include the port number so ws://192.168.7.2:9000`
-	`public Publisher[] publishers;`
-	`public Subscriber[] subscribers;`
-	`public string clientName;`
-	`public string descriptionText;`
-	`public ArrayList SpacebrewEvents;`
-	`List<SpacebrewEvent> spacebrewEvents = new List<SpacebrewEvent>();`
-	`List<SpacebrewMessage> spacebrewMsgs = new List<SpacebrewMessage>();`
+> 	```public WebSocket conn;```
+> 	```public string serverAddress; // you can include the port number so ws://192.168.7.2:9000```
+> 	```public Publisher[] publishers;```
+> 	```public Subscriber[] subscribers;```
+> 	```public string clientName;```
+> 	```public string descriptionText;```
+> 	```public ArrayList SpacebrewEvents;```
+> 	```List<SpacebrewEvent> spacebrewEvents = new List<SpacebrewEvent>();```
+> 	```List<SpacebrewMessage> spacebrewMsgs = new List<SpacebrewMessage>();```
 
-	`void Awake() {`
-		`conn = new WebSocket (serverAddress); // removed WebSocket on begin`
-		`conn.OnOpen += (sender, e) => {`
-						`print ("Attempting to open socket");`
-				`};`
+> 	```void Awake() {```
+> 		```conn = new WebSocket (serverAddress); // removed WebSocket on begin```
+> 		```conn.OnOpen += (sender, e) => {```
+> 						```print ("Attempting to open socket");```
+> 				```};```
 
-		`conn.OnMessage += (sender, e) => {`
-			`print (e.Data);`
+> 		```conn.OnMessage += (sender, e) => {```
+> 			```print (e.Data);```
 
-			`// parse the incoming json message from spacebrew`
-			`var N = JSON.Parse(e.Data);`
-			`var cMsg = new SpacebrewMessage();`
-			`cMsg.name = N["message"]["name"];`
-			`cMsg.type = N["message"]["type"];`
-			`cMsg.value = N["message"]["value"];`
-			`cMsg.clientName = N["message"]["clientName"];`
-		
-			`print (cMsg);`
-			`spacebrewMsgs.Add(cMsg);`
-			`//ProcessSpacebrewMessage(cMsg);`
+> 			```// parse the incoming json message from spacebrew```
+> 			```var N = JSON.Parse(e.Data);```
+> 			```var cMsg = new SpacebrewMessage();```
+> 			```cMsg.name = N["message"]["name"];```
+> 			```cMsg.type = N["message"]["type"];```
+> 			```cMsg.value = N["message"]["value"];```
+> 			```cMsg.clientName = N["message"]["clientName"];```
+> 		
+> 			```print (cMsg);```
+> 			```spacebrewMsgs.Add(cMsg);```
+> 			```//ProcessSpacebrewMessage(cMsg);```
 
-`//			if (e.Type == Opcode.Text) {`
-`//				// Do something with e.Data`
-`//				print (e);`
-`//				print (e.Data);`
-`//				return;`
-`//			}`
-`//			`
-`//			if (e.Type == Opcode.Binary) {`
-`//				// Do something with e.RawData`
-`//				return;`
-`//			}`
+> ```//			if (e.Type == Opcode.Text) {```
+> ```//				// Do something with e.Data```
+> ```//				print (e);```
+> ```//				print (e.Data);```
+> ```//				return;```
+> ```//			}```
+> ```//			```
+> ```//			if (e.Type == Opcode.Binary) {```
+> ```//				// Do something with e.RawData```
+> ```//				return;```
+> ```//			}```
 
-		`};`
+> 		```};```
 
-		`conn.OnError += (sender, e) => {`
-			`print ("THERE WAS AN ERROR CONNECTING");`
-			`print (e.Message);`
-		`};`
+> 		```conn.OnError += (sender, e) => {```
+> 			```print ("THERE WAS AN ERROR CONNECTING");```
+> 			```print (e.Message);```
+> 		```};```
 
-		`conn.OnClose += (sender, e) => {`
-			`print ("Connection closed");`
-		`};`
+> 		```conn.OnClose += (sender, e) => {```
+> 			```print ("Connection closed");```
+> 		```};```
 
-		`print ("Attemping to connect to " + serverAddress);`
-		`conn.Connect ();`
+> 		```print ("Attemping to connect to " + serverAddress);```
+> 		```conn.Connect ();```
 
-		`//addPublisher ("power", "boolean", "0");`
-		`//addSubscriber ("hits", "boolean");`
+> 		```//addPublisher ("power", "boolean", "0");```
+> 		```//addSubscriber ("hits", "boolean");```
 
-		`// Connect and send the configuration for the app to Spacebrew`
-		`conn.Send (makeConfig().ToString());`
-	`}`
+> 		```// Connect and send the configuration for the app to Spacebrew```
+> 		```conn.Send (makeConfig().ToString());```
+> 	```}```
 
-	`// You can use these to programatically add publisher and subsribers`
-	`// otherwise you should do it through the editor interface.`
-	`void addPublisher(string _name, string _type, string _default) {`
-		`var P = new JSONClass();`
-		`P ["name"] = _name;`
-		`P ["type"] = _type;`
-`//		if (_default != "") {`
-`//			P ["default"] = _default;`
-`//		}`
-		`//publishers.Add(P);`
-	`}`
-	
-	`void addSubscriber(string _name, string _type) {`
-		`var S = new JSONClass();`
-		`S ["name"] = _name;`
-		`S ["type"] = _type;`
-		`//subscribers.Add(S);`
-	`}`
-	
-	`private JSONClass makeConfig() {`
-		`// Begin the JSON config`
-		`var I = new JSONClass();`
-		`I["name"] = clientName;`
-		`I["description"] = descriptionText;`
-		
-		`// Add all the publishers`
-		`print ("there are " + publishers.Length);`
-		`for (int i = 0; i < publishers.Length; i++) // Loop through List with for`
-		`{`
-			`var O = new JSONClass();`
-			`O["name"] = publishers[i].name;`
-			`string tType = "empty";`
-			`switch ((int)publishers[i].pubType) {`
-			`case 0:`
-				`tType = "boolean";`
-				`break;`
-			`case 1:`
-				`tType = "string";`
-				`break;`
-			`case 2:`
-				`tType = "range";`
-				`break;`
-			`}`
-			`O["type"] = tType;`
-			`O["default"] = "";`
-			`I["publish"] ["messages"][-1] = O;`
-		`}`
-		
-		`// Add all the subscribers`
-		`for (int i = 0; i < subscribers.Length; i++) // Loop through List with for`
-		`{`
-			`var Q = new JSONClass();`
-			`Q["name"] = subscribers[i].name;`
-			`string tType = "empty";`
-			`switch ((int)subscribers[i].subType) {`
-			`case 0:`
-				`tType = "boolean";`
-				`break;`
-			`case 1:`
-				`tType = "string";`
-				`break;`
-			`case 2:`
-				`tType = "range";`
-				`break;`
-			`}`
-			`Q["type"] = tType;`
-			`I["subscribe"] ["messages"][-1] = Q;`
-		`}`
+> 	```// You can use these to programatically add publisher and subsribers```
+> 	```// otherwise you should do it through the editor interface.```
+> 	```void addPublisher(string _name, string _type, string _default) {```
+> 		```var P = new JSONClass();```
+> 		```P ["name"] = _name;```
+> 		```P ["type"] = _type;```
+> ```//		if (_default != "") {```
+> ```//			P ["default"] = _default;```
+> ```//		}```
+> 		```//publishers.Add(P);```
+> 	```}```
+> 	
+> 	```void addSubscriber(string _name, string _type) {```
+> 		```var S = new JSONClass();```
+> 		```S ["name"] = _name;```
+> 		```S ["type"] = _type;```
+> 		```//subscribers.Add(S);```
+> 	```}```
+> 	
+> 	```private JSONClass makeConfig() {```
+> 		```// Begin the JSON config```
+> 		```var I = new JSONClass();```
+> 		```I["name"] = clientName;```
+> 		```I["description"] = descriptionText;```
+> 		
+> 		```// Add all the publishers```
+> 		```print ("there are " + publishers.Length);```
+> 		```for (int i = 0; i < publishers.Length; i++) // Loop through List with for```
+> 		```{```
+> 			```var O = new JSONClass();```
+> 			```O["name"] = publishers[i].name;```
+> 			```string tType = "empty";```
+> 			```switch ((int)publishers[i].pubType) {```
+> 			```case 0:```
+> 				```tType = "boolean";```
+> 				```break;```
+> 			```case 1:```
+> 				```tType = "string";```
+> 				```break;```
+> 			```case 2:```
+> 				```tType = "range";```
+> 				```break;```
+> 			```}```
+> 			```O["type"] = tType;```
+> 			```O["default"] = "";```
+> 			```I["publish"] ["messages"][-1] = O;```
+> 		```}```
+> 		
+> 		```// Add all the subscribers```
+> 		```for (int i = 0; i < subscribers.Length; i++) // Loop through List with for```
+> 		```{```
+> 			```var Q = new JSONClass();```
+> 			```Q["name"] = subscribers[i].name;```
+> 			```string tType = "empty";```
+> 			```switch ((int)subscribers[i].subType) {```
+> 			```case 0:```
+> 				```tType = "boolean";```
+> 				```break;```
+> 			```case 1:```
+> 				```tType = "string";```
+> 				```break;```
+> 			```case 2:```
+> 				```tType = "range";```
+> 				```break;```
+> 			```}```
+> 			```Q["type"] = tType;```
+> 			```I["subscribe"] ["messages"][-1] = Q;```
+> 		```}```
 
-		
-		`// Add everything to config`
-		`var C = new JSONClass();`
-		`C ["config"] = I;`
-		
-		`print("Connection:");`
-		`print(C.ToString());`
-		`print("");`
-		
-		`return C;`
-	`}`
-	
-	`void onOpen() {`
-		
-	`}`
-	
-	`void onClose() {`
-		
-	`}`
+> 		
+> 		```// Add everything to config```
+> 		```var C = new JSONClass();```
+> 		```C ["config"] = I;```
+> 		
+> 		```print("Connection:");```
+> 		```print(C.ToString());```
+> 		```print("");```
+> 		
+> 		```return C;```
+> 	```}```
+> 	
+> 	```void onOpen() {```
+> 		
+> 	```}```
+> 	
+> 	```void onClose() {```
+> 		
+> 	```}```
 
-	`public void addEventListener(GameObject _sbGo, string _event) {`
-		`print ("Adding a listener for " + _event);`
-		`SpacebrewEvent evt = new SpacebrewEvent();`
-		`evt.sbGo = _sbGo;`
-		`evt.sbEvent = _event;`
-		`spacebrewEvents.Add(evt);`
-	`}`
+> 	```public void addEventListener(GameObject _sbGo, string _event) {```
+> 		```print ("Adding a listener for " + _event);```
+> 		```SpacebrewEvent evt = new SpacebrewEvent();```
+> 		```evt.sbGo = _sbGo;```
+> 		```evt.sbEvent = _event;```
+> 		```spacebrewEvents.Add(evt);```
+> 	```}```
 
-	`public void sendMessage(string _name, string _type, string _value) {`
-		`var M = new JSONClass();`
-		`M["clientName"] = clientName;`
-		`M["name"] = _name;`
-		`M["type"] = _type;`
-		`M["value"] = _value;`
+> 	```public void sendMessage(string _name, string _type, string _value) {```
+> 		```var M = new JSONClass();```
+> 		```M["clientName"] = clientName;```
+> 		```M["name"] = _name;```
+> 		```M["type"] = _type;```
+> 		```M["value"] = _value;```
 
-		`var MS = new JSONClass ();`
-		`MS ["message"] = M;`
-		`conn.Send(MS.ToString());`
-		`//        conn.Send (makeConfig().ToString());`
-		
-		`//       {`
-		`//         "message":{`
-		`//           "clientName":"CLIENT NAME (Must match the name in the config statement)",`
-		`//           "name":"PUBLISHER NAME (outgoing messages), SUBSCRIBER NAME (incoming messages)",`
-		`//           "type":"DATA TYPE",`
-		`//           "value":"VALUE",`
-		`//       }`
-		`//   }`
-		
-	`}`
+> 		```var MS = new JSONClass ();```
+> 		```MS ["message"] = M;```
+> 		```conn.Send(MS.ToString());```
+> 		```//        conn.Send (makeConfig().ToString());```
+> 		
+> 		```//       {```
+> 		```//         "message":{```
+> 		```//           "clientName":"CLIENT NAME (Must match the name in the config statement)",```
+> 		```//           "name":"PUBLISHER NAME (outgoing messages), SUBSCRIBER NAME (incoming messages)",```
+> 		```//           "type":"DATA TYPE",```
+> 		```//           "value":"VALUE",```
+> 		```//       }```
+> 		```//   }```
+> 		
+> 	```}```
 
-	`void ProcessSpacebrewMessage(SpacebrewMessage _cMsg) {`
-`//		foreach (SpacebrewEvent element in spacebrewEvents)`
-`//		{`
-`//			//This will now work because you've constrained the generic type V`
-`//			print(element.sbEvent);`
-`//			if (_cMsg.name == element.sbEvent) {`
-`//`
-`//				// if this element subscribes to this event then call it's callback`
-`//				//element.eventCallback`
-`//				//element.sbGo.OnSpacebrewEvent(_cMsg);`
-`//				element.sbGo.SendMessage("OnSpacebrewEvent", _cMsg);`
-`//				//this.GetComponent<SpacebrewEvents>().OnSpacebrewEvent(_cMsg);`
-`//				//this.GetComponent<MyScript>().MyFunction();`
-`//				//print(element.sbGo);`
-`//				//element.sbGo.gameObject.SpacebrewEvent(_cMsg);`
-`//				//element.sbGo.`
-`////				MethodInfo mi = element.sbGo.GetType().GetMethod(element.eventCallback);`
-`//				//mi.Invoke(element.sbGo, null);`
-`//			}`
-`//		}`
-		`if (_cMsg.name == "hits") {`
-			`if (_cMsg.value == "true"){`
-				`print ("do something");`
-					`//pillVisible = !pillVisible;`
-				`}`
-			`}		`
-	`}`
+> 	```void ProcessSpacebrewMessage(SpacebrewMessage _cMsg) {```
+> ```//		foreach (SpacebrewEvent element in spacebrewEvents)```
+> ```//		{```
+> ```//			//This will now work because you've constrained the generic type V```
+> ```//			print(element.sbEvent);```
+> ```//			if (_cMsg.name == element.sbEvent) {```
+> ```//```
+> ```//				// if this element subscribes to this event then call it's callback```
+> ```//				//element.eventCallback```
+> ```//				//element.sbGo.OnSpacebrewEvent(_cMsg);```
+> ```//				element.sbGo.SendMessage("OnSpacebrewEvent", _cMsg);```
+> ```//				//this.GetComponent<SpacebrewEvents>().OnSpacebrewEvent(_cMsg);```
+> ```//				//this.GetComponent<MyScript>().MyFunction();```
+> ```//				//print(element.sbGo);```
+> ```//				//element.sbGo.gameObject.SpacebrewEvent(_cMsg);```
+> ```//				//element.sbGo.```
+> ```////				MethodInfo mi = element.sbGo.GetType().GetMethod(element.eventCallback);```
+> ```//				//mi.Invoke(element.sbGo, null);```
+> ```//			}```
+> ```//		}```
+> 		```if (_cMsg.name == "hits") {```
+> 			```if (_cMsg.value == "true"){```
+> 				```print ("do something");```
+> 					```//pillVisible = !pillVisible;```
+> 				```}```
+> 			```}		```
+> 	```}```
 
-	`// Use this for initialization`
-	`void Start () {`
-		
-	`}`
-	
-	`// Update is called once per frame`
-	`void Update () {`
+> 	```// Use this for initialization```
+> 	```void Start () {```
+> 		
+> 	```}```
+> 	
+> 	```// Update is called once per frame```
+> 	```void Update () {```
 
-		`// go through new messages`
-		`foreach (SpacebrewMessage element in spacebrewMsgs)`
-		`{`
-			`//This will now work because you've constrained the generic type V`
-			`//print(element.sbEvent);`
-			`//if (_cMsg.name == element.sbEvent) {`
-				
-				`// if this element subscribes to this event then call it's callback`
-				`//element.eventCallback`
-				`//element.sbGo.OnSpacebrewEvent(_cMsg);`
-				`//element.sbGo.SendMessage("OnSpacebrewEvent", _cMsg);`
-				`this.GetComponent<SpacebrewEvents>().OnSpacebrewEvent(element);`
-				`//this.GetComponent<MyScript>().MyFunction();`
-				`//print(element.sbGo);`
-				`//element.sbGo.gameObject.SpacebrewEvent(_cMsg);`
-				`//element.sbGo.`
-				`//				MethodInfo mi = element.sbGo.GetType().GetMethod(element.eventCallback);`
-				`//mi.Invoke(element.sbGo, null);`
-			`//}`
-		`}`
-		`spacebrewMsgs.Clear();`
+> 		```// go through new messages```
+> 		```foreach (SpacebrewMessage element in spacebrewMsgs)```
+> 		```{```
+> 			```//This will now work because you've constrained the generic type V```
+> 			```//print(element.sbEvent);```
+> 			```//if (_cMsg.name == element.sbEvent) {```
+> 				
+> 				```// if this element subscribes to this event then call it's callback```
+> 				```//element.eventCallback```
+> 				```//element.sbGo.OnSpacebrewEvent(_cMsg);```
+> 				```//element.sbGo.SendMessage("OnSpacebrewEvent", _cMsg);```
+> 				```this.GetComponent<SpacebrewEvents>().OnSpacebrewEvent(element);```
+> 				```//this.GetComponent<MyScript>().MyFunction();```
+> 				```//print(element.sbGo);```
+> 				```//element.sbGo.gameObject.SpacebrewEvent(_cMsg);```
+> 				```//element.sbGo.```
+> 				```//				MethodInfo mi = element.sbGo.GetType().GetMethod(element.eventCallback);```
+> 				```//mi.Invoke(element.sbGo, null);```
+> 			```//}```
+> 		```}```
+> 		```spacebrewMsgs.Clear();```
 
-		`if (Input.GetKeyDown ("space")) {`
-			`print ("Sending Spacebrew Message");`
-			`//sendMessage();`
-		`}`
-		`//GameObject.Find("pill").renderer.enabled = pillVisible;`
-	`}`
-`}`
+> 		```if (Input.GetKeyDown ("space")) {```
+> 			```print ("Sending Spacebrew Message");```
+> 			```//sendMessage();```
+> 		```}```
+> 		```//GameObject.Find("pill").renderer.enabled = pillVisible;```
+> 	```}```
+> ```}```
 
 
 SpacebrewEvents.cs
