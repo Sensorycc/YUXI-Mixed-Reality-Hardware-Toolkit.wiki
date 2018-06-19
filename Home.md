@@ -20,7 +20,7 @@ Each group should make their tutorial on their own wiki page
 * [Skywriter Hat, RPI and the Allegory of the duck](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Skywriter-SpaceBrew-Unity-Tutorial:-(The-allegory-of-the-Virtual-Cave-with-real-rubber-duck))
 * [Surojit & Axel](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-6)
 * [AR-Fishing](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/AR-Fishing)
-* [Popping AR Balloons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Popping-VR-Balloons-with-Adafruit's-Capacitive-Touch-Hat-for-Raspberry-Pi)
+* [Popping AR Balloons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Popping-AR-Balloons-with-Adafruit's-Capacitive-Touch-Hat-for-Raspberry-Pi)
 * [Touch Virtual Spiders](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Use-a-Touch-Sensor-to-make-an-Interactive-Box-of-Live-Spiders!)
 * [Servos Control a Virtual Marble](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-10)
 * [Cat and Mouse: with a motorized slide pot](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Connecting-a-motorized-slide-pot-to-Unity-via-Spacebrew)
