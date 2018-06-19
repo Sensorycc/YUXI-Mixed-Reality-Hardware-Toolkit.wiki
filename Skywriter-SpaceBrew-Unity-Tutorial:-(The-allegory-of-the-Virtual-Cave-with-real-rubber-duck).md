@@ -23,7 +23,7 @@ Off the bat we noticed that the resolution of the (x,y,z) position coordinates t
 
 We pulled the test.py from the Skywriter examples and refitted it with a publish script from the native SpaceBrew examples. The python script below is what we used to publish our flicks to Spacebrew.
 
-```
+```python
 #!/usr/bin/env python
 
 import signal
@@ -75,7 +75,7 @@ Once we built our unity file with the proper “maze” (or in our case just a w
 
 **littleguy.cs **
 
-```
+```c#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -161,7 +161,7 @@ public class littleguy : MonoBehaviour {
 ```
 
 **littleguy.cs **
-```
+```c#
 using UnityEngine;
 using System.Collections;
 
@@ -264,7 +264,7 @@ Add gravity to both the avatar and the wall. Than add plane as a ground to place
 
 To move the avatar, you will use data from Skywriter HAT, but just for testing, you can use KeyArrows. Code for it:
 
-```
+```c#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -297,7 +297,7 @@ void Update () {
 
 To stop the object (the avatar) when it hits another object (the wall), you need to use OnCollisionEnter script:
 
-```
+```c#
 void OnCollisionEnter(Collision collision) {
     if (collision.gameObject.name == "Wall") {            
     Debug.Log ("Hit Wall");
@@ -312,7 +312,7 @@ This is where things all come together, or fall apart. For much better reference
 
 * NOTE: Beware the cold solder * 
 
-```
+```python
 from __future__ import division
 
 import sys
