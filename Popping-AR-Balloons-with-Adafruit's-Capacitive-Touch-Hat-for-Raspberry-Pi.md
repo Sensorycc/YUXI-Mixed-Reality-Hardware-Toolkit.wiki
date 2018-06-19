@@ -28,7 +28,7 @@ Everytime a sensor input is touched, that data is sent to Spacebrew. We connecte
 
 Below are step-by-step instructions on how to get data from the capacitive touch hat to Spacebrew. 
 
-```
+```python
 import sys
 import time
 
@@ -39,7 +39,7 @@ from pySpacebrew.spacebrew import Spacebrew
 
 First you need to import the appropriate libraries. Make sure the spacebrew library and Adafruit’s MPR121 library is in the same directory. 
 
-```
+```python
 print('Adafruit MPR121 Capacitive Touch Sensor Test')
 
 # Create MPR121 instance.
@@ -53,7 +53,7 @@ if not cap.begin():
 ```
 Create an instance of MPR121, and initialize i2c communication between your raspberry pi and capacitive touch hat shield
 
-```
+```python
 # Setting up Spacebrew
 # Create unique name (ex. "Juliana_Sareena") to identify your Raspberry Pi on Spacebrew
 # The server IP and port are also unique
@@ -67,7 +67,7 @@ To set up spacebrew, create a new instance (we called ours brew). Make sure you 
 
 If you have more than one input (we have two balloons), then you need to publish each one to your Spacebrew variable (“brew”) in this case. We named our identifiers “right Balloon” and “leftBalloon.”
 
-```
+```python
 try:
     brew.start() #start the connection to Spacebrew
     print("Press Ctrl-C to quit.")
@@ -93,7 +93,7 @@ On the Spacebrew side - you can see from the screenshots below that our raspberr
 ![](https://github.com/sareenaavadhany/Image/blob/master/Screen%20Shot%202018-06-15%20at%204.42.10%20PM.png?raw=true)
 
 Below is the entire code:
-```
+```python
 import sys
 import time
 
