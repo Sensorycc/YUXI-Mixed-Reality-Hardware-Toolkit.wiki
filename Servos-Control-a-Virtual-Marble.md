@@ -91,7 +91,7 @@ Player Setup :
 4. Add A new Script Component to the player, name it MoveBall and give it the following C# code :
 
 #### MoveBall.cs
- ```
+ ```c#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -170,7 +170,7 @@ The gist is that we will use collisions to send booleans to other unity scripts 
 5. Create a script named TurnstileTriggerEvent. The script will have a public boolean that could be used by other scripts as well as a public Game Object, which will make the Turnstile listen to our Player.
 
 #### TurnstileTriggerEvent.cs
-```
+```c#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -218,7 +218,7 @@ If you want to add physics to the way the Turnstile is displayed, make the Turns
 First we need to set up the SpaceBrewEvents script so that it can read the public boolean detectionTurnstile.
 
 1. first, enter this at the top of public class SpacebrewEvents : MonoBehaviour 
-```
+```c#
 public class SpacebrewEvents : MonoBehaviour {
 
 	SpacebrewClient sbClient;
@@ -235,7 +235,7 @@ _note that you don't always need bool TurnstilePrevious but it is part of the lo
 
 and in void start of the same script
 
-```
+```c#
 	void Start () {
 
 	GameObject go = GameObject.Find ("SpacebrewObject"); // the name of your client object
@@ -253,7 +253,7 @@ The SpaceBrewEvents script can now access the script running on our Turnstile ob
 
 2. Simply put an if statement in the void update function to publish messages to spacebrew.
 
-```
+```c#
 			if (Tte.detectionTurnstile == true && Tte.detectionTurnstile != TurnstilePrevious)
 			{ 
 			
@@ -277,7 +277,7 @@ Once you have done that :
 1. Look at this piece of the code in the MoveBall script, we already got everything set up and you should be able to understand the logic of how we access the boolean from what is done in step 1 of the previous section.
 
 In MoveBall.cs
-```
+```c#
 public class MoveBall : MonoBehaviour {
 
 	private GateTriggerEvent Gte;
