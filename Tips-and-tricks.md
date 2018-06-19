@@ -15,4 +15,6 @@ Here is a list of helpful tutorials:
 
 * Online code editor: https://glitch.com/
 
+* Add images to a shared github wiki: _if anyone is having trouble linking to images on the tutorial they are creating, it works if you create a separate github repository with your images and then take that image link and insert that link into your tutorial (google drive photos for me wasn’t working yesterday)_
 
+* https://rubberduckdebugging.com/
