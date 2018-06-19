@@ -25,7 +25,7 @@ Here is a list of helpful tutorials:
 
 * if you use Sublime Text: https://packagecontrol.io/
 
-* On a mac and want a magical new workflow? ``
+* On a mac and want a magical new workflow? ```
 1. Login to your raspberry pi and run these lines…
 2. sudo apt-get update
 3. sudo apt-get install netatalk
