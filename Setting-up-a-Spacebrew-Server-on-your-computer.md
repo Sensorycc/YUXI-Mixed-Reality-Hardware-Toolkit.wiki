@@ -1,4 +1,4 @@
-Setting up your own space brew server is easy and fun and it can make it much easier when you are making things to connect lines without having to find your publishers and subscribers amoung so many and you can set one up so you can work on Spacebrew where ever you go without connecting to the public sandbox.
+Setting up your own space brew server is easy and fun and it can make it much easier when you are making things to connect lines without having to find your publishers and subscribers among so many and you can set one up so you can work on Spacebrew where ever you go without connecting to the public sandbox.
 
 ### 1. Download the files
 There are two ways you can download the space brew server. https://github.com/Spacebrew/spacebrew or contained withing the Mixed Reality Hardware Toolkit. Once you have downloaded the folder or cloned it from github navigate to the folder you have downloaded. With the Mixed Reality Hardware Toolkit go to this folder within Spacebrew -> spacebrew-master 
@@ -10,8 +10,11 @@ There are two ways you can download the space brew server. https://github.com/Sp
     - `npm install`
   
 ### 3. Run the Server  
-* Open terminal and navigate to the base directory of the spacebrew server  
+* Open terminal and navigate to the base directory of the Spacebrew server  
 * Run the server by using `node node_server_forever.js`  
   
 `node_server_forever.js` vs `node_server.js`
-The first of these two files runs node using the forever-monitor node utility. This utility relaunches the spacebrew server if it crashes and it saves logs of the standard output from the spacebrew server to log files in the data/logs directory.
+The first of these two files runs node using the forever-monitor node utility. This utility relaunches the spacebrew server if it crashes and it saves logs of the standard output from the Spacebrew server to log files in the data/logs directory.
+
+### 4. Find your local IP address
+you will need your local ip address to point the Spacebrew admin interface to the local Spacebrew server. There are a number of ways you can find out your local IP address. One the works on OSX on the terminal is to use `ifconfig |grep inet` this will print out a number of IP address your local one typically starts with 192.168.. you can also look it up via system preferences. Don't forget that your are looking for your local IP address not your external IP address.
