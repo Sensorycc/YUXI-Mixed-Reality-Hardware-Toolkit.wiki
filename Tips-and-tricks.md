@@ -33,3 +33,31 @@ Here is a list of helpful tutorials:
 On your mac go to the finder
 Command-K
 afp://192.168.1.1 (your Raspberry Pi IP address goes there)
+
+Learning Unity Resources:
+[Interface & Essentials - Unity](https://unity3d.com/learn/tutorials/topics/interface-essentials)
+[Roll-a-ball tutorial - Unity](https://unity3d.com/learn/tutorials/s/roll-ball-tutorial)
+[Hello Unity 01 : Deconstructing Darkness - YouTube](https://www.youtube.com/watch?v=7bPQ9L0hvXM)
+
+Programming in Unity:
+[Scripting - Unity](https://unity3d.com/learn/tutorials/s/scripting)
+Raycasting - [Let’s Try: Shooting with Raycasts (article) - Unity](https://unity3d.com/learn/tutorials/projects/lets-try-assignments/lets-try-shooting-raycasts-article?playlist=41639)
+[PushyPixels - YouTube](https://www.youtube.com/user/PushyPixels)
+https://hackr.io/tutorials/learn-unity
+[Unity C# and Shader Tutorials](https://catlikecoding.com/unity/tutorials/)
+https://www.youtube.com/user/Brackeys
+
+Udemy:
+[Complete C# Unity Developer 3D - Learn to Code Making Games | Udemy](https://www.udemy.com/unitycourse2/learn/v4/overview)
+
+Raspberry Pi Resources:
+[Python Programming Tutorials](https://pythonprogramming.net/introduction-raspberry-pi-tutorials/)
+[Raspberry Pi : Adafruit Industries, Unique & fun DIY electronics and kits](https://www.adafruit.com/index.php?main_page=category&cPath=105)
+https://projects.raspberrypi.org/en/
+[Overview | Adafruit’s Raspberry Pi Lesson 5. Using a Console Cable | Adafruit Learning System](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable)
+[Overview | Adafruit’s Raspberry Pi Lesson 3. Network Setup | Adafruit Learning System](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup)
+[Overview | Adafruit’s Raspberry Pi Lesson 6. Using SSH | Adafruit Learning System](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh)
+[Overview | Processing on the Raspberry Pi & PiTFT | Adafruit Learning System](https://learn.adafruit.com/processing-on-the-raspberry-pi-and-pitft)
+
+Python Resources:
+[Learn Python - Free Interactive Python Tutorial](https://www.learnpython.org/)
