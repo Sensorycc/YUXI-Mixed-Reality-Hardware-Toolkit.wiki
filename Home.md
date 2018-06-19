@@ -8,6 +8,8 @@ Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
 
 [Tutorial on Physics Events in Unity](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-on-Physics-Events-in-Unity.)
 
+[Setting up Spacebrew server on your computer](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Setting-up-a-Spacebrew-Server-on-your-computer)
+
 ## Tutorials: 
 Each group should make their tutorial on their own wiki page
 
