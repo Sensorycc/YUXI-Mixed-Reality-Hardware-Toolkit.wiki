@@ -18,3 +18,9 @@ The first of these two files runs node using the forever-monitor node utility. T
 
 ### 4. Find your local IP address
 you will need your local ip address to point the Spacebrew admin interface to the local Spacebrew server. There are a number of ways you can find out your local IP address. One the works on OSX on the terminal is to use `ifconfig |grep inet` this will print out a number of IP address your local one typically starts with 192.168.. you can also look it up via system preferences. Don't forget that your are looking for your local IP address not your external IP address.
+
+### 5. Point the Spacebrew admin to your server
+Open up the [Spacebrew Admin Panel](http://spacebrew.github.io/spacebrew/admin/admin.html?server=sandbox.spacebrew.cc) and in the URL at the top of the page change where it says sandbox.spacebrew.cc to your local IP Address so it reads `http://spacebrew.github.io/spacebrew/admin/admin.html?server=YourIPAdress` This will now be pointing at your server
+
+### 6. Test it out
+To test it out quickly and easily I would open up the sliders example here: [Spacebrew Sliders](http://spacebrew.github.io/spacebrew.js/spacebrew_slider/index.html?server=sandbox.spacebrew.cc&name=cloudSlider) again in this URL change where it says sandbox.spacebrew.cc to your local IP Address so it reads `http://spacebrew.github.io/spacebrew/admin/admin.html?server=YourIPAdress` This will now be pointing at your server. If it works you should now see this show up in your Admin panel with 3 publishers and 3 subscribers.
