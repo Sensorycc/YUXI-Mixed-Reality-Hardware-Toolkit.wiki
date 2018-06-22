@@ -35,10 +35,9 @@
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
-
+1. feedback 1 Scale of spatial mapping was fun to look at. There's a lot to explore about the artefact of the motion trace. 
+2. The possibility of erasing or disappearing over time is interesting to explore, copying it and sharing as well.
+3. Try to incorporate object detection to further enhance the experience of painting on and around stuff.
 6: **Storybook**, _Chaeri, Sindhu_
 
 1. feedback 1 [replace with your feedback for this team]
