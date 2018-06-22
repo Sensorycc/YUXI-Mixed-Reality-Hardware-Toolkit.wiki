@@ -26,7 +26,7 @@
 
 1. the texturing of the digital objects doesn't allow for a realistic blending in the scene, but that is not necessarily a problem. I would consider the idea of experimenting with semi-transparent materials, and even let multiple animations be visible in the same scene. They might seem a bit ghostlike, and hence convey the concept that all those possible futures coexist "in" that object simultaneously.
 2. I'm still trying to figure out what kind of thing the team trying to explore. From what I saw there is a physical thing with a mobile phone inside which you can shake and trigger an animation of cups with weird behaviour. The weird behaviour of cups was the most interesting part because it was fun. Maybe adding more absurd elements would create more entertainment, if it's a goal of the project. Also, it felt that the team is not aligned which is important especially during the presentations.
-3. Another aspect that could be explored is how the 
+3. Another aspect that could be explored is how the presence of different object in the frame might affect each other's futures. 
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
@@ -35,9 +35,9 @@
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. 
-2. From what I saw during the presentation the project was divided into two big parts - one is a storytelling about the cult and a visual madness which was interesting but immediately raised the feeling that a lot of things going on by itself and not talking in unison. The project as a concept explores a lot of interesting angles and the main goal would be to refine the prototype and agree on the thing you want to test with a people that are coming on Monday or Friday.
-3.
+1. From what I saw during the presentation the project was divided into two big parts - one is a storytelling about the cult and a visual madness which was interesting but immediately raised the feeling that a lot of things going on by itself and not talking in unison. The project as a concept explores a lot of interesting angles and the main goal would be to refine the prototype and agree on the thing you want to test with a people that are coming on Monday or Friday. 
+2. I struggle to find the eye of the duck of this project. Probably the most fascinating element is that kind of third person vision of ourselves merged with the loss of identity.
+3. The lack of control on what is visible while wearing the goggles is quite interesting
 
 6: **Storybook**, _Chaeri, Sindhu_
 
