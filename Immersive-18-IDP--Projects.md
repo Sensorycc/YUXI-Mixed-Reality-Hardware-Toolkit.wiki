@@ -13,12 +13,11 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
  
 4: **T Shirt**, OLC, _Fahmida, Abhishek, Raphael_
 
-5: **Cult**, OLC, _Surojit, Anna, Yuxi, Axel_
+5: **[Cult](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Cult/_edit)**, OLC, _Surojit, Anna, Axel, Yuxi_
 
 6: **Storybook**, OLC, _Chaeri, Sindhu_
 
 7: **DataTrail**, OLC, _Reuben, Juliana, Raunaq_
 
 8: **[Touch](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Touch)**, OLC, _Rina, Julius, Alex_
-
 
