@@ -1,10 +1,10 @@
-# Your Team 
+# Your Team Example
 
-9: **Teaching**, Leading the class through lectures, tutorials, project briefs and feedback, _James, Josh_
+9: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
 
-1. We love the in class tutorials but they would be better if they were also documented online so students could refer back to them
+1. 
 
-1. Its hard to understand slang like "Stoked" make sure your language can be unst
+1. 
 
 
 
