@@ -25,9 +25,8 @@
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. Have you considered using a joystick for the physical interaction?
+2. The model is watching the other model being selected - there is a sense of voyeurism in the interaction. Will this interaction change the feelings of the user, and the way you interact with the product?
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
