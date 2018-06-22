@@ -4,29 +4,24 @@
 
 # Self Reflection:
 
-9: **Example -  Lights and Buttons [REPLACE WITH YOUR TEAM]**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_[REPLACE WITH YOUR TEAM]
-
-
-1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.[REPLACE WITH YOUR SELF FEEDBACK]  
-
-1. Make the software button work in Unity so that it can support the workflow of editing and debugging on computer, many people did not even try the software button because of the steps to upload it to the ipad.[REPLACE WITH YOUR SELF FEEDBACK]
-
-1. We think your Eye of the Duck is the moment when you push the hardware button and the virtual light turns off and on. it is a great moment and tells the story of the possibilities of connecting the physical and virtual. You should celebrate and amplify this moment, maybe make the light cone brighter or the lamp bigger or look at ambient light detection to make it seem more like light.[REPLACE WITH YOUR SELF FEEDBACK]
-
-
+1. Solid concept of having an app made into a tactile experience, lean more into the details of how those things feel.
+2. Dont have the interaction be a big reveal, explain it beforehand, and then allow the user to focus more in the feel of it, instead of trying to guess what it is.
+3. When the weird (?) thing starts to make sense as an interaction.
 
 # Other Teams:
 
 1: **Graffiti**, _Mantas, Federico, Andrea_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. Really good proof of the technology working, the baseline interaction was clear. The collaboration aspect is fun, and encourages exploration.
+2. The way it was presented, where we were encouraged to just draw, made it feel like a drawing app, more than a project about vandalism. Perhaps looking at erasing lines, or providing lines that are already there before you present.
+3. Watching people draw in real-time
+
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. Have you considered using a joystick for the physical interaction?
-2. The model is watching the other model being selected - there is a sense of voyeurism in the interaction. Will this interaction change the feelings of the user, and the way you interact with the product?
+1. The physical reactions are attention grabbing, and it would be interesting to look into how people who aren’t viewing the game in ‘AR’ might be able to join in, or get something out of the experience.
+2. Make the digital representations clearer, without an explanation you don't really have any idea what is going on, or what you are trying to do. Furthermore making the interactions easier, so it doesn’t feel like a game of luck.
+3. The moment the physical objects react to the digital interactions. (the pins falling as the best part, but it doesn’t necessarily have to be pins).
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
