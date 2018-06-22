@@ -4,8 +4,9 @@
 
 # Example -  Lights and Buttons
 
-9: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
+[REPLACE WITH YOUR TEAM]9: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
 
+[REPLACE THESE WITH YOUR SELF FEEDBACK]
 1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.  
 
 1. Make the software button work in Unity so that it can support the workflow of editing and debugging on computer, many people did not even try the software button because of the steps to upload it to the ipad
@@ -18,49 +19,49 @@
 
 1: **Graffiti**, _Mantas, Federico, Andrea_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 6: **Storybook**, _Chaeri, Sindhu_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
 8: **Touch**,  _Rina, Julius, Alex_
 
-1. feedback 1 [replace with your feedback]
-1. feedback 2 [replace with your feedback]
-1. feedback 3 [replace with your feedback]
+1. feedback 1 [replace with your feedback for this team]
+1. feedback 2 [replace with your feedback for this team]
+1. feedback 3 [replace with your feedback for this team]
 
