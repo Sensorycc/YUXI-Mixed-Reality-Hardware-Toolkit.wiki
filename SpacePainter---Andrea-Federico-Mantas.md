@@ -15,14 +15,6 @@
 
 
 
-# Other Teams:
-
-1: **Graffiti**, _Mantas, Federico, Andrea_
-
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
-
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
 1. feedback 1 [replace with your feedback for this team]
