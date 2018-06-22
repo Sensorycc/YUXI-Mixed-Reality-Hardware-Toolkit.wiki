@@ -30,9 +30,9 @@ T-Shirt team
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-
-
- 
+1. I found the concept of using the graphics on the T-shirt as fiducial to expand self expression on a 3D virtual space pretty interesting and I think it came through pretty clearly however I think it would be interesting and worth exploring more all the possibility of having a 3D space, without limiting it to the surface of the fiducial but going beyond and around it
+2. In the demo, the way you would discover the augmented T-Shirt was through a computer. For the next steps, it would be interesting to lean into the way someone would use this to read people’s clothes, and the details of the interaction of being a reader, whether that would be the wearer of the clothing or someone else.
+3. The idea of “augmenting self expression” using fashion and AR is a powerful one, I would lean more into that spirit – I would be interested to see other renders representative of “self-expression” rather than a cityscape which, while interesting, seems like a small step in the opposite of “self expression” (unless you really LOVE New york city) – if that was the case it would have been interesting to have the fiducial as the classic I <3 NYC t-shirt. Think about ways you would ‘self-express’ in AR and tie it a little closer to the fiducial. 
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
