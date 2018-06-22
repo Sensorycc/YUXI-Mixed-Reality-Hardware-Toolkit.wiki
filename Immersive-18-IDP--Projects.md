@@ -7,7 +7,7 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 1: **Graffiti**, OLC, _Mantas, Federico, Andrea_
 
-2: **Bowling**, OLC, _Sareena, Shalin, Varenya_
+2: **[Bowling](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Bowling)**, OLC, _Sareena, Shalin, Varenya_
 
 3: **[Futurecasting](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects/Futurecasting)**, OLC, _Micol, Sami, Jing_
  
