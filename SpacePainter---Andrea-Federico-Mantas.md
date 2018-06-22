@@ -17,15 +17,16 @@
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. It would be extremely interesting in my opinion to match the camera view with the physical world, so that the bowling pins would fall when the ball reaches the area of the screen where they are visible. I have the feeling that this enhance even more the mixture of digital and physical dimensions.
+1. It could be interesting to match the camera view with the physical world, so that the bowling pins would fall when the ball reaches the area of the screen where they are actually visible. This could possibly enhance even more the mixture of digital and physical dimensions.
 2. I think it was a good start an excellent prototype for testing the experience. All core elements are there and working. Few things to think, a time between digital interaction and physical response, maybe a quicker response would create a feeling that both worlds are merged. 
 3. During the demo, I noticed that people immediately raise their eyes to gaze at the physical objects and at that moment you lose them. Another idea would be to test the interaction with a constraint, that you cannot look at the screen while using it might help get insights for further iterations.
 
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-1. the texturing of the digital objects doesn't make them blend in the scene enough, but that is not necessarily a problem. I would consider the idea of experimenting with semi-transparent materials, and even let multiple futures coexist in the same scene. They might seem a bit ghostlike, and hence convey the concept that all those possible futures coexist "in" that object simultaneously.
+1. the texturing of the digital objects doesn't allow for a realistic blending in the scene, but that is not necessarily a problem. I would consider the idea of experimenting with semi-transparent materials, and even let multiple animations be visible in the same scene. They might seem a bit ghostlike, and hence convey the concept that all those possible futures coexist "in" that object simultaneously.
 2. I'm still trying to figure out what kind of thing the team trying to explore. From what I saw there is a physical thing with a mobile phone inside which you can shake and trigger an animation of cups with weird behaviour. The weird behaviour of cups was the most interesting part because it was fun. Maybe adding more absurd elements would create more entertainment, if it's a goal of the project. Also, it felt that the team is not aligned which is important especially during the presentations.
+3. Another aspect that could be explored is how the 
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
