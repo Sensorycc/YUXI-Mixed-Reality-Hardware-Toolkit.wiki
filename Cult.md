@@ -25,9 +25,7 @@
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The experience felt constrained because of the hardware requirements (camera on God’s head and VR goggles for the user
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
