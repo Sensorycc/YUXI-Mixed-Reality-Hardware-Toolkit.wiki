@@ -43,9 +43,9 @@
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The bug of multiple futures happening at the same time should be incorporated into the design.
+2. Explore how the actual likelihood of each event affects the chance of that event showing up in the physical controller. 
+3. Explore alternative physical forms and/or question its physicality.
 
 6: **Storybook**, _Chaeri, Sindhu_
 
