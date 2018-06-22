@@ -4,7 +4,7 @@
 
 # Self Reflection:
 
-9: **Example -  Lights and Buttons [REPLACE WITH YOUR TEAM]**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_[REPLACE WITH YOUR TEAM]
+9: **Example -  Lights and Buttons [REPLACE WITH YOUR TEAM]**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _Surojit, Anna, Axel, Yuxi_[REPLACE WITH YOUR TEAM]
 
 
 1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.[REPLACE WITH YOUR SELF FEEDBACK]  
