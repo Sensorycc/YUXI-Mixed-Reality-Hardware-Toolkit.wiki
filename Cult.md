@@ -53,6 +53,6 @@
 
 8: **Touch**,  _Rina, Julius, Alex_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. Good choice of gross thing.
+2. I like the idea of not being able to see your hand in VR. Would be nice to develop that idea a little.
+3. Smart to use manifesto to set up the context.
