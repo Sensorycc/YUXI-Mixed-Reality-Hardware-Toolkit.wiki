@@ -25,9 +25,10 @@
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. How does the data dump work? What are you collecting?
+2. The idea is super cool! Reminded of defrag-ing a PC
+3. Does “bad data” have a different color or shape vs. “good data”?
+4. What’s the pace at which data is dumped? Do certain circumstances change the rate?
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
