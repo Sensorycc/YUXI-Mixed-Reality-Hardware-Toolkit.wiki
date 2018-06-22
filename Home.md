@@ -1,5 +1,9 @@
 Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
 
+## Projects:
+
+[Immersive 18 IDP Projects](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects)
+
 ## Introduction:
 
 [Tutorial Requests](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-Requests)
