@@ -15,7 +15,7 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 5: **[Cult](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Cult)**, OLC, _Surojit, Anna, Axel, Yuxi_
 
-6: **[Storybook](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects/Storybook)**, OLC, _Chaeri, Sindhu_
+6: **[Storybook](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Storybook)**, OLC, _Chaeri, Sindhu_
 
 7: **DataTrail**, OLC, _Reuben, Juliana, Raunaq_
 
