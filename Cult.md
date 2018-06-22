@@ -41,12 +41,6 @@
 1. feedback 2 [replace with your feedback for this team]
 1. feedback 3 [replace with your feedback for this team]
 
-5: **Cult**, _Surojit, Anna, Yuxi, Axel_
-
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
-
 6: **Storybook**, _Chaeri, Sindhu_
 
 1. feedback 1 [replace with your feedback for this team]
