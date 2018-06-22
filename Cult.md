@@ -19,7 +19,7 @@
 
 1: **Graffiti**, _Mantas, Federico, Andrea_
 
-1. feedback 1 Scale of spatial mapping was fun to look at. There's a lot to explore in 
+1. feedback 1 [replace with your feedback for this team]
 1. feedback 2 [replace with your feedback for this team]
 1. feedback 3 [replace with your feedback for this team]
 
