@@ -18,4 +18,4 @@ Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are co
 
 8: **Touch**, OLC, _Rina, Julius, Alex_
 
-9: **Teaching**, Leading the class through lectures, tutorials, project briefs and feedback, _James, Josh_
+X: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
