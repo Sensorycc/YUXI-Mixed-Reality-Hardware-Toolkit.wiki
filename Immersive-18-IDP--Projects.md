@@ -2,6 +2,9 @@
 Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are correct. **PLEASE MAKE THE TITLE A LINK TO YOUR PAGE** An OLC is a "one line concept" its a simple sentence that describes the core idea of your project. Its similar to an elevator pitch or an abstract but just a single line.
 
 # Projects
+
+X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Example-feedback/_edit)**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
+
 1: **Graffiti**, OLC, _Mantas, Federico, Andrea_
 
 2: **Bowling**, OLC, _Sareena, Shalin, Varenya_
@@ -18,4 +21,4 @@ Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are co
 
 8: **Touch**, OLC, _Rina, Julius, Alex_
 
-X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Example-feedback/_edit)**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
+
