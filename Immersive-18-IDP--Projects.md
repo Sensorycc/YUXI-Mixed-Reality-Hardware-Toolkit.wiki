@@ -1,0 +1,21 @@
+# What
+Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are correct. **PLEASE MAKE THE TITLE A LINK TO YOUR PAGE** An OLC is a "one line concept" its a simple sentence that describes the core idea of your project. Its similar to an elevator pitch or an abstract but just a single line.
+
+# Projects
+1: **Graffiti**, OLC, _Mantas, Federico, Andrea_
+
+2: **Bowling**, OLC, _Sareena, Shalin, Varenya_
+
+3: **Futurecasting**, OLC, _Micol, Sami, Jing_
+ 
+4: **T Shirt**, OLC, _Fahmida, Abhishek, Raphael_
+
+5: **Cult**, OLC, _Surojit, Anna, Yuxi, Axel_
+
+6: **Storybook**, OLC, _Chaeri, Sindhu_
+
+7: **DataTrail**, OLC, _Reuben, Juliana, Raunaq_
+
+8: **Touch**, OLC, _Rina, Julius, Alex_
+
+9: **Teaching**, Leading the class through lectures, tutorials, project briefs and feedback, _James, Josh_
