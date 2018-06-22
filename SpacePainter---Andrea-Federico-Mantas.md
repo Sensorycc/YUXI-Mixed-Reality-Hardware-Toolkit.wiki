@@ -49,7 +49,7 @@
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
 
 1. I think the group gave a great feedback for this team which I agree with. It would be nice to see how the visualisation of invisible elements might bring awareness to people or even surprise. If it's your goal of the project you should spend some time looking at what kind of data travels around you and try to find interesting details that would be helpful for your storytelling.
-2. The traces of ourselves that we leave behind in the form of data are by definition unintelligible. It would be interesting to explore different shapes for the data and get a better understanding of what we leave around: may
+2. Other than the data, could it be interesting to see WHAT actually pulls our data off our devices?
 3. There's an interesting angle that emerged during the feedback and might be worth considering for further exploration, that being the relationship between the environment in which the data are dropped and the action of leaving them there. I can't define it better, but leaving relevant data on a street or at home would give completely different feelings.
 
 8: **Touch**,  _Rina, Julius, Alex_
