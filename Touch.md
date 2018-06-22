@@ -25,37 +25,35 @@
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The glitches really embellished the project, and added to the feeling of fragmenting futures.
+2. The ‘magic’ 8 ball doesn’t really fit with the narrative of the rest of the project, and it would be good to see how that might be changed, or made redundant. Are the futures of the product inherent in them? With the 8 ball, it doesnt really feel like this is the case.
+3. Without the glitching theres no visceral eye of the duck.
+
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The city itself, with models, animations, textures, and colours, was amazing, it made for an AR object that you really wanted to explore, rather than just a representation of something else.
+2. Would be interesting to see more development of what the AR fashion could provide, the idea in the presentation felt quite flat in terms of possible interactions. Theres a bit of a stretch between the ‘general city’ visualisation, and the idea of self expression.
+3. Passive self expression through AR. People can learn more about you if they want, but nothing is forced.
+
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The setting and background story hits the right notes, and helps to ground the project in a humourous yet speculative way.
+2. It didnt seem like there had been much reflection on the social interactions of the project, and there was a sense of surprise when Yuxi said she didn’t feel like a god/cult leader. It would be good to reflect on how the interaction feels from a narrative perspective. The project itself and the story feel disconnected.
+3. Out of body experience, seeing yourself in the third person.
+
 
 6: **Storybook**, _Chaeri, Sindhu_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The interactivity between the characters was cool. Adding potential for openly combining characters would help facilitate exploration of the stories.
+2. Focusing more on the fidelity, rather than adding more characters, would help sell and convey the eye of the duck more. The demo’s fidelity made it really difficult to imagine what the project would actually look like.
+3. The ability to openly make a story your own through play. 
+
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
-
-8: **Touch**,  _Rina, Julius, Alex_
-
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The physical placement, and colours helped encourage a sense of curiosity in trying to explore the environment.
+2. Confusing that it was me who was dropping the data, and what they were representing, since they were so big and seemed to drop randomly. Maybe third person integration?
+3. Visualising data
 
