@@ -47,9 +47,9 @@ Can we think of something more visceral as an input. Instead of a flick, can we 
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. Great idea for starters. Would be great to have the AR pins overlayed on top of the real pins by using a second fiducial. 
+2. The pins falling, being the eye of the duck should have a bigger shazam moment.
+1. Adapt the physical space to the digital world.
 
 6: **Storybook**, _Chaeri, Sindhu_
 
