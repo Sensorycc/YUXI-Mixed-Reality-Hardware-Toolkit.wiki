@@ -35,6 +35,9 @@ T-Shirt team
 3. The idea of “augmenting self expression” using fashion and AR is a powerful one, I would lean more into that spirit – I would be interested to see other renders representative of “self-expression” rather than a cityscape which, while interesting, seems like a small step in the opposite of “self expression” (unless you really LOVE New york city) – if that was the case it would have been interesting to have the fiducial as the classic I <3 NYC t-shirt. Think about ways you would ‘self-express’ in AR and tie it a little closer to the fiducial. 
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
+1. Great idea.  The concept of only City visualizations doesn't seem alligned with the t-shirt concept.  
+2. Explore different contents or genres, such as movies or sports.
+3. Could be fun to explore how the tshirts would appear in other digital media.
 
 
 
