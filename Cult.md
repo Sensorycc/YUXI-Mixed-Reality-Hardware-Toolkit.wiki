@@ -47,9 +47,9 @@
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. Seeing the unseen is very interesting, even more if you incorporate some interaction with it.
+2. Scale the balls or re shape it into something more abstract because a ball primed us into playing and interacting with them.
+3. Consider visualizing the data flow of other things (maybe other people, other devices).
 
 8: **Touch**,  _Rina, Julius, Alex_
 
