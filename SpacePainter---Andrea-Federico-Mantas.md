@@ -31,7 +31,8 @@
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
 1. The bird's eye view of the city is impactful for sure, but I think it would be interesting at the same time to somehow integrate the graphics of the fiducial in the augmented content instead of covering it completely. Also it could be interesting to explore how other layout of the 3D graphics would work out: particularly around, or even behind who's wearing the t-shirt, as to extend the expression of oneself in the space around.
-2. From what I saw, the project is basically projecting a 3D object on a t-shirt, which worked great. What I really missing during the presentation was a twist "what's next?" and a perspective of a spectator. What kind of social context might it be? I would roleplay a use-case scenario trying to figure out how other people are seeing it and when? Do they want to look at your picture or do they see their own image on your t-shirt? Adding an element of interaction between owners of those t-shirts and design the possible behaviour might be interesting.
+2. From what I saw, the project is basically projecting a 3D object on a t-shirt, which worked great. What I really missing during the presentation was a twist "what's next?" and a perspective of a spectator. What kind of social context might it be? I would roleplay a use-case scenario trying to figure out how other people are seeing it and when? Do they want to look at your picture or do they see their own image on your t-shirt? Adding an element of interaction between owners of those t-shirts and design the possible behavior might be interesting.
+3. The perspective from which this project should be experienced is definitely an aspect that could be explored further. Is it an experience for who's wearing the t-shirt, or more for who's looking at the wearer's projected AR personality?
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
