@@ -19,6 +19,6 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 7: **DataTrail**, OLC, _Reuben, Juliana, Raunaq_
 
-8: **Touch**, OLC, _Rina, Julius, Alex_
+8: **[Touch](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Touch)**, OLC, _Rina, Julius, Alex_
 
 
