@@ -11,7 +11,7 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 3: **[Futurecasting](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects/Futurecasting)**, OLC, _Micol, Sami, Jing_
  
-4: **T Shirt**, OLC, _Fahmida, Abhishek, Raphael_
+4: **[T Shirt] (https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/T-Shirt,-Fahmida,-Abhishek,-Raphael)**, OLC, _Fahmida, Abhishek, Raphael_
 
 5: **[Cult](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Cult)**, OLC, _Surojit, Anna, Axel, Yuxi_
 
