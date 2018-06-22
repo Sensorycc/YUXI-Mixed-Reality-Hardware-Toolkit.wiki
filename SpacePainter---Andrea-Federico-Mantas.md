@@ -17,27 +17,27 @@
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. It would be extremely interesting in my opinion to match the camera view with the physical world, so that the bowling pins would fall when the ball reaches the area of the screen where they are visible. I have the feeling that this enhance even more the mixture of digital and physical dimensions.
+2. I think it was a good start an excellent prototype for testing the experience. All core elements are there and working. Few things to think, a time between digital interaction and physical response, maybe a quicker response would create a feeling that both worlds are merged. 
+3. During the demo, I noticed that people immediately raise their eyes to gaze at the physical objects and at that moment you lose them. Another idea would be to test the interaction with a constraint, that you cannot look at the screen while using it might help get insights for further iterations.
+
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-1. For graffiti to take the most advantage of the 3D space, it would be very powerful to be able to use occlusion to put the user or view in the middle of the 3D graffiti – though this may be a huge technical challenge, the payoff could be huge. 
-2. There is something interesting in the way the demo turned into tracking someone movement in the building and going through the walls, and this opens interesting possibilities to pivot the concept. For example, it would be interesting what could be learned from watching someone go inside the building from the point of view of someone standing outside and what it could reveal about the building. 
-3. I think a place worth exploring is the role of time in your project, with the passing of time would all the graffiti remain as they were when they were done because we are in a virtual world or would they feel the effect of time as they would in the physical world? In both cases I think it can be interesting to think about the layering of the graffiti, could it be possible to interact with them and bring to surface one we choose to see it in its complexity or would the new layer erase what is below (as it happens in the physical world)?
+1. the texturing of the digital objects doesn't make them blend in the scene enough, but that is not necessarily a problem. I would consider the idea of experimenting with semi-transparent materials, and even let multiple futures coexist in the same scene. They might seem a bit ghostlike, and hence convey the concept that all those possible futures coexist "in" that object simultaneously.
+2. I'm still trying to figure out what kind of thing the team trying to explore. From what I saw there is a physical thing with a mobile phone inside which you can shake and trigger an animation of cups with weird behaviour. The weird behaviour of cups was the most interesting part because it was fun. Maybe adding more absurd elements would create more entertainment, if it's a goal of the project. Also, it felt that the team is not aligned which is important especially during the presentations.
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The bird's eye view of the city is impactful for sure, but I think it would be interesting at the same time to somehow integrate the graphics of the fiducial in the augmented content instead of covering it completely. Also it could be interesting to explore how other layout of the 3D graphics would work out: particularly around, or even behind who's wearing the t-shirt, as to extend the expression of oneself in the space around.
+2. From what I saw, the project is basically projecting a 3D object on a t-shirt, which worked great. What I really missing during the presentation was a twist "what's next?" and a perspective of a spectator. What kind of social context might it be? I would roleplay a use-case scenario trying to figure out how other people are seeing it and when? Do they want to look at your picture or do they see their own image on your t-shirt? Adding an element of interaction between owners of those t-shirts and design the possible behaviour might be interesting.
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
 
-1. feedback 1 Scale of spatial mapping was fun to look at. There's a lot to explore about the artefact of the motion trace. 
-2. The possibility of erasing or disappearing over time is interesting to explore, copying it and sharing as well.
-3. Try to incorporate object detection to further enhance the experience of painting on and around stuff.
+1. 
+2. From what I saw during the presentation the project was divided into two big parts - one is a storytelling about the cult and a visual madness which was interesting but immediately raised the feeling that a lot of things going on by itself and not talking in unison. The project as a concept explores a lot of interesting angles and the main goal would be to refine the prototype and agree on the thing you want to test with a people that are coming on Monday or Friday.
+3.
+
 6: **Storybook**, _Chaeri, Sindhu_
 
 1. feedback 1 [replace with your feedback for this team]
@@ -46,13 +46,12 @@
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. I think the group gave a great feedback for this team which I agree with. It would be nice to see how the visualisation of invisible elements might bring awareness to people or even surprise. If it's your goal of the project you should spend some time looking at what kind of data travels around you and try to find interesting details that would be helpful for your storytelling.
+2. The traces of ourselves that we leave behind in the form of data are by definition unintelligible. It would be interesting to explore different shapes for the data and get a better understanding of what we leave around: may
+3. There's an interesting angle that emerged during the feedback and might be worth considering for further exploration, that being the relationship between the environment in which the data are dropped and the action of leaving them there. I can't define it better, but leaving relevant data on a street or at home would give completely different feelings.
 
 8: **Touch**,  _Rina, Julius, Alex_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. The feeling of the piece of fruit is quite strong compared to the sight of the environment and kind of drives away the attention from the interaction and the connection between that sensory feeling and the interpretation of the action. Showing a hand in the Virtual environment is definitely not a solution, but maybe another digital element to stress the connection between the physical action and the digital representation might help. 
+2. From what I saw the project was an interesting one-time experience, like a magic trick. I think that there is one thing just to represent the interaction in an interesting unexpected way and actually rethink how the interaction might be more interesting without screens. It felt like rethinking the interaction wasn't your point and it was more about entertainment and if so it was really fun, especially to watch people using it and founding out the easter egg.
 
