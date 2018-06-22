@@ -18,4 +18,4 @@ Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are co
 
 8: **Touch**, OLC, _Rina, Julius, Alex_
 
-X: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
+X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Example-feedback/_edit)**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
