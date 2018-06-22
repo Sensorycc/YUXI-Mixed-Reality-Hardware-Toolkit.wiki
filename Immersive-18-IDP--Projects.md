@@ -9,7 +9,7 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 2: **Bowling**, OLC, _Sareena, Shalin, Varenya_
 
-3: **[Futurecasting](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects/Futurecasting/_edit)**, OLC, _Micol, Sami, Jing_
+3: **[Futurecasting](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects/Futurecasting)**, OLC, _Micol, Sami, Jing_
  
 4: **T Shirt**, OLC, _Fahmida, Abhishek, Raphael_
 
