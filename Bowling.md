@@ -34,9 +34,10 @@ Can we think of something more visceral as an input. Instead of a flick, can we 
 
 3: **Futurecasting**, _Micol, Sami, Jing_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
-1. feedback 3 [replace with your feedback for this team]
+1. I want to get this off my chest – I think ice curling would be an incredible application for this, seriously. In general the execution really works, perhaps to make the rolling of the virtual ball more physical you could put objects that reacted to that ball along the way – like a shadow, so the viewers could follow the the path. 
+2. I think that the power of the concept lays in the physical effect a virtual action has, I think it could be interesting to explore the possibility of expanding the interaction to objects in the room, instead of making the bowling pins and having to place them, thinking about the possibility of using elements of the environments as pins (of course for the purpose of the demo it would require a bit of faking but we are designing for the future) I think this could increase the engagement with the game.
+3. The idea of playing a game of throw in XR is really interesting because it takes away the bad aspects of it, which is when someone throws wrong and breaks everything, or just disturbs someone but still makes it tangible like an AR bowling alley wouldn’t. Going further it could be fun to explore the way a project like this can bring playfulness to a public space and how that would transform the space.
+
  
 4: **T Shirt**, _Fahmida, Abhishek, Raphael_
 
