@@ -4,16 +4,19 @@
 
 # Self Reflection:
 
-9: **Example -  Lights and Buttons [REPLACE WITH YOUR TEAM]**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_[REPLACE WITH YOUR TEAM]
+Unity Goals:
+1. Need to make ball disappear and instantiate again so if it fails the person should get another chance to bowl
+2. Try creating a bowling lane
+3. Deflection from objects
 
+Raspberry Pi Goals:
+1. Create a realistic physical bowling space
+2. Experiment and explore soundscapes
+3. Add a points tracker for bowling
+4. Prototype bowling pins to make them grander and more realistic
 
-1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.[REPLACE WITH YOUR SELF FEEDBACK]  
-
-1. Make the software button work in Unity so that it can support the workflow of editing and debugging on computer, many people did not even try the software button because of the steps to upload it to the ipad.[REPLACE WITH YOUR SELF FEEDBACK]
-
-1. We think your Eye of the Duck is the moment when you push the hardware button and the virtual light turns off and on. it is a great moment and tells the story of the possibilities of connecting the physical and virtual. You should celebrate and amplify this moment, maybe make the light cone brighter or the lamp bigger or look at ambient light detection to make it seem more like light.[REPLACE WITH YOUR SELF FEEDBACK]
-
-
+Ultimate Goal:
+Can we think of something more visceral as an input. Instead of a flick, can we have someone throw things?
 
 # Other Teams:
 
