@@ -42,8 +42,8 @@
 
 6: **Storybook**, _Chaeri, Sindhu_
 
-1. feedback 1 [replace with your feedback for this team]
-1. feedback 2 [replace with your feedback for this team]
+1. As a kid I often played with books that had nice drawings as a background for stories that I would lay out on top of them with other physical toys. One question that the project doesn't seems to answer completely is: what role could have the book other than being a fiducial?
+1. The eye of the duck of this project is probably the open ended use of the book. I personally always liked the wolf a lot more than the pigs, and I feel I might not be the only one. Provide agency on how to complete a story and express the preference for a character or the other in a playful way is a very involving experience! 
 1. feedback 3 [replace with your feedback for this team]
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
