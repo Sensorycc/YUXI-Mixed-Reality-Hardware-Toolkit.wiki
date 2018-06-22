@@ -5,7 +5,7 @@ Please **EDIT THIS PAGE** so that your teams **Title, OLC, Team members** are co
 
 X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Example-feedback/_edit)**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
 
-1: **Graffiti**, OLC, _Mantas, Federico, Andrea_
+1: **[SpacePainter](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/SpacePainter---Andrea-Federico-Mantas)**, OLC, _Mantas, Federico, Andrea_
 
 2: **[Bowling](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Bowling)**, OLC, _Sareena, Shalin, Varenya_
 
