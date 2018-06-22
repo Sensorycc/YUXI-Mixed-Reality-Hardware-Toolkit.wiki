@@ -1,21 +1,21 @@
-# What
+# What:
 
 **EACH TEAM is writing 3 pieces of feedback for EVERY OTHER TEAM and their own.** This feedback should be 3 suggestions of what you think they should work on next. Think about what parts of the project are working well that they should double down on. What parts of the demo were confusing or mismatched what they said. And what do you think is the eye of the duck. 
 
-# Example -  Lights and Buttons
+# Self Reflection:
 
-[REPLACE WITH YOUR TEAM]9: **Example -  Lights and Buttons**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_
-
-[REPLACE THESE WITH YOUR SELF FEEDBACK]
-1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.  
-
-1. Make the software button work in Unity so that it can support the workflow of editing and debugging on computer, many people did not even try the software button because of the steps to upload it to the ipad
-
-1. We think your Eye of the Duck is the moment when you push the hardware button and the virtual light turns off and on. it is a great moment and tells the story of the possibilities of connecting the physical and virtual. You should celebrate and amplify this moment, maybe make the light cone brighter or the lamp bigger or look at ambient light detection to make it seem more like light.
+9: **Example -  Lights and Buttons [REPLACE WITH YOUR TEAM]**, Learn to connect sensors and actuators to AR with mixed reality toolkit, _James, Josh_[REPLACE WITH YOUR TEAM]
 
 
+1. Hardware button does not work reliably, Find way to 'debounce' button so that the interaction is more consistent, currently the hardware and software can get out of sync and it is confusing to use.[REPLACE WITH YOUR SELF FEEDBACK]  
 
-# Other Teams
+1. Make the software button work in Unity so that it can support the workflow of editing and debugging on computer, many people did not even try the software button because of the steps to upload it to the ipad.[REPLACE WITH YOUR SELF FEEDBACK]
+
+1. We think your Eye of the Duck is the moment when you push the hardware button and the virtual light turns off and on. it is a great moment and tells the story of the possibilities of connecting the physical and virtual. You should celebrate and amplify this moment, maybe make the light cone brighter or the lamp bigger or look at ambient light detection to make it seem more like light.[REPLACE WITH YOUR SELF FEEDBACK]
+
+
+
+# Other Teams:
 
 1: **Graffiti**, _Mantas, Federico, Andrea_
 
