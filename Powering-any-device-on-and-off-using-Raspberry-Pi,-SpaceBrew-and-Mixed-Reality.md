@@ -29,6 +29,8 @@ brew = Spacebrew("MRSwitch", description="Control light using mixed reality with
 brew.addSubscriber("flipLight", "boolean") #boolean to turn switch on and off
 # brew.addPublisher("buttonPress", "boolean")
 
+![img_0450](https://user-images.githubusercontent.com/36633903/41813952-21291e18-7741-11e8-88f9-d7186176263a.JPG)
+
 
 #Raspberry Pi
 GPIO.setwarnings(False)
