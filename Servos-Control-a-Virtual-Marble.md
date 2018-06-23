@@ -1,7 +1,8 @@
 # Using Feedback Servos to influence and monitor the activity of a marble living in Unity.
 
-![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/physical%20turnstile.gif "Schema")
 ![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/digital%20turnstile.gif "Schema")
+
+![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/physical%20turnstile.gif "Schema")
 
 
 This is a tutorial to set up a mixed reality game using two analog feedback servo motors. These servo motors can be used as a potentiometer to set values in addition to being  just output devices. In this example, the servos are used as input devices allowing you to interact with virtual objects projected on your desk as well as output devices displaying the activity of a virtual object, a marble looping on a path.
