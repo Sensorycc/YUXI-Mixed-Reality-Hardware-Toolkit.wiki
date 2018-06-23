@@ -29,9 +29,6 @@ brew = Spacebrew("MRSwitch", description="Control light using mixed reality with
 brew.addSubscriber("flipLight", "boolean") #boolean to turn switch on and off
 # brew.addPublisher("buttonPress", "boolean")
 
-![img_0450](https://user-images.githubusercontent.com/36633903/41813952-21291e18-7741-11e8-88f9-d7186176263a.JPG)
-
-
 #Raspberry Pi
 GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BCM)
@@ -67,6 +64,9 @@ Now we need to connect the spacebrew data to turn the switch on and off.
 We subscribe to 'flipLight' Event in spacebrew, and this will receive true or false as an argument.
 
 So we will need to create a function to store that value in some global value from which we can turn the light on or off.
+
+![img_0450](https://user-images.githubusercontent.com/36633903/41813952-21291e18-7741-11e8-88f9-d7186176263a.JPG)
+
 
 ```python
 #Raspberry Pi
