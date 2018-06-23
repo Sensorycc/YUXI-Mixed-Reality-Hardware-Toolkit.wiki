@@ -23,46 +23,42 @@ T-Shirt team
 
 2: **Bowling**, _Sareena, Shalin, Varenya_
 
-Feedback 1: The way in which one bowls could feel more intuitive. Perhaps the user tilts the screen down. At the moment, it seems like when the bowler flicks the ball forward, the ball may fly "over" the the pin. The pin and the ball could remain at the same playing field so that when the user flicks forward it simply goes left or right of the pin, rather than having the potential to go over
-Feedback 2: Larger bowling pins, maybe more than two bowling pins falling over, and a larger ‘stage’ for the physical items might add to the experience. 
-Feedback 3: 
+1.  The way in which one bowls could feel more intuitive. Perhaps the user tilts the screen down. At the moment, it seems like when the bowler flicks the ball forward, the ball may fly "over" the the pin. The pin and the ball could remain at the same playing field so that when the user flicks forward it simply goes left or right of the pin, rather than having the potential to go over
+2.  Larger bowling pins, maybe more than two bowling pins falling over, and a larger ‘stage’ for the physical items might add to the experience. 
+3. 
 
 
 
 3: **Futurecasting**, _Micol, Sami, Jing_
-
-Feedback 1: Think about how external elements could influence the object in question. For example, for the mug, could we see someone pick up the mug and smash it? Could a dog jump on the table and flip it over? This would add another, more random dimension to the concept. 
-Feedback 2: The role of the artifact might need to be re-evaluated (the object that was supposed to be 8-ball). It is a very visible object so maybe it could be smaller. The size of it does not add to the experience of seeing a future-cast. It was cool to see the rendering of a virtual cup that looked just like the real cup- it made it feel like the physical world was being rendered virtually, and that was neat. The glitches also made it engaging somehow. 
-Feedback 3:
+1.  Think about how external elements could influence the object in question. For example, for the mug, could we see someone pick up the mug and smash it? Could a dog jump on the table and flip it over? This would add another, more random dimension to the concept. 
+2. The role of the artifact might need to be re-evaluated (the object that was supposed to be 8-ball). It is a very visible object so maybe it could be smaller. The size of it does not add to the experience of seeing a future-cast. It was cool to see the rendering of a virtual cup that looked just like the real cup- it made it feel like the physical world was being rendered virtually, and that was neat. The glitches also made it engaging somehow. 
+3. 
 
 
 
 5: **Cult**, _Surojit, Anna, Yuxi, Axel_
-Feedback 1: Do people have any say over their vision at all? Perhaps there could be a way that the user could influence what the external person (who controls your vision) sees, adding
-Feedback 2: The storytelling was very strong which took people into the immersive experience quite quickly. It would be nice to see perhaps certain activities in action - maybe users are directed to complete a task with the Yuxi head to see what completing the task feels like.
-Feedback 3: 
+1.  Do people have any say over their vision at all? Perhaps there could be a way that the user could influence what the external person (who controls your vision) sees, adding
+2.  The storytelling was very strong which took people into the immersive experience quite quickly. It would be nice to see perhaps certain activities in action - maybe users are directed to complete a task with the Yuxi head to see what completing the task feels like.
+3. 
 
 
 6: **Storybook**, _Chaeri, Sindhu_
-Feedback 1: Could you gamify this concept? It would be interesting to have the user be able to control elements of the plot or have small tasks for the user to complete.
-Feedback 2: It’s very engaging and fun and I could see this capturing the imagination of children quite easily. It might be nice to add a little bit of guideline for the kids to start off  - what can they do with the characters? When does the game end?
-Feedback 3: 
+1.  Could you gamify this concept? It would be interesting to have the user be able to control elements of the plot or have 2.  It’s very engaging and fun and I could see this capturing the imagination of children quite easily. It might be nice to add a little bit of guideline for the kids to start off  - what can they do with the characters? When does the game end?
+3. 
 
 
 
 7: **DataTrail**,  _Reuben, Juliana, Raunaq_
-Feedback 1: It seems hard to quantify the amount of data that is expended. Is there a way to make the total amount of data more comprehensible? 
-Feedback 2: The idea is very intriguing and the story telling is very strong - however the experience did not really convey the story. One thing that remained in my mind is who is the user? The person seeing their data trails for themselves? Seeing it as it’s happening? Or a person that is watching the data trails of other people? It might be nice to see the data spills 
-
-Feedback 3: 
+1.  It seems hard to quantify the amount of data that is expended. Is there a way to make the total amount of data more comprehensible? 
+2.  The idea is very intriguing and the story telling is very strong - however the experience did not really convey the story. One thing that remained in my mind is who is the user? The person seeing their data trails for themselves? Seeing it as it’s happening? Or a person that is watching the data trails of other people? It might be nice to see the data spills 
+3.
 
 
 
 8: **Touch**,  _Rina, Julius, Alex_
-Feedback 1: As discussed in the feedback session, it may be interesting to further play around with how the haptics of the "switch". There could be some distinguishing feel when you swipe left or swipe right. Perhaps the resistance could be increased, or there could be some rumbling sensation that one feels when the user likes or dislikes someone
-Feedback 2: It would be cool to feel a different thing for a couple of apps, instead of just one. That would make it feel more like a "museum" since there are comparisons of textures that the user can leave with. 
-Feedback 3: 
-
+1.  As discussed in the feedback session, it may be interesting to further play around with how the haptics of the "switch". There could be some distinguishing feel when you swipe left or swipe right. Perhaps the resistance could be increased, or there could be some rumbling sensation that one feels when the user likes or dislikes someone
+2.  It would be cool to feel a different thing for a couple of apps, instead of just one. That would make it feel more like a "museum" since there are comparisons of textures that the user can leave with. 
+3. 
 
 --------
 feedback from Futurecasting group: 
