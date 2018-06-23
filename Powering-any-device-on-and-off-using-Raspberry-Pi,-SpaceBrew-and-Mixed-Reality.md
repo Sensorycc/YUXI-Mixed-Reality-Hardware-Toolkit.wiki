@@ -43,7 +43,8 @@ finally:
     brew.stop()
 ```
 
-**Image for PowerSwitch Tail**
+![4-relays-figure-16](https://user-images.githubusercontent.com/36633903/41813929-5ccad1c4-7740-11e8-8c0e-b970383a54b1.png)
+
 ### Connect PowerSwitch Tail II to Pi
 We will be connecting PowerSwitch Tail II to the Raspberry Pi on the Pin 24.
 
