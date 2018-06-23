@@ -15,9 +15,9 @@ T-Shirt team
 
 1: **Graffiti**, _Mantas, Federico, Andrea_
 
-Feedback 1: Consider thinking about new shapes - thicker lines etc - could change the effect and feel of drawing
-Feedback 2: It was a lot of fun to see being able to walk through someone’s paint marks, the experience is very immersive and engaging. I would consider some usability improvements - maybe clearly marking which ipad does the painting and which ipad is for the other person, as well as bigger text to indicate which screen you’re on (or when you’re trying to pick the color
-Feedback 3: 
+1.  Consider thinking about new shapes - thicker lines etc - could change the effect and feel of drawing
+2.  It was a lot of fun to see being able to walk through someone’s paint marks, the experience is very immersive and engaging. I would consider some usability improvements - maybe clearly marking which ipad does the painting and which ipad is for the other person, as well as bigger text to indicate which screen you’re on (or when you’re trying to pick the color
+3.  
 
 
 
