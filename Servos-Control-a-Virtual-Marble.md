@@ -1,7 +1,6 @@
 # Using Feedback Servos to influence and monitor the activity of a marble living in Unity.
 
 ![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/digital%20turnstile.gif "Schema")
-
 ![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/physical%20turnstile.gif "Schema")
 
 
@@ -10,6 +9,9 @@ This is a tutorial to set up a mixed reality game using two analog feedback serv
  One of the servo motors is used as a physical and virtual gate input  to control flow of virtual objects. A second servo is used as a turnstile door acting as an output moving the servo whenever a virtual object comes in contact with it. 
 
 This example will let you build the grey box level of an experience giving you inputs an d outputs on the marble's activity that can be used as a base to build more complex input or output interactions with virtual objects living in unity.
+
+![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/digital%20gate.gif "Schema")
+![alt text](https://github.com/Sam6D/MRServoBridge/blob/master/physical%20gate.gif "Schema")
 
 _To achieve this, we will use Raspberry Pi to connect to servos to Unity using Spacebrew as a broker and a standard computer webcam to project virtual elements on a Mixed Reality Fiducial_
 
