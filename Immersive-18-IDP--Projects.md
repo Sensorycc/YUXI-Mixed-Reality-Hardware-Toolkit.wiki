@@ -15,7 +15,7 @@ X: **[Example Lights and Buttons](https://github.com/Sensorycc/Mixed-Reality-Har
 
 5: **[Cult](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Cult)**, OLC, _Surojit, Anna, Axel, Yuxi_
 
-6: **[Storybook](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Storybook)**, OLC, _Chaeri, Sindhu_
+6: **[Storybook](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Storybook)**, Storybook is an AR storybook experience which allows children to explore their imagination by viewing stories in augmented technology, creating their own endings with interactive characters, and recording their play, _Chaeri, Sindhu_
 
 7: **[DataTrail](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/DataTrail)**, Data Trail visualizes the trace of people’s mobile activity as they move from place to place, _Reuben, Juliana, Raunaq_
 
