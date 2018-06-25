@@ -242,152 +242,151 @@ Tornado animation:
 
 > 4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
 
-> The associated scripts are attached:
-> FindClosest.cs (attached to main camera and calculates closest distance)
-> `using System.Collections;`
-> `using System.Collections.Generic;`
-> `using UnityEngine;`
+ The associated scripts are attached:
+ FindClosest.cs (attached to main camera and calculates closest distance)
+ ```c# 
+ using System.Collections;
+   using System.Collections.Generic;
+   using UnityEngine;
 
-> `public class FindClosest : MonoBehaviour {`
+ public class FindClosest : MonoBehaviour {
 
-> 	`void Start () {`
+    void Start () {
 
-> 	`}`
-> 	`// Update is called once per frame`
-> 	`void Update () {`
-> 		`FindClosestEnemy ();`
-> 	`}`
+        }
+  // Update is called once per frame
+     void Update () {
+      FindClosestEnemy ();
+  	 } 
 
-> 	`void FindClosestEnemy()`
-> 	`{`
-> 		
-> `// define and locate your gameobjects`
-> `GameObject triangleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/triangle/");`
-> 		
-> `GameObject squareEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/square");`
-> 		
-> `GameObject circleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/circle/");`
-> 		
-> `GameObject polygonEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/polygon/");`
+     void FindClosestEnemy()
+	 {
+		
+ // define and locate your gameobjects
+   GameObject triangleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/triangle/");
+  		
+   GameObject squareEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/square");
+  		
+   GameObject circleEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/circle/");
+ 		
+   GameObject polygonEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/polygon/");
 
-> `// gameobjects for weather assets	`
-> `GameObject rainEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/rain/");`
-> 		
-> `GameObject sunEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/sun");`
-> 		
-> `GameObject lightEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Lightning2/");`
-> 		
-> `GameObject tornadoesEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Container/Capsule/Tornadoes");`
+   // gameobjects for weather assets	
+  GameObject rainEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/rain/");
+  		
+  GameObject sunEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/sun");
+  		
+   GameObject lightEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Lightning2/");
+  		
+  GameObject tornadoesEnemy = GameObject.Find("BaseBoARd/YourObjectsGoHere/TestObjectsForBaseboARd/Container/Capsule/Tornadoes");
 
-> `// set all objects to Active initially`
-> 		`sunEnemy.gameObject.SetActive(true);`
-> 		`rainEnemy.gameObject.SetActive(true);`
-> 		`lightEnemy.gameObject.SetActive(true);`
-> 		`tornadoesEnemy.gameObject.SetActive(true);`
-
-
-> 		`Enemy something1;`
-> 		`Enemy something2;`
-> 		`Enemy something3;`
-> 		`Enemy something4;`
+   // set all objects to Active initially
+  		 sunEnemy.gameObject.SetActive(true);
+  		 rainEnemy.gameObject.SetActive(true);
+  		 lightEnemy.gameObject.SetActive(true); 
+  		 tornadoesEnemy.gameObject.SetActive(true);
 
 
-
-> `// calculate closest distance		`
-> `float distanceToClosestEnemy = Mathf.Infinity;`
-> 		
-> `Enemy closestEnemy = null;`
-> 		
-> `Enemy[] allEnemies = GameObject.FindObjectsOfType<Enemy>();`
-
-> 		`foreach (Enemy currentEnemy in allEnemies) {`
-> 			`float distanceToEnemy = (currentEnemy.transform.position - this.transform.position).sqrMagnitude;`
-> 			`if (distanceToEnemy < distanceToClosestEnemy) {`
-> 				`distanceToClosestEnemy = distanceToEnemy;`
-> 				`closestEnemy = currentEnemy;`
-> 			`}`
-> 		`}`
-
-> 		
->             `// print on screen to test `
-> 		`print ("nearesrt enemy is "+closestEnemy);`
-> 		`print ("triangle is "+triangleEnemy);`
-
-> 		`something1 = triangleEnemy.GetComponent<Enemy>();`
-> 		`something2 = squareEnemy.GetComponent<Enemy>();`
-> 		`something3 = circleEnemy.GetComponent<Enemy>();`
-> 		`something4 = polygonEnemy.GetComponent<Enemy>();`
-
-> 		`if (closestEnemy == something1){`
-> 			`print("do a thing with the triange!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");`
-> 			`//set all other objects to inactive`
-
-> 			`sunEnemy.gameObject.SetActive(false);`
-> 			`rainEnemy.gameObject.SetActive(false);`
-> 			`lightEnemy.gameObject.SetActive(false);`
-> 			
-> 		`}`
-
-> 				
-> 		`if (closestEnemy == something2){`
-> 			`print("do a thing with the Square/////////////////./../.s/./s.ds/.");`
->                   `// set other objects to inactive`
-
-> 			`sunEnemy.gameObject.SetActive(false);`
-> 			`lightEnemy.gameObject.SetActive(false);`
-> 			`tornadoesEnemy.gameObject.SetActive(false);`
-
-> 		`}`
-
-> 				
-> 		`if (closestEnemy == something3){`
-> 			`print("do a thing with the circle!0000000000000000000");`
->                   `// set other objects to inactive`
-
-> 			`sunEnemy.gameObject.SetActive(false);`
-> 			`tornadoesEnemy.gameObject.SetActive(false);`
-> 			`rainEnemy.gameObject.SetActive(false);`
-
-
-> 		`}`
-
-
-> 		`if (closestEnemy == something4){`
-> 			`print("do a thing with the polygon____________________________");`
->                   `// set other objects to inactive`
-
-> 			`tornadoesEnemy.gameObject.SetActive(false);`
-> 			`rainEnemy.gameObject.SetActive(false);`
-> 			`lightEnemy.gameObject.SetActive(false);`
+  		 Enemy something1;
+  		 Enemy something2;
+ 		 Enemy something3;
+ 		 Enemy something4;
 
 
 
-> 		`}`
+   // calculate closest distance		
+   float distanceToClosestEnemy = Mathf.Infinity;
+  		
+   Enemy closestEnemy = null;
+  		
+   Enemy[] allEnemies = GameObject.FindObjectsOfType<Enemy>();
+
+  		 foreach (Enemy currentEnemy in allEnemies) {
+  			 float distanceToEnemy = (currentEnemy.transform.position - this.transform.position).sqrMagnitude;
+ 			 if (distanceToEnemy < distanceToClosestEnemy) {
+  				 distanceToClosestEnemy = distanceToEnemy;
+                                 closestEnemy = currentEnemy;
+ }
+ }
+
+ 		
+ // print on screen to test 
+ print ("nearesrt enemy is "+closestEnemy);
+ print ("triangle is "+triangleEnemy);
+
+ something1 = triangleEnemy.GetComponent<Enemy>();
+ something2 = squareEnemy.GetComponent<Enemy>();
+ something3 = circleEnemy.GetComponent<Enemy>();
+ something4 = polygonEnemy.GetComponent<Enemy>();
+
+ if (closestEnemy == something1){
+ print("do a thing with the triange!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
+ //set all other objects to inactive
+
+ sunEnemy.gameObject.SetActive(false);
+ rainEnemy.gameObject.SetActive(false);
+ lightEnemy.gameObject.SetActive(false);
+ 			
+ }
+
+ 				
+ if (closestEnemy == something2){
+ print("do a thing with the Square/////////////////./../.s/./s.ds/.");
+ // set other objects to inactive
+
+ sunEnemy.gameObject.SetActive(false);
+ lightEnemy.gameObject.SetActive(false);
+ tornadoesEnemy.gameObject.SetActive(false);
+
+ }
+
+  				
+ if (closestEnemy == something3){
+ print("do a thing with the circle!0000000000000000000");
+ // set other objects to inactive
+ sunEnemy.gameObject.SetActive(false);
+ tornadoesEnemy.gameObject.SetActive(false);
+ rainEnemy.gameObject.SetActive(false);
 
 
-> 		`//Debug.DrawLine (this.transform.position, closestEnemy.transform.position);`
-> 	`}`
+ }
 
-> `}`
 
-> Enemy.cs (placed on the invisible gameobjects. Does not do anything)
-> `using System.Collections;`
-> `using System.Collections.Generic;`
-> `using UnityEngine;`
+ if (closestEnemy == something4){
+ print("do a thing with the polygon____________________________");
+ // set other objects to inactive
 
-> `public class Enemy : MonoBehaviour {`
+ tornadoesEnemy.gameObject.SetActive(false);
+ rainEnemy.gameObject.SetActive(false);
+ lightEnemy.gameObject.SetActive(false);
+}
 
-> 	`// Use this for initialization`
-> 	`void Start () {`
-> 		
-> 	`}`
-> 	
-> 	`// Update is called once per frame`
-> 	`void Update () {`
-> 		
-> 	`}`
-> `}`
 
+ //Debug.DrawLine (this.transform.position, closestEnemy.transform.position);
+ }
+
+ }
+```
+
+```c#
+Enemy.cs (placed on the invisible gameobjects. Does not do anything)
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+   public class Enemy : MonoBehaviour {
+
+ 	 // Use this for initialization
+  	 void Start () {
+  		
+  	 }
+  	
+ 	 // Update is called once per frame
+ 	 void Update () {
+  	 }
+ }
+```
 5. SPACEBREW FILES for interfacing with the spacebrew server
 
 The associated SpacebrewEvents.cs and SpacebrewClient.cs scripts are also included to help unity connect to the spacebrew or a local server. Make sure you have the right server address and portnumbers when connecting to spacebrew or a local server. 
