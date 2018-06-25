@@ -178,35 +178,35 @@ Here are the scripts
 
 
 1. Cloud animation:
+```c#
+ using UnityEngine;
+ using System.Collections;
+ public class cloudExperiment2 : MonoBehaviour
+ {
+    public AnimationCurve myCurve;
 
-> `using UnityEngine;`
-> `using System.Collections;`
-> `public class cloudExperiment2 : MonoBehaviour`
-> `{`
->    `public AnimationCurve myCurve;`
+public float speed = 2f;
+float height = 2.4f;
+float newy = 0f;
+  
+void Update() {
+//get the objects current position and put it in a variable so we can access it later with less code
+Vector3 pos = transform.position;
+//calculate what the new Y position will be
+             
+               if(pos.y > -40f){
+              newy = pos.y - speed;
+               }
+              else{
+                 newy = 30f;
+              }
+              transform.position = new Vector3(pos.x, newy, pos.z);
 
->     `public float speed = 2f;`
->     `float height = 2.4f;`
->     `float newy = 0f;`
->     
->     `void Update() {`
->             `//get the objects current position and put it in a variable so we can access it later with less code`
->             `Vector3 pos = transform.position;`
->             `//calculate what the new Y position will be`
->             
->             `if(pos.y > -40f){`
->                 `newy = pos.y - speed;`
->             `}`
->             `else{`
->                 `newy = 30f;`
->             `}`
->             `transform.position = new Vector3(pos.x, newy, pos.z);`
-
->             `float newY = Mathf.Sin(Time.deltaTime * speed);`
->             `//set the object's Y to the new calculated Y`
->     `}`
-> `}`
-
+              float newY = Mathf.Sin(Time.deltaTime * speed); 
+               //set the object's Y to the new calculated Y 
+      } 
+ }
+```
 
 Tornado animation:
 
