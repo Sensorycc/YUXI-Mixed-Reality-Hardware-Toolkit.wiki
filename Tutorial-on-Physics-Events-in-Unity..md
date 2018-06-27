@@ -165,7 +165,7 @@ To make this work well what we will do is check to see if we have rolled of the 
 	
 	void OnCollisionExit (Collision collision)
 	{
-           if(collide.gameObject.name == "floor")        
+           if(collision.gameObject.name == "Floor")        
               {
 	      //	Debug.Log("Exit called...");
 	       cloneScript.GetComponent<AddElements>().makeObject();
