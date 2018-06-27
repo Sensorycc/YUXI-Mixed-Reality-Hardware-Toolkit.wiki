@@ -5,17 +5,17 @@
 One of the unique aspects of working in Unity is that it has a built in physics engine. Leaning to think through this engine will allow you to build more in Unity. Today we are just going to quickly go over the physics event system and how it connects with code we can integrate it with what have learned so far.
 
 # Outline:
-Build initial elements the egg and the floor
-Elongate the sphere to an egg shape 
-Add a rigid body component to the egg shape
-Add a platform so the egg rolls down
-Make a Collision Events Script on the Egg object
-Create a Clone Script to add more eggs
-Create Public Game Objects for Object to Clone and Start
-Create Instantiate on Spacebar
-Move Instantiate to its own Method
-Use Cloning Script from Egg Object
-Activate on exit of floor
+* Build initial elements the egg and the floor
+* Elongate the sphere to an egg shape 
+* Add a rigid body component to the egg shape
+* Add a platform so the egg rolls down
+* Make a Collision Events Script on the Egg object
+* Create a Clone Script to add more eggs
+* Create Public Game Objects for Object to Clone and Start
+* Create Instantiate on Spacebar
+* Move Instantiate to its own Method
+* Use Cloning Script from Egg Object
+* Activate on exit of floor
 
 
 ### Build initial elements the egg and the floor
