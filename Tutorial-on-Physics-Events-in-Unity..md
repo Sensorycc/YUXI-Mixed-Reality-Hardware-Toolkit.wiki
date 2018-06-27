@@ -46,7 +46,8 @@ Add a new gameObject of a box and position it as a platform in between the egg a
 ## Make a Collision Events Script on the Egg object
 ![Unity Gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/6_addCollisionScript.gif)
 
-To this script we will add 3 methods:
+So make a new script call Collision Events on the Egg object. To this script we will add 3 functions. 
+If this is working when you hit play it will print that it has hit an object.
 
 ```C#
 
@@ -63,9 +64,15 @@ To this script we will add 3 methods:
 		Debug.Log("Exit called...");
 	}
 ```
+### Add a starting Point for our clones
+![add Cylinder gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/7_addCylinder.gif)
+
+Add a cylinder to the scene and locate it where our egg is right now
 
 ### Create a Clone Script to add more eggs
-create this script on an empty game object that you can rename cloner. We will make this script with public variables for the GameObjects so that we can drag and drop what we want to clone. Lets start by just making sure we can get spacebar input by adding this to your new Clone Script
+![create cloner Script gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/8_CreateClonerScript.gif)
+
+Create this script on an empty game object that we will rename Cloner. We will make this script called AddElements with public variables for the GameObjects so that we can drag and drop what we want to clone. Lets start by just making sure we can get spacebar input by adding this to your new Clone Script
 
 ```C#		
     void Update()
@@ -79,6 +86,10 @@ create this script on an empty game object that you can rename cloner. We will m
 
 
 ### Create Public Game Objects for Object to Clone and Start
+![add objects to clone and where to start gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/9_AddCloneObjects.gif)
+
+Now we are going to create the public game objects. Making these Public allow us to drag and drop objects in the scene to clone. What we will do is make an object called startGo for the starting position GameObject and we will make an object call  copyGo for the game object we are going to copy. Once we have added this to the script and if it all compiles then they will show up in the interface. Then we are going to drag and drop the Cylinder onto the startGo object slot and the Egg onto the copyGo slot.
+
 ```C#
 public class AddElements : MonoBehaviour {
 	public GameObject startGo;
@@ -87,6 +98,11 @@ public class AddElements : MonoBehaviour {
 
 
 ### Create Instantiate on Spacebar
+![Make eggs start on spacebar](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/10_eggsOnSpacebar.gif)
+
+Now we will make a script that will Instantiate aka create a clone off the object we have added as copyGo
+We also need to turn off the capsule collider component of the cylinder object so the eggs don't collide with it but rather come out from it.
+
 ```C#
 public class AddElements : MonoBehaviour {
 	public GameObject startGo;
