@@ -28,16 +28,20 @@ move the sphere to be floating above the box but still in the camera view
 
 
 ### Elongate the sphere to an egg shape 
-
+![Unity Screenshot](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/2_Elongate%20the%20sphere%20to%20an%20egg%20shape.png)
 elongate the box to to a floor shape and rename them both. (I just eyeballed it clicking and dragging with the objects and using Move command on the interface)
 
 ### Add a rigid body component to the egg shape
-do this through add component. his play and your egg should now fall to the floor.
+![Unity Screenshot](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/3_Add%20a%20rigid%20body%20component%20to%20the%20egg%20shape.png)
+![Unity Gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/4_EggFallGif.gif)
+Add a rigid body component to the egg shape through add component. his play and your egg should now fall to the floor.
 
 ### Add a platform so the egg rolls down
-add a new gameObject of a box and position it as a platform in between the egg and the floor tilted so the egg will roll off the platform and land on the floor below and then roll of the whole floor.
+![Unity Gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/5_EggBouncePlatformGif.gif)
+Add a new gameObject of a box and position it as a platform in between the egg and the floor tilted so the egg will roll off the platform and land on the floor below and then roll of the whole floor.
 
 ### Make a Collision Events Script on the Egg object
+![Unity Gif](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/6_addCollisionScript.gif)
 to this script we will add 3 methods:
 
 ```C#
