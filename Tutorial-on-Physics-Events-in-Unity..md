@@ -20,7 +20,7 @@ The assets in this tutoiral are simple enough that we can make them on the fly. 
 
 
 ### Build initial elements the egg and the floor
-![unity screenshot](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/Build%20initial%20elements%20the%20egg%20and%20the%20floor.png)
+![unity screenshot](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/ImagesForWiki/Build%20initial%20elements%20the%20egg%20and%20the%20floor.png)
 
 To the scene add a sphere and a box (GameObject -> 3DObject ->Sphere , GameObject -> 3DObject ->Cube)
 move the sphere to be floating above the box but still in the camera view 
@@ -28,6 +28,7 @@ move the sphere to be floating above the box but still in the camera view
 
 
 ### Elongate the sphere to an egg shape 
+
 elongate the box to to a floor shape and rename them both. (I just eyeballed it clicking and dragging with the objects and using Move command on the interface)
 
 ### Add a rigid body component to the egg shape
