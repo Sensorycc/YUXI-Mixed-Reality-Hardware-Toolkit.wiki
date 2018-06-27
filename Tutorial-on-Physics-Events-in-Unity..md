@@ -1,8 +1,9 @@
 # Tutorial on physics events in Unity.
 
-[Link to files](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial)
-
 One of the unique aspects of working in Unity is that it has a built in physics engine. Leaning to think through this engine will allow you to build more in Unity. Today we are just going to quickly go over the physics event system and how it connects with code we can integrate it with what have learned so far.
+
+### Files
+The assets in this tutoiral are simple enough that we can make them on the fly. For a finished version of this please download it here: [Link to files](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial)
 
 # Outline:
 * Build initial elements the egg and the floor
@@ -19,9 +20,12 @@ One of the unique aspects of working in Unity is that it has a built in physics 
 
 
 ### Build initial elements the egg and the floor
-to the scene add a sphere and a box (GameObject -> 3DObject ->Sphere , GameObject -> 3DObject ->Cube)
+![unity screenshot](https://raw.githubusercontent.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/master/Build%20initial%20elements%20the%20egg%20and%20the%20floor.png)
+
+To the scene add a sphere and a box (GameObject -> 3DObject ->Sphere , GameObject -> 3DObject ->Cube)
 move the sphere to be floating above the box but still in the camera view 
 (I just eyeballed it clicking and dragging with the objects and using Move command on the interface)
+
 
 ### Elongate the sphere to an egg shape 
 elongate the box to to a floor shape and rename them both. (I just eyeballed it clicking and dragging with the objects and using Move command on the interface)
