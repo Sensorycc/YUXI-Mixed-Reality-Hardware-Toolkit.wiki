@@ -156,7 +156,10 @@ What we are going to do here is add a public gameObject call clone script to our
 ```
 
 ### Activate on exit of floor
-// add image and more text here
+
+
+To make this work well what we will do is check to see if we have rolled of the the floor and only if our collision object has the name floor do we create a new object.
+
 ```C#
 	public GameObject cloneScript;
 	
