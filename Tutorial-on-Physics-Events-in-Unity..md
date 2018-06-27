@@ -125,10 +125,12 @@ public class AddElements : MonoBehaviour {
 
 
 ### Move Instantiate to its own Method
+Lets more the Instantiate out of the keydown for spacebar and into its own method so we can call it from another script. The idea is we will call this script when we know the egg exits collision with the floor object.
+
 ```C#
 	public void makeObject ()
 	{
-		//Debug.Log("space key was pressed");
+		//Debug.Log("Make object called");
 		Vector3 startPos;
 		Quaternion startRotation;
 
@@ -141,7 +143,7 @@ public class AddElements : MonoBehaviour {
 
 
 ### Use Cloning Script from Egg Object
-
+What we are going to do here is add a public gameObject call clone script to our collisionFlags script on Egg. This will allow us to drag and drop the Cloner game object to this script. Then we get the script component of that game object and call the makeObject function of that script. Since this on the OnCollisonExit script this will occur every time an object exits collision with another game object. Now the problem with this script is that it will occur not only the time it finished colliding with the floor but also when it rolls off of the platform or if two eggs touch. So often this script will cause an exponential number of eggs to be drawn and for Unity to crash. But this is informative to do so i recommend saving your project and trying this out.
 ```C#
 	public GameObject cloneScript;
 	
@@ -154,15 +156,21 @@ public class AddElements : MonoBehaviour {
 ```
 
 ### Activate on exit of floor
-
+// add image and more text here
 ```C#
-     if(collide.gameObject.name == "floor")        
-     {
-         //Do Something 
-     }
+	public GameObject cloneScript;
+	
+	void OnCollisionExit (Collision collision)
+	{
+           if(collide.gameObject.name == "floor")        
+              {
+	      //	Debug.Log("Exit called...");
+	       cloneScript.GetComponent<AddElements>().makeObject();
+	     }
+        }
 ```
 
-# Make sure objects are Prefabs
+# Resources and Notes
 
 https://unity3d.com/learn/tutorials/topics/physics/detecting-collisions-oncollisionenter
 
