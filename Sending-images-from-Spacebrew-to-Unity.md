@@ -8,6 +8,9 @@ Our particular use case was to use 2d emojis to toggle 3d versions of the same e
 
 DISCLAIMER: We are aware there are probably many other ways, probably better ways of achieving this result so we encourage you to look into other options if this one seems to convoluted. 
 
+![The 2d Emojis](https://github.com/Axelsound/Yuxi-toolkit-example/blob/master/Screen%20Shot%202018-06-29%20at%2010.53.23.png)
+
+![the 3d Emojis](https://github.com/Axelsound/Yuxi-toolkit-example/blob/master/Screen%20Shot%202018-06-29%20at%2011.04.24.png)
  
 So we began:
 
