@@ -12,6 +12,9 @@ DISCLAIMER: We are aware there are probably many other ways, probably better way
 
 ![the 3d Emojis](https://github.com/Axelsound/Yuxi-toolkit-example/blob/master/Screen%20Shot%202018-06-29%20at%2011.04.24.png)
  
+You can download the 3d emoji unitypackage [in this link](https://github.com/Axelsound/Yuxi-toolkit-example/blob/master/3d%20emojis.unitypackage)
+
+
 So we began:
 
 Our first step, was looking at the example of[Spacebrew_String](http://spacebrew.github.io/spacebrew.js/spacebrew_string/index.html?server=sandbox.spacebrew.cc&name=cloudString) and we copied there html and css.
