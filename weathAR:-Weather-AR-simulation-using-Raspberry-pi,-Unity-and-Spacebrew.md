@@ -817,4 +817,4 @@ GameObject.Find("BaseBoARd/YourObjectsGoHere/Lamp/SpacebrewSpotlight");
 ```
 Here’s a glimpse at the final product! 
 
-https://github.com/shalinster/weathAR/blob/master/Final%20product.gif
+![alt text](https://github.com/shalinster/weathAR/blob/master/Final%20product.gif)
