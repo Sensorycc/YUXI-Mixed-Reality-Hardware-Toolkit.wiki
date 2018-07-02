@@ -12,7 +12,6 @@ Detect position data and gesture information (flicks, taps) and the motion of yo
 ![](https://github.com/RinaShumylo/The-allegory-of-duck/blob/master/structure.jpg)
 
 # Skywriter
-![](https://github.com/RinaShumylo/The-allegory-of-duck/blob/master/IMG_2343.HEIC)
 
 The Skywriter HAT can sense position and a few gestures using electrical near-field 3D. The outputs you can expect to receive out of the box are (a) position of a object in (x,y,z), flicks (up, down, left, right), ‘air wheels’, taps, touches and double taps. To access these easily we downloaded the pre-made examples to our RPI using “git clone https://github.com/pimoroni/skywriter-hat”, the read me details all the python libraries and files we needed and how to load them on RPI terminal. 
 
