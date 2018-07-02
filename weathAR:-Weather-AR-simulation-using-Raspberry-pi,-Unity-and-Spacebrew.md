@@ -163,7 +163,7 @@ https://github.com/shalinster/weathAR/blob/master/platform%20gif.gif
 
 3. DESIGN AND CREATE ASSETS IN UNITY
 
-2) Design: 
+Design: 
 
 Create  assets and scenes in Unity. Unity is a game design engine very commonly used by game designers. It also provides a great platform for mixed reality projects like these. Remember you will need to have a Fiducial marker on the platform for Unity to project your assets on the platform. Here you can learn more about Unity if you have never used it before. https://unity3d.com/learn/courses
 
@@ -236,7 +236,7 @@ Tornado animation:
        }
    }
 ```
-> 4. ADD INTERACTION SCRIPTS TO THE UNITY SOFTWARE: 
+**4. ADD INTERACTION SCRIPTS TO THE UNITY SOFTWARE: **
 
 To be able to just see the weather for the edge closest to the camera, a script is written in C# and attached to associated game objects.
 4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
