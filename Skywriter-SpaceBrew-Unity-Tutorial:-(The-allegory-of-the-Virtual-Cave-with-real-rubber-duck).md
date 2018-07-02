@@ -9,6 +9,7 @@ Detect position data and gesture information (flicks, taps) and the motion of yo
 - 2x Raspberry Pi 3 (Model B)
 - 1x Adafruit 16-Channel PWM/Servo HAT & Bonnet for Raspberry Pi
 - 2x Continuous Rotation Servos
+![](https://github.com/RinaShumylo/The-allegory-of-duck/blob/master/structure.jpg)
 
 # Skywriter
 ![](https://github.com/RinaShumylo/The-allegory-of-duck/blob/master/IMG_2343.HEIC)
