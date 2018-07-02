@@ -35,7 +35,7 @@ Overall, we will try to spin the DC Motor platform (square platform for this pro
 The AR weather app required a mix of physical components and software. In this tutorial, we’ll walk you through it all. First, we’ll begin with the graphical design, followed by the construction of the device, and finally the code. 
 
 
-**BUILDING THE CIRCUIT AND THE CODE:**
+**1.BUILDING THE CIRCUIT AND THE CODE:**
 
 **CONNECT DC MOTOR TO RASP PI**: 
 Connected the DC Motor with the Raspberry pi and upload data to the server.
