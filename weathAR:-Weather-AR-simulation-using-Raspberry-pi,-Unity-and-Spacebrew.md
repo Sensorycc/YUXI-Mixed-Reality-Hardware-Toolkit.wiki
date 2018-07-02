@@ -3,20 +3,20 @@ The design of the AR experience was built around the idea of having access to ci
 To build the weather roulette you will need the following equipment
 
 **HARDWARE**
-Raspberry pi 3
-DC Motor with a hat -https://www.adafruit.com/product/2348
-Breadboard
-Jumper Cables
-A platform (cardboard, MDF or lego blocks) to secure the DC motor and hold the fiduciary 
-External 5V DC power supply for the DC Motor. 
-Ipad/Iphone (optional)
+* Raspberry pi 3
+* DC Motor with a hat -https://www.adafruit.com/product/2348
+* Breadboard
+* Jumper Cables
+* A platform (cardboard, MDF or lego blocks) to secure the DC motor and hold the fiduciary 
+* External 5V DC power supply for the DC Motor. 
+* Ipad/Iphone (optional)
 
 
 **SOFTWARE**
-Unity Software on a suitable computer. (Download the personal version from https://unity3d.com/)
-Spacebrew library
-Python (for the Raspberry pi)
-Associated libraries 
+* Unity Software on a suitable computer. (Download the personal version from https://unity3d.com/)
+* Spacebrew library
+* Python (for the Raspberry pi)
+* Associated libraries 
 
 
 Additionally we will be try to connect the Raspberry pi and Unity to the Spacebrew server to allow for online input control. 
@@ -35,22 +35,24 @@ Overall, we will try to spin the DC Motor platform (square platform for this pro
 The AR weather app required a mix of physical components and software. In this tutorial, we’ll walk you through it all. First, we’ll begin with the graphical design, followed by the construction of the device, and finally the code. 
 
 
-**BUILDING THE CIRCUIT AND THE CODE: **
+**BUILDING THE CIRCUIT AND THE CODE:**
 
-**CONNECT DC MOTOR TO RASP PI**: Connected the DC Motor with the Raspberry pi and upload data to the server.
+**CONNECT DC MOTOR TO RASP PI**: 
+Connected the DC Motor with the Raspberry pi and upload data to the server.
 
 
-Instructions on assembling the circuit and example code can be found at https://www.adafruit.com/product/2348. Please note the needed libraries and PIN numbers for connecting the Motor. Here is a picture of the connected circuit. You will need an external 5V power supply for the DC Motor. 
+Instructions on assembling the circuit and example code can be found at [https://www.adafruit.com/product/2348.](https://www.adafruit.com/product/2348.) 
+Please note the needed libraries and PIN numbers for connecting the Motor. Here is a picture of the connected circuit. You will need an external 5V power supply for the DC Motor. 
 
 
 #### CIRCUIT GIF OR DIAGRAM HERE
 https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg
 
-Uploaded is the code used to connect the raspberry pi with the DC motor. This code also included the associated space brew libraries and code to subscribe and publish data from the raspberry pi module. 
-The current code takes in;  input ‘a’ + return to start motor, and ; input ‘s’ + return to stop motor
-You can use spacebrew to send input over the server to start the motor as well. 
-Note the publisher and subscriber names and types. 
-Make sure pySpacebrew.spacebrew is in the same folder as the python script. 
+* Uploaded is the code used to connect the raspberry pi with the DC motor. This code also included the associated space brew libraries and code to subscribe and publish data from the raspberry pi module. 
+* The current code takes in;  input ‘a’ + return to start motor, and ; input ‘s’ + return to stop motor
+* You can use spacebrew to send input over the server to start the motor as well. 
+* Note the publisher and subscriber names and types. 
+* Make sure pySpacebrew.spacebrew is in the same folder as the python script. 
 
 
 DCTEST3.py
