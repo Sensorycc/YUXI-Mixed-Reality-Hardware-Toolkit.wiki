@@ -161,7 +161,7 @@ https://github.com/shalinster/weathAR/blob/master/construction%20pic.jpg
 
 The team then laser cut 5 MDF rings to fit tightly on the head of the motor. The rings were 150 mm in diameter, and have a small hole in the middle (3 mm by 5 mm) so that they can fit snug onto the motor. The rings were glued together. Following this, the fiducial marker was glued onto the top ring, so that when the motor turned, so did the fiducial. From a graphical perspective, this allowed the different cities’ weather to smoothly change when the motor turned. 
 
-https://github.com/shalinster/weathAR/blob/master/platform%20gif.gif
+![alt text](https://github.com/shalinster/weathAR/blob/master/platform%20gif.gif)
 
 **3. DESIGN AND CREATE ASSETS IN UNITY**
 
@@ -169,7 +169,7 @@ https://github.com/shalinster/weathAR/blob/master/platform%20gif.gif
 
 Create  assets and scenes in Unity. Unity is a game design engine very commonly used by game designers. It also provides a great platform for mixed reality projects like these. Remember you will need to have a Fiducial marker on the platform for Unity to project your assets on the platform. Here you can learn more about Unity if you have never used it before. https://unity3d.com/learn/courses
 
-https://github.com/shalinster/weathAR/blob/master/Design.gif
+![alt text](https://github.com/shalinster/weathAR/blob/master/Design.gif)
 
 
 **Animation:** 
