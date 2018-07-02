@@ -154,3 +154,49 @@ finally:
 ```
 
 ## Part 2 - Mixed Reality World
+
+### Using Unity 3D
+
+We used [Google Poly](https://poly.google.com) to import 3D models into Unity. Once that was done, we added a script to receive the input from Spacebrew which would detect the specific Gameobject layer inside the 3D model and that same layer turns off/on based on the randomised data sent from Spacebrew. The code fro that is written below:
+
+```using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class lightONOFF : MonoBehaviour {
+
+	// Use this for initialization
+	SpacebrewEvents sbEvents;
+	GameObject light;
+
+	void Start () {
+		GameObject go = GameObject.Find ("SpacebrewObject");
+		sbEvents = go.GetComponent <SpacebrewEvents> ();
+		light = GameObject.Find("ScaryImage/InnerDetails/node_Hypercolor_e8ef32b1-baa8-460a-9c2c-9cf8506794f5_0_0");
+		StartCoroutine(timeFunctionforLightOnOff());
+	}
+
+    private IEnumerator timeFunctionforLightOnOff()
+    {
+        while(true){
+                        sbEvents.sendMessageOverSpaceBrew("buttonPress","boolean","true");
+			yield return new WaitForSecondsRealtime(0.2f);
+			light.GetComponent<Renderer>().enabled = true;
+            System.Random r = new System.Random();
+			float rand = r.Next(5,7);
+			yield return new WaitForSecondsRealtime(rand);
+
+			sbEvents.sendMessageOverSpaceBrew("buttonPress","boolean","false");
+			yield return new WaitForSecondsRealtime(0.2f);
+			light.GetComponent<Renderer>().enabled = false;
+			float rand1 = r.Next(5,7);
+			yield return new WaitForSecondsRealtime(rand1);
+			// yield return null;
+		}
+		
+    }
+
+}
+
+```
