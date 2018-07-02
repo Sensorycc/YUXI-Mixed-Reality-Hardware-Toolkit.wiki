@@ -151,7 +151,7 @@ def turnOffMotors():`
      brew.stop()
 ```
 
-2. PLATFORM CONSTRUCTION
+**2. PLATFORM CONSTRUCTION**
 
 To allow the viewer to scan between the weather of different cities,  the team constructed a sturdy platform that was spun by a DC motor. Firstly, a lego structure was created so that the DC could be firmly housed. 
 
