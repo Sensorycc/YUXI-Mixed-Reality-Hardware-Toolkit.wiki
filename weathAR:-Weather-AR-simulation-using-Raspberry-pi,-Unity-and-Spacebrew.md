@@ -45,7 +45,7 @@ Instructions on assembling the circuit and example code can be found at [https:/
 Please note the needed libraries and PIN numbers for connecting the Motor. Here is a picture of the connected circuit. You will need an external 5V power supply for the DC Motor. 
 
 
-#### CIRCUIT GIF OR DIAGRAM HERE
+**Circuit Diagram**
 https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg
 
 * Uploaded is the code used to connect the raspberry pi with the DC motor. This code also included the associated space brew libraries and code to subscribe and publish data from the raspberry pi module. 
@@ -165,14 +165,14 @@ https://github.com/shalinster/weathAR/blob/master/platform%20gif.gif
 
 **3. DESIGN AND CREATE ASSETS IN UNITY**
 
-Design: 
+**Design:**
 
 Create  assets and scenes in Unity. Unity is a game design engine very commonly used by game designers. It also provides a great platform for mixed reality projects like these. Remember you will need to have a Fiducial marker on the platform for Unity to project your assets on the platform. Here you can learn more about Unity if you have never used it before. https://unity3d.com/learn/courses
 
 https://github.com/shalinster/weathAR/blob/master/Design.gif
 
 
-Animation: 
+**Animation:** 
 
 The animations were scripted for each object for a richer experience. The rain object was created using 4 casule game objects to individually animate them. 
 
@@ -389,9 +389,9 @@ using UnityEngine;
   	 }
  }
 ```
-5. SPACEBREW FILES for interfacing with the spacebrew server
+5. **SPACEBREW FILES** for interfacing with the spacebrew server
 
-The associated SpacebrewEvents.cs and SpacebrewClient.cs scripts are also included to help unity connect to the spacebrew or a local server. Make sure you have the right server address and portnumbers when connecting to spacebrew or a local server. 
+The associated _SpacebrewEvents.cs_ and _SpacebrewClient.cs_ scripts are also included to help unity connect to the spacebrew or a local server. Make sure you have the right server address and portnumbers when connecting to spacebrew or a local server. 
 
 SpacebrewClient.cs
 ```c#
