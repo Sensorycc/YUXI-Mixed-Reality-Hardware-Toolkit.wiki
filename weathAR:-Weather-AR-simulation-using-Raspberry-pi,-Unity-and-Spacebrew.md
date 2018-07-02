@@ -238,12 +238,12 @@ Tornado animation:
 ```
 > 4. ADD INTERACTION SCRIPTS TO THE UNITY SOFTWARE: 
 
-> To be able to just see the weather for the edge closest to the camera, a script is written in C# and attached to associated game objects.
+To be able to just see the weather for the edge closest to the camera, a script is written in C# and attached to associated game objects.
+4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
 
-> 4 Gameobjects (set as invisible)are created to match each edge and hence each city. They are placed at the centre of each respective edge. Then a script is written to evaluate the distance of each object to the camera. The gameobject closest to the camera is part of the platform edge facing the camera. It is the only edge that should display the weather. The weather assets from all other edges are set to inactive. 
+The associated scripts are attached:
 
- The associated scripts are attached:
- FindClosest.cs (attached to main camera and calculates closest distance)
+FindClosest.cs (attached to main camera and calculates closest distance)
  ```c# 
  using System.Collections;
    using System.Collections.Generic;
