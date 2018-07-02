@@ -27,7 +27,7 @@ This is a general schematic of the prototype. Please note the iPad is optional. 
 
 
 SCHEMATIC
-https://github.com/shalinster/weathAR/blob/master/IMG_6208.JPG
+![alt text](https://github.com/shalinster/weathAR/blob/master/IMG_6208.JPG)
 
 
 Overall, we will try to spin the DC Motor platform (square platform for this project) for a random amount of time so the edge facing the camera is variable. Each platform edge represents a particular city. The DC Motor can also be controlled through another user through the space brew platform. Once the spinning stops, you will see the weather for that particular edge popping out as you see it through unity. 
@@ -46,7 +46,7 @@ Please note the needed libraries and PIN numbers for connecting the Motor. Here 
 
 
 **Circuit Diagram**
-https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg
+![alt text](https://github.com/shalinster/weathAR/blob/master/IMG_5082.jpg)
 
 * Uploaded is the code used to connect the raspberry pi with the DC motor. This code also included the associated space brew libraries and code to subscribe and publish data from the raspberry pi module. 
 * The current code takes in;  input ‘a’ + return to start motor, and ; input ‘s’ + return to stop motor
