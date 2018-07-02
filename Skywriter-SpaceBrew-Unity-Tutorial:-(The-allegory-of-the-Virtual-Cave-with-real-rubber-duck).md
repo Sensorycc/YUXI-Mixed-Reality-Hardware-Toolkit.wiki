@@ -2,6 +2,7 @@
 
 # Concept
 The concept is to create the experience of acknowledging the virtual world in the real world without looking into screens. There is a virtual maze and a real robot Duck. So, you need to figure out how to get out of the virtual maze that you can't see but you can feel it as a real Duck will stop when it hits the walls of the maze. For the demo, we built only one wall of the maze to demonstrate the idea and show how to work with software and hardware. 
+![](https://drive.google.com/drive/u/0/folders/1-DX4lJWbo0RXcs6IEAg6asvLz1Eoexmu?ogsrc=32)
 
 # Materials
 - 1x Skywriter HAT - Pimoroni
