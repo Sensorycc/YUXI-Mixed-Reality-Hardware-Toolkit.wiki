@@ -7,3 +7,14 @@ Each student gets and RPI with a cap touch hat that is already setup to publish 
 ### Prep 
 Professors would need to set up the RPI with an OS, a connection to the internet, Spacebrew, and Python code for
 download 
+
+### setting up the Raspberry PI
+Install Noobs
+connect via pins
+configure wifi
+ssh into pi
+Clone YUXI Repo onto PI
+pick a spacebrew server-- default will be 
+run Play the room.
+
+### note add Py the Room to Yuxi repo
