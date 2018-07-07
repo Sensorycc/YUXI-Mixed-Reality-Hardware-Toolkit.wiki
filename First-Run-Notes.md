@@ -16,3 +16,14 @@ You might get a message to update Vuforia. Feel free to update but if you don't 
 ### What folder to open with Unity
 Open the folder Yuxi Examples:
 YUXI-Mixed-Reality-Hardware-Toolkit -> Unity ->YUXI_Examples
+
+
+
+
+
+### notes to self
+
+work on getting started page..
+
+
+
