@@ -17,4 +17,14 @@ Clone YUXI Repo onto PI
 pick a spacebrew server-- default will be 
 run Play the room.
 
-### note add Py the Room to Yuxi repo
+### note 
+add Py the Room to Yuxi repo
+add note about installing both drivers for USB serial cable on OSX _They do not interfere and no clear way to know which you need._
+
+### Hardware used:
+Raspberry Pi 3 Model B+ with power cable
+Micro SD Card
+Capacitive Touch HAT for Raspberry Pi https://www.adafruit.com/product/2340
+USB Serial Cable or Raspberry Pi. https://www.adafruit.com/product/954
+Aligator Clips
+
