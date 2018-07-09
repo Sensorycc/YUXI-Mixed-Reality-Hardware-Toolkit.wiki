@@ -21,6 +21,10 @@ run Play the room.
 add Py the Room to Yuxi repo
 add note about installing both drivers for USB serial cable on OSX _They do not interfere and no clear way to know which you need._
 
+NOTE: Mac OS High Sierra 10.13 introduces a new feature that requires user approval before loading new third-party kernel extensions. Go to System Preferences - Security & Privacy and click Allow. 
+
+https://developer.apple.com/library/content/technotes/tn2459/_index.html
+
 ### Hardware used:
 Raspberry Pi 3 Model B+ with power cable
 Micro SD Card
