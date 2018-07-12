@@ -22,8 +22,10 @@ configure wifi via sudo raspi-config
 test wifi with ping 8.8.8.8
 this will open a text menu that will allow you to configure a number of settings
 configure to allow ssh via sudo raspi-config
+ifconfig to get the ip address of your RPI on the local network
+#ssh to your pi
+ssh into pi via ssh pi@192.168.1.1
 
-ssh into pi
 Clone YUXI Repo onto PI
 pick a spacebrew server-- default will be 
 run Play the room.
