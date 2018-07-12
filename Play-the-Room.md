@@ -45,3 +45,13 @@ Capacitive Touch HAT for Raspberry Pi https://www.adafruit.com/product/2340
 USB Serial Cable or Raspberry Pi. https://www.adafruit.com/product/954
 Aligator Clips
 
+
+working on the RPI On a mac and want a magical new workflow?
+
+    Login to your raspberry pi and run these lines…
+    sudo apt-get update
+    sudo apt-get install netatalk
+    Use the same password On your mac go to the finder Command-K afp://192.168.1.1 (your IP address goes there) brunchstorm [23 days ago] IP address for the Pi
+
+brunchstorm [23 days ago] Use pi and raspberry to login
+
