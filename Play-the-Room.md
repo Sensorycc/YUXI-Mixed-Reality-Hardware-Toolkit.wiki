@@ -11,8 +11,12 @@ download
 ### setting up the Raspberry PI
 #Install Noobs
 Adaruit has a good turorial of how to set up Noobs as your OS on the Raspberry Pi [Set up noobs](https://learn.adafruit.com/setting-up-a-raspberry-pi-with-noobs/overview)
-Once you download and copy Noobs onto an SD 
-connect via pins
+Once you download and copy Noobs onto an SD you need to run it once with a keyboard an mouse attached for it to configure and download the rest of the OS
+#connect to RPI with serial adapter
+follow [this tutorial on adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview)
+if you are using a mac i recommend that you go ahead and install both drivers at the same time since it is not easy to tell which one you need. 
+Also if you are on a mac NOTE: Mac OS High Sierra 10.13 introduces a new feature that requires user approval before loading new third-party kernel extensions. Go to System Preferences - Security & Privacy and click Allow.
+connect via pins.
 configure wifi
 ssh into pi
 Clone YUXI Repo onto PI
@@ -23,7 +27,7 @@ run Play the room.
 add Py the Room to Yuxi repo
 add note about installing both drivers for USB serial cable on OSX _They do not interfere and no clear way to know which you need._
 
-NOTE: Mac OS High Sierra 10.13 introduces a new feature that requires user approval before loading new third-party kernel extensions. Go to System Preferences - Security & Privacy and click Allow. 
+ 
 
 https://developer.apple.com/library/content/technotes/tn2459/_index.html
 
