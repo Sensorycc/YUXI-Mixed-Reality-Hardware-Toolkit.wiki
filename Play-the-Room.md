@@ -17,7 +17,12 @@ follow [this tutorial on adafruit](https://learn.adafruit.com/adafruits-raspberr
 if you are using a mac i recommend that you go ahead and install both drivers at the same time since it is not easy to tell which one you need. 
 Also if you are on a mac NOTE: Mac OS High Sierra 10.13 introduces a new feature that requires user approval before loading new third-party kernel extensions. Go to System Preferences - Security & Privacy and click Allow.
 connect via pins.
-configure wifi
+#configure or internet and ssh
+configure wifi via sudo raspi-config
+test wifi with ping 8.8.8.8
+this will open a text menu that will allow you to configure a number of settings
+configure to allow ssh via sudo raspi-config
+
 ssh into pi
 Clone YUXI Repo onto PI
 pick a spacebrew server-- default will be 
