@@ -9,7 +9,9 @@ Professors would need to set up the RPI with an OS, a connection to the internet
 download 
 
 ### setting up the Raspberry PI
-Install Noobs
+#Install Noobs
+Adaruit has a good turorial of how to set up Noobs as your OS on the Raspberry Pi [Set up noobs](https://learn.adafruit.com/setting-up-a-raspberry-pi-with-noobs/overview)
+Once you download and copy Noobs onto an SD 
 connect via pins
 configure wifi
 ssh into pi
