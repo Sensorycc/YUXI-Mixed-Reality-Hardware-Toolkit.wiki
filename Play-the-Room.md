@@ -55,3 +55,48 @@ working on the RPI On a mac and want a magical new workflow?
 
 brunchstorm [23 days ago] Use pi and raspberry to login
 
+
+A typical wpa_supplicant.conf file is:
+
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=«your_ISO-3166-1_two-letter_country_code»
+
+network={
+    ssid="«your_SSID»"
+    psk="«your_PSK»"
+    key_mgmt=WPA-PSK
+}
+Replace «your_ISO-3166-1_two-letter_country_code» with your ISO Country Code (such as CA for Canada), «your_SSID» with your wireless access point name and «your_PSK» with your wifi password.
+
+
+
+
+to Do:
+1:write Python to take what is touched and published it..
+A. editing adafruti example
+B. doing it the dumb way
+
+2. Add example to YUXI repro
+
+4. Make it autoboot via SD card. find tutorial
+
+3. test copying versions of SD cards
+
+4. open issues around SSH etc..we coudl do it with Mac Adresses if we can see the router.
+
+open question.. does spacebrew tell you the local ip address? what if I set up a local server does it?
+
+3: Design hathathat
+a. get existing cap hat fritzing or eagle.
+b. edit it..
+b1. 2 standoff
+b2. pins for 5,3 and ground
+b3. aligator clip pin.. see how many fit
+c. scope out pcb suppliers
+d. order parts.. maybe 20 rather fast
+
+3.
+
+
+
