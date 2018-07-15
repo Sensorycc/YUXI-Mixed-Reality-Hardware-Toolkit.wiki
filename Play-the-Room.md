@@ -73,9 +73,9 @@ Replace «your_ISO-3166-1_two-letter_country_code» with your ISO Country Code (
 
 
 to Do:
-1:write Python to take what is touched and published it..
-A. editing adafruti example
-B. doing it the dumb way
+DONE 1:write Python to take what is touched and published it..
+DONE A. editing adafruti example
+SKIPED B. doing it the dumb way
 
 2. Add example to YUXI repro
 
