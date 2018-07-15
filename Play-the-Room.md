@@ -77,17 +77,18 @@ DONE 1:write Python to take what is touched and published it..
 DONE A. editing adafruti example
 SKIPED B. doing it the dumb way
 
-2. Add example to YUXI repro
+DONE 2. Add example to YUXI repo
 
-4. Make it autoboot via SD card. find tutorial
+DONE 3. Make it autoboot via SD card. find tutorial
+https://www.dexterindustries.com/howto/auto-run-python-programs-on-the-raspberry-pi/
 
-3. test copying versions of SD cards
+4. test copying versions of SD cards
 
-4. open issues around SSH etc..we coudl do it with Mac Adresses if we can see the router.
+5. open issues around SSH etc..we coudl do it with Mac Adresses if we can see the router.
 
 open question.. does spacebrew tell you the local ip address? what if I set up a local server does it?
 
-3: Design hathathat
+6: Design hathathat
 a. get existing cap hat fritzing or eagle.
 b. edit it..
 b1. 2 standoff
