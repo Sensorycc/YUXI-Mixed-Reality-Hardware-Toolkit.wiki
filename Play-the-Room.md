@@ -67,7 +67,8 @@ network={
     ssid="<<your ssid >>"
     psk="<< your passworkd.."
     key_mgmt=WPA-PSK
-}```
+}
+```
 
 
 
