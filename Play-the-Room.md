@@ -55,19 +55,19 @@ working on the RPI On a mac and want a magical new workflow?
 
 brunchstorm [23 days ago] Use pi and raspberry to login
 
+##Set Up Wifi
 
-A typical wpa_supplicant.conf file is:
+write a wpa_supplicant.conf on in the boot directory of the SD file. RPI will move it to ETC when it runs.
 
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-country=«your_ISO-3166-1_two-letter_country_code»
+Example described here [https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)
 
+```ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+country=US
 network={
-    ssid="«your_SSID»"
-    psk="«your_PSK»"
+    ssid="<<your ssid >>"
+    psk="<< your passworkd.."
     key_mgmt=WPA-PSK
-}
-Replace «your_ISO-3166-1_two-letter_country_code» with your ISO Country Code (such as CA for Canada), «your_SSID» with your wireless access point name and «your_PSK» with your wifi password.
+}```
 
 
 
