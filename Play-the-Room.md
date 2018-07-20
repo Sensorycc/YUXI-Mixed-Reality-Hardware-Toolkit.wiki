@@ -83,6 +83,7 @@ DONE 2. Add example to YUXI repo
 DONE 3. Make it autoboot via SD card. find tutorial
 https://www.dexterindustries.com/howto/auto-run-python-programs-on-the-raspberry-pi/
 https://raspberrypi.stackexchange.com/questions/28199/raspberry-pi-starting-programs-automatically-on-startup
+https://www.stuffaboutcode.com/2012/06/raspberry-pi-run-program-at-start-up.html
 
 4. test copying versions of SD cards
 
