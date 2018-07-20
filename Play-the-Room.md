@@ -85,13 +85,38 @@ https://www.dexterindustries.com/howto/auto-run-python-programs-on-the-raspberry
 https://raspberrypi.stackexchange.com/questions/28199/raspberry-pi-starting-programs-automatically-on-startup
 https://www.stuffaboutcode.com/2012/06/raspberry-pi-run-program-at-start-up.html
 
+this took a long time. in the end I had to switch to this solution
+this tutorial..
+https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/
+
+with this file as the .service script
+
+################
+[Unit]
+Description=My Script Service
+After=multi-user.target
+
+[Service]
+User=pi
+Password=raspberry
+Type=idle
+ExecStart=/usr/bin/python /home/pi/YUXI-Mixed-Reality-Hardware-Toolkit/Python/YUXI_PlayTheRoom.py
+
+[Install]
+WantedBy=multi-user.target
+##############
+
 4. test copying versions of SD cards
 
+this was not easy either but worked with the command line.. it took about 3 hours to write the file to the SD card.. if we had to do it in bulk we should get a SD duplicator from Amazon.
+
 5. open issues around SSH etc..we coudl do it with Mac Adresses if we can see the router.
+this i did figure out and I wrote it as part of the touch hat start up script. it writes the mac address and the local ip address in spacebrew admin panel so we coudl plug in and know which are witch since the mac adress does not change and then students would know what IP to use to login
 
-open question.. does spacebrew tell you the local ip address? what if I set up a local server does it?
 
-6: Design hathathat
+//open question.. does spacebrew tell you the local ip address? what if I set up a local server does it?
+
+6: Design hathathat.. this i am not sure if it is going to work as I want it.. i think grounding the cap sensor does not do what i think it does.. I need to test this more.
 a. get existing cap hat fritzing or eagle.
 b. edit it..
 b1. 2 standoff
