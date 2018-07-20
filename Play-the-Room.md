@@ -102,3 +102,6 @@ d. order parts.. maybe 20 rather fast
 
 
 
+https://superuser.com/questions/446808/how-to-manually-stop-a-python-script-that-runs-continuously-on-linux
+
+
