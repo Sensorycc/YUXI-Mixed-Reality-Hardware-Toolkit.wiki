@@ -132,3 +132,15 @@ d. order parts.. maybe 20 rather fast
 https://superuser.com/questions/446808/how-to-manually-stop-a-python-script-that-runs-continuously-on-linux
 
 
+so i tested driving the cap sensors to ground.. and it does not work that reliably.. so i think i should consider repllicating the closing a circuit approach of the makey makey.. as a small board on top....
+
+also i would like to add an LED.
+
+steps.. protoype it.
+then move to eagle?
+
+
+https://easyeda.com/GerryChen/Makey_Makey_Standard_Kit_Open_hardware-PN5nhyQ8q
+
+https://www.instructables.com/id/Creating-Your-Own-DJ-Soundboard-With-the-BeagleBon/
+
