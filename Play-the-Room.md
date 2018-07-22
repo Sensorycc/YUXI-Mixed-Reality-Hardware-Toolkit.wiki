@@ -146,3 +146,7 @@ https://www.instructables.com/id/Creating-Your-Own-DJ-Soundboard-With-the-Beagle
 
 megOHM..
 
+20Mohm
+
+https://www.hackster.io/hardikrathod/push-button-with-raspberry-pi-6b6928
+
