@@ -144,3 +144,5 @@ https://easyeda.com/GerryChen/Makey_Makey_Standard_Kit_Open_hardware-PN5nhyQ8q
 
 https://www.instructables.com/id/Creating-Your-Own-DJ-Soundboard-With-the-BeagleBon/
 
+megOHM..
+
