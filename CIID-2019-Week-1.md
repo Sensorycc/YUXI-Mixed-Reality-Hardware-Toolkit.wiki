@@ -5,8 +5,8 @@ Team 2: Siddharth, Zoe, Mitsu
 ## Neopixel  
 Team 3: Josheph, Aditi  
 Team 4 :Fei, Jacob  
-https://www.adafruit.com/product/1376?length=2  
-https://www.adafruit.com/product/1689?gclid=Cj0KCQjwxMjnBRCtARIsAGwWnBO8fnVKMWExDIK-d8OQskdT0AmJhaagJV2tt0LTyFXA5l9qo2INWzwaAt6OEALw_wcB  
+https://www.adafruit.com/product/1376? 
+https://www.adafruit.com/product/1689? 
 
 ## Cap-touch
 Team 5: Aakash, Suniti  
