@@ -5,8 +5,8 @@ Team 2: Siddharth, Zoe, Mitsu
 ## Neopixel  
 Team 3: Josheph, Aditi  
 Team 4 :Fei, Jacob  
-https://www.adafruit.com/product/1376? 
-https://www.adafruit.com/product/1689? 
+https://www.adafruit.com/product/1376  
+https://www.adafruit.com/product/1689  
 
 ## Cap-touch
 Team 5: Aakash, Suniti  
@@ -17,7 +17,7 @@ https://www.adafruit.com/product/2340
 ## Powertail
 Team 7: Marc, Silvia  
 Team 8: Yang, Pooja  
-https://www.adafruit.com/product/2935?gclid=Cj0KCQjwxMjnBRCtARIsAGwWnBO8aPZ9KE3QK-XZ0o9LLa8EAscuqnO5h4CwVLRMAwyt61yips0KX6AaAoPJEALw_wcB  
+https://www.adafruit.com/product/2935  
   
 ## Solenoid
 Team 9: Davi, Sophia  
