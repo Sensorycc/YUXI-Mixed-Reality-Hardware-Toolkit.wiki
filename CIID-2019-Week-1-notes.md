@@ -1,34 +1,22 @@
 # Day 1
-intro lecture
---
-what do you like about space
---
-lecture
---
-lunch
---
-lecture about our work
---
-play the room  with makey makey
----
-Students present example
-document whole room
+intro lecture  
+what do you like about space  
+lecture  
+lunch   
+lecture about our work  
+play the room  with makey makey   
+Students present example  
+document whole room  
 
----
 Homework. download Unity Hubs and Unity
 ----
 # Day 2
 
-Lecture on prototyping in 3D
-
----
-Hand out Raspberry Pi and other hardware
-raspberry pi Model 3B
-
---
-Diagram Spacebrew
---
-Install TTYL drivers
+Lecture on prototyping in 3D  
+Hand out Raspberry Pi and other hardware  
+raspberry pi Model 3B  
+Diagram Spacebrew   
+Install TTYL drivers  
 Connect to Raspberry Pi
 connect via ttyl cable
 --
