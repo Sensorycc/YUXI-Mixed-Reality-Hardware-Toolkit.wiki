@@ -4,6 +4,10 @@ Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
 ## CIID 2019
 [Immersive 2019 Teams](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/CIID-2019-Week-1-Groups)
 
+Each group should make their tutorial on their own wiki page for Friday June 21st
+
+[What-your-tutorial-should-be](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/What-your-tutorial-should-be)
+
 
 ## Projects:
 
