@@ -1,6 +1,7 @@
 ## SenseHats  
 Team 1: Amit, Shailee  
 Team 2: Siddharth, Zoe, Mitsu  
+https://www.adafruit.com/product/2738
 
 ## Neopixel  
 Team 3: Josheph, Aditi  
@@ -28,7 +29,5 @@ Team 11: Lea, Byron
 Team 12: Gaana, Minatsu  
 Servos https://www.adafruit.com/product/1449 
 
-bonus tools:
-sliders
-3D writer
+
  
