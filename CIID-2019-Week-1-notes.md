@@ -1,5 +1,6 @@
 # Day 1
 intro lecture  
+https://docs.google.com/presentation/d/1j_pNnhPakQ2T1y7In0R50mdBdjwGEkIYQbjCSfF0cBo/edit?usp=sharing
 what do you like about space  
 lecture  
 lunch   
@@ -7,23 +8,20 @@ lecture about our work
 play the room  with makey makey   
 Students present example  
 document whole room  
-
 Homework. download Unity Hubs and Unity
 ----
 # Day 2
 
-Lecture on prototyping in 3D  
+Lecture on prototyping in 3D 
+https://docs.google.com/presentation/d/1dnp-_ySouuEVT5WMFAjE5GQninLOoUnG3EhLeaIDqWs/edit?usp=sharing 
 Hand out Raspberry Pi and other hardware  
-raspberry pi Model 3B  
+Raspberry Pi Model 3B  
 Diagram Spacebrew   
 Install TTYL drivers  
 Connect to Raspberry Pi
 connect via ttyl cable
---
 Give demo 1
---
 build demo 1
---
 pull YUXI github down onto board
 ### ## Key Terminal Commands
 * ls
