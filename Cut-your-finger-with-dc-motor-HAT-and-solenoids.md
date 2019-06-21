@@ -25,7 +25,9 @@ Raspberry Pi 2.x
 Unity 2017.3.0f3
 
 ## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
-* Wiring picture goes here
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/1.jpg)
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/2.jpg)
+
 
 Use example code
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all
