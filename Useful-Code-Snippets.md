@@ -42,6 +42,7 @@ public class CapsuleInteractions : MonoBehaviour {
 	}
 }
 `
+
 ## Subscriber
 `// Subscriber (Modify SpacebrewEvents.cs)
 
@@ -62,7 +63,8 @@ public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
 `
 
 ## Publisher
-`// Publishing Example
+`
+// Publishing Example
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -82,4 +84,5 @@ public class YOURCLASSNAMEHERE : MonoBehaviour {
 		// Values could be “Boolean”, “String”, “Range”
 		sbClient.sendMessage("buttonPress", "boolean", "true");
 	}
-}`
+}
+`
