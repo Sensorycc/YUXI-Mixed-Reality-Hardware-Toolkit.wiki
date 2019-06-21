@@ -23,6 +23,8 @@ MDF to build case
 ### Software
 Raspberry Pi 2.x
 Unity 2017.3.0f3
+https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library
+https://buildmedia.readthedocs.org/media/pdf/adafruit-motor-hat/latest/adafruit-motor-hat.pdf
 
 ## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/1.jpg)
@@ -32,6 +34,9 @@ Unity 2017.3.0f3
 Use example code
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all
 
+
+
 ## Step 2: Write Python scripts to control solenoids
+
 ## Step 3: Unity
 ## Step 4: Build set-up in the physical world
