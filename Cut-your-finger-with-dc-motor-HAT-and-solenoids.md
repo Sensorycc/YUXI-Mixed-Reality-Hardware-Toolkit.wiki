@@ -1,18 +1,31 @@
 # The concept
-Summary 
+A mixed reality application to demonstrate the impact of visual perception on tactile perception. 
+
+<<case to put in index finger
+on screen see hand and a knife that is stabbing left and right of your index finger
+you hear a stabbing sound and a slight vibration while knife animation on screen is playing
+suddenly the knife on the screen stabs into your finger - at the same time you feel a find on the index finger you have put into the case>>
+ 
 System Diagram
 GIF of working prototype
 
 # Instructions
 ## Pre-Requisites
 ### Hardware
-Raspberry Pi
-[Stepper & DC Motor HAT](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all)
-
+1x Raspberry Pi incl. Power Cable
+1x [Stepper & DC Motor HAT](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all)
+3x [Solenoids](https://www.adafruit.com/product/2776)
+3x Male-Male Jumper Wires (to connect to ground)
+3x Male-Male Jumper Wires (to connect to power)
+External Web Cam
+MDF to build case
 
 ### Software
+Raspberry Pi 2.x
+Unity 2017.3.0f3
 
 ## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
+* Wiring picture goes here
 
 Use example code
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all
