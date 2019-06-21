@@ -1,11 +1,11 @@
 ## General Coding
 
+```
+using System.Collections;
 
-`using System.Collections;`
+using System.Collections.Generic;
 
-`using System.Collections.Generic;`
-
-`using UnityEngine;`
+using UnityEngine;
 
 public class CapsuleInteractions : MonoBehaviour {
 
@@ -43,10 +43,11 @@ public class CapsuleInteractions : MonoBehaviour {
 		rend.enabled = !rend.enabled;
 	}
 }
-`
+```
 
 ## Subscriber
-`// Subscriber (Modify SpacebrewEvents.cs)
+```
+// Subscriber (Modify SpacebrewEvents.cs)
 
 // add this line near the top
 sbClient.addEventListener (this.gameObject, "keystroke");
@@ -62,10 +63,11 @@ public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
 				//om.makeSatellite();
 		}
 }
-`
+```
 
 ## Publisher
-`
+
+```
 // Publishing Example
 using System.Collections;
 using System.Collections.Generic;
@@ -87,4 +89,4 @@ public class YOURCLASSNAMEHERE : MonoBehaviour {
 		sbClient.sendMessage("buttonPress", "boolean", "true");
 	}
 }
-`
+```
