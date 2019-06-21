@@ -1,5 +1,5 @@
 * GIF Animation & Overview
 * Hardware Needed
 * Software Needed
-* STESP1: Connect Raspberry Pi
+* STEP1: Connect Raspberry Pi
 * 
