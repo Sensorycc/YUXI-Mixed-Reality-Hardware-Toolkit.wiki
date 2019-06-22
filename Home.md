@@ -23,6 +23,8 @@ Each group should make their tutorial on their own wiki page for Friday June 21s
 
 [Setting up Spacebrew server on your computer](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Setting-up-a-Spacebrew-Server-on-your-computer)
 
+[Useful Code Snippets](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Useful-Code-Snippets)
+
 ## Tutorials: 
 Each group should make their tutorial on their own wiki page
 
