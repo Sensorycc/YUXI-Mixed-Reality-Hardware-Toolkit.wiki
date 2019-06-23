@@ -78,7 +78,10 @@ public class CakeFromCamera : MonoBehaviour
 ```
 
 
-
+after making the script. 
+drag the cakePrefab from the prefab folder onto the cake prefrab object variable on the script
+then set the z impluse to 300
+and the x impluse to 1200
 
 
 
