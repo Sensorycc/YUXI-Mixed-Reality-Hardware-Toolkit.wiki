@@ -92,6 +92,6 @@ Insights about your project: 
 3. Ethical quandaries - environment is designed and controlled by developers. Are users merely recipient with no autonomy for creation? Does this leave room for manipulation of our environment?  
 
 Insights about any project:  
-1. Changes in social norms and privacy - spectrum of information collected to render content for a more immersive experience (e.g., biometric data, behavioural monitoring etc.)   
+1. Changes in social norms and privacy - spectrum of information collected to render content for a more immersive experience (e.g., biometric data, behavioural monitoring). 
 2. Blending reality with digitally created assets will change our relationship with computers - one that is more collaborative, natural and intuitive?  The wow factor of the digital experience extending into the physical world (e.g., pouring of the blue crystals). 
 3. Speed of technological advancement vs. time it takes for humans’ mental models to adapt to and be fully comfortable to this technology.  
