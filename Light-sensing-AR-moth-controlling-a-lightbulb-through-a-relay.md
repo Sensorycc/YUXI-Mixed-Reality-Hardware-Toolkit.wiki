@@ -4,14 +4,20 @@ In this example we will connect the PowerSwitch Tail to an Arduino to control a 
 
 ## Concept
 In this mini-project we adapt Bill Verplank's Do-Feel-Know-loop that underpins interaction design for AR.
+
 ![Bill Verplank's Do-Feel-Know-loop](https://marcraum.files.wordpress.com/2019/01/verplank-ixd_framework-1.png?strip=all&w=458)
 
 The metaphor is that mooths are attracted by light. What could that mean for an AR moth? Can it sense light in the conventional reality? - The answer for this project was "No". Though we exploit the well understood light switch concept to make it interact with the AR moth: A human's triggering of a real light switch triggers a change it the virtual world that the AR mooth senses. Whenever the real light goes on, a virtual light sitting on top of the light switch is activated. The AR mooth then acts as virtual light switch. Whenever it touches the virtual light, the real light goes off. 
  
 ## Hardware Needed:
-* 2x Raspberry Pi
-* 1x 2 relay module
-* 1x Sense Hat
+* 2x [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+https://www.raspberrypi.org/homepage-9df4b/static/2efe82d07c653f3f638c0cbf54346b5d/c6096/67d8fcc5b2796665a45f61a2e8a5bb7f10cdd3f5_raspberry-pi-3-1-1619x1080.webp
+
+* 1x [2 channel 5V relay module](https://www.makerlab-electronics.com/product/2-channel-relay-module-spdt/)
+
+* 1x [Sense HAT](https://www.raspberrypi.org/products/sense-hat/)
+https://www.raspberrypi.org/homepage-9df4b/static/80536d1af9fbc26cee85650c74a9e979/c6096/a222a1d657906db95efbca8b8467037fa1a89def_sense-hat-1733x1080-1-1733x1080.webp
+
 * AC-powered lightbulb
 * Breadboard
 * Jumper wires
