@@ -83,5 +83,12 @@ drag the cakePrefab from the prefab folder onto the cake prefrab object variable
 then set the z impluse to 300
 and the x impluse to 1200
 
+### test it out
+
+if it works you should be able to hold up the paper and click in the game window and it will launch cakes at the paper and bounce off of it.
+
+at this point you can switch to the public tutorial.
+https://www.raywenderlich.com/1494-introduction-to-unity-animation
+
 
 
