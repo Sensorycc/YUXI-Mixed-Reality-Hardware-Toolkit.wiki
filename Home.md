@@ -44,3 +44,6 @@ Each group should make their tutorial on their own wiki page
 
 ## Tutorials 2018: 
 Each group should make their tutorial on their own wiki page
+
+* [Cut your Finder with DC Motor HAT and Solenoids](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Cut-your-finger-with-dc-motor-HAT-and-solenoids)
+
