@@ -89,9 +89,9 @@ Insights about any project:
 Insights about your project: 
 1. Clothing as a medium for advertising (e.g., fiducial printed on garments). How would people feel/engage with this (both as a bystander and ”user”)? How would this change our social norms or the way we engage with our environment? Could this lead to deceptive advertising such that our real world is augmented/distorted in misleading ways? 
 2. Would mixed reality make it harder for humans to differentiate between what is real and what is virtual? How would we define reality?   
-3. Ethical quandaries - environment is designed and controlled by developers. Are users merely recipient with no autonomy for creation? Does this leave room for manipulation of our environment?  
+3. Ethical quandaries - environment is designed and controlled by developers. Are users (without programming ability) merely a recipient with little autonomy for creation? Does this leave room for manipulation of our environment?  
 
 Insights about any project:  
-1. Changes in social norms and privacy - spectrum of information collected to render content for a more immersive experience (e.g., biometric data, behavioural monitoring). 
+1. Changes in social norms and privacy - broader spectrum of information collected to render content for more immersive experiences (e.g., biometric data, behavioural monitoring). 
 2. Blending reality with digitally created assets will change our relationship with computers - one that is more collaborative, natural and intuitive?  The wow factor of the digital experience extending into the physical world (e.g., pouring of the blue crystals). 
 3. Speed of technological advancement vs. time it takes for humans’ mental models to adapt to and be fully comfortable to this technology.  
