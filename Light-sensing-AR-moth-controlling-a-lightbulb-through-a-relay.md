@@ -61,7 +61,10 @@ The unity scene is based on YUXI's "BaseBoARd_LightsButtons" scene.
 To reproduce our project:
 * Move all assets out of sight except for the "FiducialObjects"
 * Setup Spacebrew client's name (server address and client name need to be changed accordingly)
-* Add the assets listed above. The butterfly animation is set not to play automatically. The red glow around the Vive object is deactivated, path: ViveRed/HTCVIVE20.
+* Add the assets listed above under path "BaseBoARd/YourObjectsGoHere"
+* The butterfly animation is set not to play automatically. 
+* The red glow around the Vive object is deactivated, path: "BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20"
+* The "FiducialObjects" is given a Rigidbody component for the OnTrigger events but with "Use gravity" turned off
 * Add a sphere collider to Butterfly/butterfly_gruppe/koerper. Center is X: 0, Y: -2, Z: -4 with a radius = 10. The collider is set up with "Is Trigger" checked (we use OnTrigger events)
 
 In SpacebrewEvents.cs:
@@ -77,17 +80,9 @@ Change the function "OnSpacebrewEvent" where "flipLight" messages are handled to
 We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the microinteractions feel more plausible.
 
 Also, we add a couple of functions for the light control:
-`public void switchLight() {
-		lightState = !lightState;
 
-		if (lightState) {
-			sbClient.sendMessage ("buttonPress", "boolean", "true");
-		} else {
-			sbClient.sendMessage ("buttonPress", "boolean", "false");
-		}
-	}
-
-	public void switchLightOff() {
+`
+public void switchLightOff() {
 		lightState = false;
 		sbClient.sendMessage ("buttonPress", "boolean", "false");
 	}
@@ -112,6 +107,35 @@ Also, we add a couple of functions for the light control:
 		go.gameObject.SetActive(lightState);
 	}`
 
+For the collision trigger we add a script called "FiducialTriggers" (FiducialTriggers.cs) with the following code:
+`using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class FiducialTriggers : MonoBehaviour {
+
+	public GameObject spacebrew;
+
+	// Use this for initialization
+	void Start () {
+		Debug.Log ("Hello. I'm alive. I switch the light off");
+		spacebrew.GetComponent<SpacebrewEvents> ().switchLightOff ();
+		GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Butterfly");
+		go.GetComponent<Animation> ().Stop ();
+	}
+
+	// Update is called once per frame
+	void Update () {
+	}
+
+	void OnTriggerExit(Collider collider){
+		Debug.Log("Trigger executed");
+		StartCoroutine(spacebrew.GetComponent<SpacebrewEvents> ().switchLightOffWithDelay ());
+	}			
+}
+`
+
+Once you've added this script to "FiducialObjects" in your scene graph, make sure that the public variable "spacebrew" refers to "SpacebrewObject" (path: BaseBoARd/Spacebrew/SpacebrewObject).
 
 ### STEP 5: Spacebrew configuration
 Prerequisites: 
