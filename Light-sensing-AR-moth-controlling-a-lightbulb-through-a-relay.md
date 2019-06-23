@@ -20,7 +20,7 @@ Unity assets:
  
  
 System Overview:
-
+![](https://github.com/MarconGit/CIID/blob/master/Moth_Light_Tutorial-SystemsOverview.svg)
  
 STEP 1:
 From the 2 Relay module connect to the breadboard
