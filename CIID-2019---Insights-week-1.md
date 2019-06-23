@@ -106,7 +106,7 @@ It helps feed in to the audience’s (people experiencing it) imagination and bu
 3.	Working on peoples’ known psyche. Paying attention to micro interactions (and adding a twist to them- probably changing the expected outcome?) can bring about a very fun, unexpected and ‘magical’ experience.
 
 Insights about other projects:
-1.	An interaction needs to complete the do-feel-know loop to bind the entire MR experience together
-2.	Sound, visual cues and story telling are all important elements to make the MR experience more credible 
-3.	To exploit the possibilities of the fiducial and not just think of it as a static point of reference in AR. 
+1.	An interaction needs to complete the do-feel-know loop to bind the entire MR experience together.
+2.	Sound, visual cues and story telling are all important elements to make the MR experience more credible.
+3.	To exploit the possibilities of the fiducial and not just think of it as a static point of reference in AR.
 
