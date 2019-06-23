@@ -35,7 +35,7 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
 ## System Overview:
 ![](https://github.com/MarconGit/CIID/blob/master/Moth_Light_Tutorial-SystemsOverview.svg)
  
-### STEP 1:
+### STEP BY STEP:
 From the 2 Relay module connect to the breadboard
 Connect GND to GND
 Connect IN1 to GPIO PIN 21
@@ -47,18 +47,8 @@ From the 2 Relay module
 Connect NO1 to brown cable
 Connect COM1 to blue cable
  
-### STEP 2:
- 
- 
-* Step by step instructions
-* Code snippets
-* System Diagram of your project x
-* Unity assets needs x
-* Diagram or photos of your wiring and circuit
-* Each project documentation needs at least 3 gifs. Each gif should be exactly 1080px x 1080px
-* gif showing physical interaction with the RPI
-* gif showing vistual interaction with Unity
-* Hero gif explaining the project.
-* additional images, gifs, video or other media are up to you.
- 
+### DOCUMENTATION:
+https://photos.google.com/share/AF1QipOf-MD_eJgKGH0mImtXD2CAWajo2BuDXFndKshHOWqH1ycp2SYcoDuuCs3Q-UQ9pQ/photo/AF1QipNIwPKsD8Ccsgmmk6WEyi-RxSDCX9eQT7h-tUma?key=S09rR1pBekFQYmhRN1VKU1Vyc2tPUENIbjJJZWNR
+
+
 
