@@ -28,18 +28,22 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
  
 ## System Overview:
 ![](https://github.com/MarconGit/CIID/blob/master/Moth_Light_Tutorial-SystemsOverview.svg)
- 
-### STEP BY STEP:
-From the 2 Relay module connect to the breadboard
-Connect GND to GND
-Connect IN1 to GPIO PIN 21
-Connect VCC to +5V
 
-ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect from the mains. Do not touch exposed wires.
+## Creating the scene:
 
-From the 2 Relay module 
-Connect NO1 to brown cable
-Connect COM1 to blue cable
+### STEP 1: Wiring "Devil's switch"
+
+There are two parts: 
+**a) From the 2 Relay module connect to the breadboard**
+* Connect GND to GND
+* Connect IN1 to GPIO PIN 21
+* Connect VCC to +5V
+
+**b) From the lamp to the relay**
+Split the wiring of the lamp so that one wire runs through the relay as shown below:
+![Relay connected to a lightbulb ((c) by howtomechatronics.com)](https://github.com/MarconGit/CIID/blob/master/Relay-Module-Circuit-Diagram.png)
+
+ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect from the mains. Do not touch exposed wires. Use only connectors and cables that are rated for 220 volts. Make sure that all the parts are in a shielded casing that is properly attached to a solid structure. 
  
 ### DOCUMENTATION:
 
