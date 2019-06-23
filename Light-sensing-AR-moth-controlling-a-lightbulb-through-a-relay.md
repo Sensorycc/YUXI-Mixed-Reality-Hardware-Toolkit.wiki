@@ -69,13 +69,16 @@ To reproduce our project:
 
 In SpacebrewEvents.cs:
 Change the function "OnSpacebrewEvent" where "flipLight" messages are handled to:
-`// Look for messages to turn the virtual lamp light on
-		if (_msg.name == "flipLight") {
-			if (_msg.value == "true") {
-				lightState = true;
-				StartCoroutine(DelayedLightStart());
-			}
-		}`
+
+`
+// Look for messages to turn the virtual lamp light on
+if (_msg.name == "flipLight") {
+	if (_msg.value == "true") {
+		lightState = true;
+		StartCoroutine(DelayedLightStart());
+	}
+}
+`
 
 We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the microinteractions feel more plausible.
 
@@ -83,32 +86,32 @@ Also, we add a couple of functions for the light control:
 
 `
 public void switchLightOff() {
-		lightState = false;
-		sbClient.sendMessage ("buttonPress", "boolean", "false");
-	}
+	lightState = false;
+	sbClient.sendMessage ("buttonPress", "boolean", "false");
+}
 
+IEnumerator DelayedLightStart() {
+	yield return new WaitForSeconds(0.4F);
+	GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
+	go.gameObject.SetActive(lightState);
+	yield return new WaitForSeconds(1.0F);
+	go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Butterfly");
+	Animation anim = go.GetComponent<Animation> ();
+	anim.Play();
+}
 
-	IEnumerator DelayedLightStart()
-	{
-		yield return new WaitForSeconds(0.4F);
-		GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
-		go.gameObject.SetActive(lightState);
-		yield return new WaitForSeconds(1.0F);
-		go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Butterfly");
-		Animation anim = go.GetComponent<Animation> ();
-		anim.Play();
-	}
-
-	public IEnumerator switchLightOffWithDelay()
-	{
-		switchLightOff ();
-		yield return new WaitForSeconds(0.3F);
-		GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
-		go.gameObject.SetActive(lightState);
-	}`
+public IEnumerator switchLightOffWithDelay() {
+	switchLightOff ();
+	yield return new WaitForSeconds(0.3F);
+	GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
+	go.gameObject.SetActive(lightState);
+}
+`
 
 For the collision trigger we add a script called "FiducialTriggers" (FiducialTriggers.cs) with the following code:
-`using System.Collections;
+
+`
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
