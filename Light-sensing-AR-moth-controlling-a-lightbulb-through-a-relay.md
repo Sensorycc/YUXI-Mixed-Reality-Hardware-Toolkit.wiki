@@ -18,8 +18,9 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
 * GPIO Ribbon Cable 
 
 ## Software and Frameworks Needed:
-* For the Raspis: Current distro with [Python](https://www.python.org/) and Spacebrew
-* For the AR scence: Unity 2017.3.0f3 with Vuforia and the YUXI examples
+* For the Raspis: Current distro with [Python](https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working
+* For the AR scene: Unity 2017.3.0f3 with Vuforia and the YUXI examples
+* One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at 192.168.1.191)
 
 ## Unity assets: 
 * For the "moth": [Butterfly (animated)](https://assetstore.unity.com/packages/3d/characters/animals/butterfly-animated-58355)
@@ -39,12 +40,36 @@ There are two parts:
 * Connect IN1 to GPIO PIN 21
 * Connect VCC to +5V
 
+![Connected Relay](https://github.com/MarconGit/CIID/blob/master/relay.jpg)
+
 **b) From the lamp to the relay**
 Split the wiring of the lamp so that one wire runs through the relay as shown below:
 ![Relay connected to a lightbulb ((c) by howtomechatronics.com)](https://github.com/MarconGit/CIID/blob/master/Relay-Module-Circuit-Diagram.png)
 
 ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect from the mains. Do not touch exposed wires. Use only connectors and cables that are rated for 220 volts. Make sure that all the parts are in a shielded casing that is properly attached to a solid structure. 
- 
+
+### STEP 2: Software on "Devil's switch"
+The following python script is run:
+`XXX`
+
+### STEP 3: Software on "Holy ghost"
+The following python script is run:
+`XXX`
+
+### STEP 4: Unity scene
+
+### STEP 5: Spacebrew configuration
+Prerequisites: 
+* Make sure that the two Raspis are up and the respective script is running. 
+* Make sure that the unity scene is running
+
+Then:
+* Connect Devil's switch "flipLight" to Holy Ghost's "switch"
+* Connect Devil's switch "flipLight" to Flying Spaghetti Monster's "buttonPress"
+* Connect Flying Spaghetti Monster's "buttonPress" to HolyGhost's "switchState"
+
+(cf. the system overview above)
+
 ### DOCUMENTATION:
 
 ![](https://github.com/edie77/Images-Week1/blob/master/IMG_20190620_150658.jpg)
