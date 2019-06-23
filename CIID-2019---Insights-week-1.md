@@ -44,8 +44,18 @@ Insights about your project:
 2. The blend of overview and the small moments in the whole make the Rube Goldberg machine exciting. People understand what will happen but the excitement is about whether it will make it or not. The delicacy of the physical setting adds up the excitement.
 3. Back and forth loop. There is the singularity from the virtual to the real in the project, but what could be more interesting to help build the MR feeling would be the back and forth of different components triggering each other. 
 
-
 Insights about any project:  
 1. The scale and the placement of fiducials have the power to hide and transform. The rocket project raises an interesting point when the human body becomes an activation point for the MR, it carries the part of hiding part of the body and replaces with something else. It would be interesting to play with this quality of the MR into different contexts.
 2. There is no single presence in the MR world, thus it is important to tightly attach different components from the two sides to be able to hold the narrative. The moth project, the moment the moth stops the switch, there is the sound from the relay and the light puts out. It would be totally different if there is a delay of the time in between.
 3. MR may affect other perceptions too. The key is about the story hiding behind the invisibility hiding behind the diversion between the virtual and real. From the crystal shaker project, the actions are well executed that it challenges people’s belief system about what is being added in the water. What happens after? What is being added in the water? Will it taste different?
+
+### Laurin Kraan:  
+Insights about your project:  
+1. Details matter: small deviations between expectation and reality (in our case the interactive behavior of the fish) can lead to an unfulfilled experience.
+2. Placement of screen: there might be a better, more engaging way than just placing the digital output (computer display) next to the physical input (pond). 
+3. Moment of joy: the actual moment of joy is often unplanned and subjective. In our case it was not the interaction with the water, but fooling around with the fish by never letting them arrive at the destination they’re heading to.
+
+Insights about any project:  
+1. Closing the loop: most projects were unidirectional: a physical input triggers a virtual output (e.g. the falling ball switches on the fan). Moving to a bidirectional interaction might make the experience more engaging (the fan could trigger something in Unity).
+2. Randomness: adding randomness in the right place (e.g. in the knife game) could make the experience much more intense and exciting.
+3. Tricking the mind is an interesting field to explore with MR. This can be done in different ways, e.g. by establishing a connection between physical haptics and virtual output (knife game). Or by the uncertainty/hope if a certain event can be avoided (e.g. butterfly switch off the light bulb).
