@@ -49,6 +49,14 @@ Connect COM1 to blue cable
 
 ![](https://github.com/edie77/Images-Week1/blob/master/IMG_20190620_150658.jpg)
 
+![](https://github.com/edie77/Images-Week1/blob/master/Butterfly-Demo-Trial_small.gif)
+
+![](https://github.com/edie77/Images-Week1/blob/master/hand-double-speed.gif)
+
+![](https://github.com/edie77/Images-Week1/blob/master/computer-double-speed.gif)
+
+
+
 
 
 
