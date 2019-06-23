@@ -84,8 +84,7 @@ We use a Coroutine - a kind of program part that runs in a non-blocking way in p
 
 Also, we add a couple of functions for the light control:
 
-`
-public void switchLightOff() {
+`public void switchLightOff() {
 	lightState = false;
 	sbClient.sendMessage ("buttonPress", "boolean", "false");
 }
@@ -105,8 +104,7 @@ public IEnumerator switchLightOffWithDelay() {
 	yield return new WaitForSeconds(0.3F);
 	GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
 	go.gameObject.SetActive(lightState);
-}
-`
+}`
 
 For the collision trigger we add a script called "FiducialTriggers" (FiducialTriggers.cs) with the following code:
 
