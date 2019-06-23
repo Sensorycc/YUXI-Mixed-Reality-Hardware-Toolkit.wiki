@@ -62,3 +62,23 @@ Insights about any project:
 1. Details and focus matter: In the knife and finger game, what made it feel so real was the onscreen video in sync with the solenoid valve noise and that you actually felt it in on your finger in the end.
 2. Blue Imaginary crystals: It was magical to see how the blue lights on the sense hat looked so real on the screen being poured into a real container. 
 3. Feed the fish: Putting the finger in actual water to see the fish move towards your finger on the screen was playful. Details like the school of fish and blue water to make it resemble the actual abode was interesting. 
+
+
+
+### Marc Raum:  
+Insights about your project:  
+1. Extending the Do-feel-know loop to the virtual part of the AR is essential to make the AR experience plausible - and don't forget to close it by linking it to the conventional reality
+* Think about whether virtual controls conventional reality or vice versa (and if so: which part does what) 
+* Think about what the AR characters know and how they get that information
+* Think about how it feels for the AR characters
+* Think about the mental model of the user in the conventional reality - can you exploit an existing metaphor?
+
+(In a sense that looks like cycling through the infinity symbol with the left half being the AR and the right part being the conventional reality)
+
+2. Microinteractions matter a lot
+3. Setting up the scene in a reliable way is an art in itself - angles and distances can change the placement of the objects a little and so does switching from preview- to fullscreen-mode. That sucks a lot if you want to control your collisions in a precise way 
+
+Insights about any project:  
+1. Storytelling and framing the AR scene can go a long way - your imagination completes what you've not really implemented
+2. Spatial overlays that are timed well make for plausible AR experiences
+3. Fiducial objects are salient objects. This feature can be exploited in the storytelling and interaction.
