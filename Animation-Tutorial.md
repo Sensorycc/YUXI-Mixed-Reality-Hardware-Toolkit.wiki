@@ -24,6 +24,8 @@ and find the clown export package
 
 ### Add the CakeFromCamera Script to your camera
 
+make a new script in the Main Camera object and call it CakeFromCamera
+
 ```
 
 using UnityEngine;
