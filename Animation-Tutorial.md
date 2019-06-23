@@ -19,7 +19,62 @@ The next thing i found useful was to create a new box I names paper box, to be t
 
 ### Now it is time to import the animation example
 
- 
+Go to Assets -> Import Package -> Custom Package
+and find the clown export package
+
+### Add the CakeFromCamera Script to your camera
+
+```
+
+using UnityEngine;
+using System.Collections;
+
+
+public class CakeFromCamera : MonoBehaviour
+{
+
+    float timeOfLastThrow;
+    public GameObject cakePrefab;
+    public float throwingDelay = 0.5f;
+
+    public float yImpulse;
+    public float zImpulse;
+
+    public float xImpulse;
+
+    GameObject cake;
+    GameObject cakeStart;
+
+    // Use this for initialization
+    void Start()
+    {
+        timeOfLastThrow = Time.time - throwingDelay;
+        cakeStart = GameObject.Find("Main Camera");
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Input.GetMouseButtonUp(0) && Time.time - timeOfLastThrow > throwingDelay)
+        {
+            timeOfLastThrow = Time.time;
+            Vector3 startPos;
+            Quaternion startRotation;
+
+            startPos = cakeStart.transform.position;
+            startRotation = cakeStart.transform.rotation;
+
+            cake = Instantiate(cakePrefab, startPos, startRotation);
+            Rigidbody cakeBody = cake.GetComponent<Rigidbody>();
+            cakeBody.AddForce(transform.forward * xImpulse);
+            cakeBody.AddForce(transform.up * yImpulse);
+
+        }
+    }
+
+}
+```
+
 
 
 
