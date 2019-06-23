@@ -46,4 +46,5 @@ Each group should make their tutorial on their own wiki page
 Each group should make their tutorial on their own wiki page
 
 * [Cut your Finger with DC Motor HAT and Solenoids](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Cut-your-finger-with-dc-motor-HAT-and-solenoids)
+* [Light sensing AR moth controlling a lightbulb through a relay](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Light-sensing-AR-moth-controlling-a-lightbulb-through-a-relay)
 
