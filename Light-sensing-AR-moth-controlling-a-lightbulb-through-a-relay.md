@@ -57,6 +57,61 @@ The following python script is run:
 `XXX`
 
 ### STEP 4: Unity scene
+The unity scene is based on YUXI's "BaseBoARd_LightsButtons" scene. 
+To reproduce our project:
+* Move all assets out of sight except for the "FiducialObjects"
+* Setup Spacebrew client's name (server address and client name need to be changed accordingly)
+* Add the assets listed above. The butterfly animation is set not to play automatically. The red glow around the Vive object is deactivated, path: ViveRed/HTCVIVE20.
+* Add a sphere collider to Butterfly/butterfly_gruppe/koerper. Center is X: 0, Y: -2, Z: -4 with a radius = 10. The collider is set up with "Is Trigger" checked (we use OnTrigger events)
+
+In SpacebrewEvents.cs:
+Change the function "OnSpacebrewEvent" where "flipLight" messages are handled to:
+`// Look for messages to turn the virtual lamp light on
+		if (_msg.name == "flipLight") {
+			if (_msg.value == "true") {
+				lightState = true;
+				StartCoroutine(DelayedLightStart());
+			}
+		}`
+
+We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the microinteractions feel more plausible.
+
+Also, we add a couple of functions for the light control:
+`public void switchLight() {
+		lightState = !lightState;
+
+		if (lightState) {
+			sbClient.sendMessage ("buttonPress", "boolean", "true");
+		} else {
+			sbClient.sendMessage ("buttonPress", "boolean", "false");
+		}
+	}
+
+	public void switchLightOff() {
+		lightState = false;
+		sbClient.sendMessage ("buttonPress", "boolean", "false");
+	}
+
+
+	IEnumerator DelayedLightStart()
+	{
+		yield return new WaitForSeconds(0.4F);
+		GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
+		go.gameObject.SetActive(lightState);
+		yield return new WaitForSeconds(1.0F);
+		go = GameObject.Find("BaseBoARd/YourObjectsGoHere/Butterfly");
+		Animation anim = go.GetComponent<Animation> ();
+		anim.Play();
+	}
+
+	public IEnumerator switchLightOffWithDelay()
+	{
+		switchLightOff ();
+		yield return new WaitForSeconds(0.3F);
+		GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
+		go.gameObject.SetActive(lightState);
+	}`
+
 
 ### STEP 5: Spacebrew configuration
 Prerequisites: 
