@@ -1,7 +1,5 @@
 In this example we will create a mixed reality application that uses a physical button to turn on an AC-powered lightbulb and a digital button to turn it off using a relay. Once the light is on, a digital moth emerges from a flower and turns the light off. 
 
-In this example we will connect the PowerSwitch Tail to an Arduino to control a standard AC-powered lamp and control it with a JavaScript button App via Spacebrew. But the exciting thing is that you can basically plug any electrical device (15amps @ 120vac) and control it remotely via Spacebrew.
-
 ## Concept
 In this mini-project we adapt Bill Verplank's Do-Feel-Know-loop that underpins interaction design for AR.
 
@@ -48,7 +46,7 @@ Connect NO1 to brown cable
 Connect COM1 to blue cable
  
 ### DOCUMENTATION:
-https://photos.google.com/share/AF1QipOf-MD_eJgKGH0mImtXD2CAWajo2BuDXFndKshHOWqH1ycp2SYcoDuuCs3Q-UQ9pQ/photo/AF1QipNIwPKsD8Ccsgmmk6WEyi-RxSDCX9eQT7h-tUma?key=S09rR1pBekFQYmhRN1VKU1Vyc2tPUENIbjJJZWNR
+
 
 
 
