@@ -1,14 +1,15 @@
 # Please write your name and your 3 insights on this page:
 
-### Your name:
+### Your name: Aditi Vijay
 Insights about your project:  
-1.  
-2.  
-3.  
+1.  1. Introducing cloth merchandise(t-shirt) adds to the interaction. It’s interesting how it can be controlled by manipulating the scale, distance, and placement between the fiducial and the camera. 
+2.  Rocket and Astronaut visualization explained the idea of digital to physical through LEDs.
+3.  Rocket being on wall Adds as an ambient element with the visuals on the screen. 
 Insights about any project:  
-1.  
-2.  
-3.  
+1.  Details and focus matter: In the knife and finger game, what made it feel so real was the onscreen video in sync with the solenoid valve noise and that you actually felt it in on your finger in the end.
+2.  Blue Imaginary crystals: It was magical to see how the blue lights on the sense hat looked so real on the screen being poured into a real container. 
+3.  Feed the fish: Putting the finger in actual water to see the fish move towards your finger on the screen was playful. Details like the school of fish and blue water to make it resemble the actual abode was interesting. 
+
 
 ### Your name:  
 Insights about your project:  
