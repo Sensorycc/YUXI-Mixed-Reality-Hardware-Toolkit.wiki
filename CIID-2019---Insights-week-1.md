@@ -36,3 +36,16 @@ The possibility of wearing the fiducial in the ‘rocket’ project created a wh
 In the finger chopping project, what made the reaction so visceral was both the image onscreen and the anticipation of risk (when/will it really happen?) as well as the solenoid valve noise, which created a rhythm in synch with the action onscreen. Having one’s own body as a vulnerable part in the ‘game’ is extremely powerful. 
 3. You see what you get. 
 The water/salt pouring project played on our expectations from the real world. Gravity makes things flow downwards so the confirmation of this behaviour on the digital display caused by the accelerometer is reassuring. A moment of delight happens when we see this particles sprinkling into a real container. Nothing out of the ordinary except that the particles are not really there but they are imaginary! The colour blue contributed to this feeling of ‘magic’. Water is actually transparent but we can imagine it as blue in cartoons and drawings.   
+
+
+### Yang Li
+Insights about your project:  
+1. The imperfect perfect of the virtual building. In the creation of the virtual part of the narrative, the fussiness is hiding behind the rendering. Or, in other words, the fussiness is being replaced by the banality or the presetting. But how to bring this side to the audience?
+2. The blend of overview and the small moments in the whole make the Rube Goldberg machine exciting. People understand what will happen but the excitement is about whether it will make it or not. The delicacy of the physical setting adds up the excitement.
+3. Back and forth loop. There is the singularity from the virtual to the real in the project, but what could be more interesting to help build the MR feeling would be the back and forth of different components triggering each other. 
+
+
+Insights about any project:  
+1. The scale and the placement of fiducials have the power to hide and transform. The rocket project raises an interesting point when the human body becomes an activation point for the MR, it carries the part of hiding part of the body and replaces with something else. It would be interesting to play with this quality of the MR into different contexts.
+2. There is no single presence in the MR world, thus it is important to tightly attach different components from the two sides to be able to hold the narrative. The moth project, the moment the moth stops the switch, there is the sound from the relay and the light puts out. It would be totally different if there is a delay of the time in between.
+3. MR may affect other perceptions too. The key is about the story hiding behind the invisibility hiding behind the diversion between the virtual and real. From the crystal shaker project, the actions are well executed that it challenges people’s belief system about what is being added in the water. What happens after? What is being added in the water? Will it taste different?
