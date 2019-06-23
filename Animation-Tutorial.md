@@ -1,0 +1,27 @@
+This builds upon an existing animation tutorial. https://www.raywenderlich.com/1494-introduction-to-unity-animation
+
+### Scene Setup
+
+The first thing we have to do is set up our scene to match the start of the scene in the existing tutorial except we will be building off of our YUXI examples.
+
+So to start open up the YUXI example project and open the "BaseBoaARd_BaseScene"
+
+Before we go any further please resave the scene as "Animation Tutorial"
+
+We need to change the scale of the objects in the scene so the physics act better and so our imported objects are closer to real world scale. So select the object BaseBoARd and change the scale to 1,1,1
+
+Now we need to rotate the scene so that gravity will be down when we hold the paper up to the camera
+so again select BaseboARd and rotate it to 270,0,0
+
+We don't need the models of the raspberry pi and some of the other things that come in the scene so lets disable them in the Inspector window by unchecking the top box of [Breadboard, Raspberrry Pi, and Billboard_Poly_byGoogle.
+
+The next thing i found useful was to create a new box I names paper box, to be the base of the paper you are holding. I made it. 3, 1.3, 01 and position it at -.9,0,0
+
+### Now it is time to import the animation example
+
+ 
+
+
+
+
+
