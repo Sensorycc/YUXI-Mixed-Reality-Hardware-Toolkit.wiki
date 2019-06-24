@@ -148,4 +148,13 @@ Insights about other projects:
 2. AR as 3D Storytelling: Putting fiducial on a person opens up a lot of possibilities of storytelling in the 3D space
 3.  Mixed reality can be a very powerful way to explain concepts that are hard to visualize. Eg: Structure of Atom, Bonding in Crystalline Solids
  
-  
+  ### Siddharth
+Insights about my project:
+1. The transition from physical to digital, but falling and interacting with a physical object in the end seemed quite "MR"
+2. The interaction was simple, just tilt or shake it and see the particles fall down accordingly, which seemed delightful, reinforcing the concept of finding the eye of the duck. Find meaningful simple interactins and build on them
+3. Framing matters a lot, how the person is interacting and where in space in terms of building the project itself and storytelling too
+
+Insights about other projects:
+1. Interacting with size and movement of the fiducial opens up a lot of possibilities
+2. Playing with the physical sensations like the solenoid combined with what you are seeing visually adds to the experience
+3. The digital world and humans interacting with the same physical object (button) is quite "magical"
