@@ -112,3 +112,17 @@ Insights about other projects:
 2.	Sound, visual cues and story telling are all important elements to make the MR experience more credible.
 3.	To exploit the possibilities of the fiducial and not just think of it as a static point of reference in AR.
 
+### Lea Lemaire:
+
+Insights about your project (Pinball game):
+
+1. It is very hard to make a coherent story jumping back and forth from real to digital. We need to make them interact more. 
+2. In order to make the Pinball game more AR-relevant, we would need to only have the ball to be digital and have it bounce on physical objects, perhaps the user places them himself. *Think of the screen as a passthrough from the real to digital. 
+3. Sounds could be a good addition as feedback. 
+
+Insights about any project:
+
+1. Play and explore with the fiducial. 
+2. The element of surprise, aligning with the real world the expectations can really push a "wow" effect! It's all about timing (Water on crystals, Finger-knife game, Lamp-butterfly...).
+3. Microinteractions + a good story is the key.
+
