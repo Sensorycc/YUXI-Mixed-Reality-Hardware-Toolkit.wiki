@@ -53,7 +53,8 @@ ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect f
 ### STEP 2: Software on "Devil's switch"
 The following python script is run. It is based on the script "YUXI-SenseHat.py". Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through "switchState":
 
-`import sys
+```
+import sys
 import time
 from pySpacebrew.spacebrew import Spacebrew
 from sense_hat import SenseHat
@@ -128,7 +129,7 @@ try:
 
 finally:
     brew.stop()
-`
+```
 
 ### STEP 3: Software on "Holy ghost"
 The following python script is run to control the relay. It is based on "YUXI_LightsButtons.py". Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
