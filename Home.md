@@ -9,9 +9,6 @@ Each group should make their tutorial on their own wiki page for Friday June 21s
 [What-your-tutorial-should-be](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/What-your-tutorial-should-be)
 
 
-## Projects:
-
-[Immersive 18 IDP Projects](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects)
 
 ## Introduction:
 
@@ -48,3 +45,6 @@ Each group should make their tutorial on their own wiki page
 * [Cut your Finger with DC Motor HAT and Solenoids](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Cut-your-finger-with-dc-motor-HAT-and-solenoids)
 * [Light sensing AR moth controlling a lightbulb through a relay](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Light-sensing-AR-moth-controlling-a-lightbulb-through-a-relay)
 
+## Projects 2018:
+
+[Immersive 18 IDP Projects](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects)
