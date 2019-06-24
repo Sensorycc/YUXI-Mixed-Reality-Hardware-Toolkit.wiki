@@ -202,13 +202,14 @@ if (_msg.name == "flipLight") {
 		StartCoroutine(DelayedLightStart());
 	}
 }
-`
+```
 
-We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the micro-interactions feel more plausible.
+We use a [https://en.wikipedia.org/wiki/Coroutine](Coroutine) - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the micro-interactions feel more plausible.
 
 Also, we add a couple of functions for the light control:
 
-`public void switchLightOff() {
+```
+public void switchLightOff() {
 	lightState = false;
 	sbClient.sendMessage ("buttonPress", "boolean", "false");
 }
