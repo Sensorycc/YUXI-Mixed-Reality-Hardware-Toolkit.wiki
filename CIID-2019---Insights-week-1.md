@@ -192,3 +192,12 @@ Instead of having a unidirectional flow of cause and effect, it might be more in
 
 3.Build a story: 
 Having a back story for the interaction being experienced by the user makes mixed reality a more magical experience (e.g.: butterflies acting as the guardians of switches in your house).
+
+### Zuyi Huang
+
+1. It will be a totally different experience on the person who play and the person who looks. Which in real life they both exists at the same time, how to make a cool interaction among them.
+
+2. Wondering if creating a totally different experience/sensing/feelings than in real life,  Like physics in virtual makes you feel totally different- will it be uncomfortable or more to explore?
+
+
+3. Under what circumstances could we better use immersive design? If it's a similar experience in the real world, would it make people actually isolated from reality? 
