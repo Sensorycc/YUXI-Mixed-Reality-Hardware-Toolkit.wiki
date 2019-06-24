@@ -1,5 +1,6 @@
 In this example we will create a mixed reality application that uses a physical button to turn on an AC-powered lightbulb and a digital button to turn it off using a relay. Once the light is on, a digital moth emerges from a flower and turns the light off. 
 
+![](https://github.com/MarconGit/CIID/blob/master/AR-moth-640_360.gif)
 ![](https://github.com/MarconGit/CIID/blob/master/AR-moth.gif)
 
 ## Concept
