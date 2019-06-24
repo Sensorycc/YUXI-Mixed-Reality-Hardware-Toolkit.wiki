@@ -10,6 +10,9 @@ Before we go any further please resave the scene as "Animation Tutorial"
 
 We need to change the scale of the objects in the scene so the physics act better and so our imported objects are closer to real world scale. So select the object BaseBoARd and change the scale to 1,1,1
 
+![alt text](https://github.com//jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/ImagesForWiki/Tutoiral 2/image 1.png "Image 1")
+
+
 Now we need to rotate the scene so that gravity will be down when we hold the paper up to the camera
 so again select BaseboARd and rotate it to 270,0,0
 
