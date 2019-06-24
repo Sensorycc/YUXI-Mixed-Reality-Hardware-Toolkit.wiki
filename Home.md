@@ -1,4 +1,4 @@
-Welcome to the Mixed-Reality-Hardware-Toolkit wiki!
+_Welcome to the Mixed-Reality-Hardware-Toolkit Wiki!_
 
 
 ## CIID 2019
