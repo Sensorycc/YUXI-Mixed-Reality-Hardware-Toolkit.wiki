@@ -205,7 +205,7 @@ if (_msg.name == "flipLight") {
 }
 ```
 
-We use a [https://en.wikipedia.org/wiki/Coroutine](Coroutine) - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the micro-interactions feel more plausible.
+We use a [Coroutine](https://en.wikipedia.org/wiki/Coroutine) - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the micro-interactions feel more plausible.
 
 Also, we add a couple of functions for the light control:
 
