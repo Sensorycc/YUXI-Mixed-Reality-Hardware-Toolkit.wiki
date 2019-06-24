@@ -16,9 +16,15 @@ We need to change the scale of the objects in the scene so the physics act bette
 Now we need to rotate the scene so that gravity will be down when we hold the paper up to the camera
 so again select BaseboARd and rotate it to 270,0,0
 
+![](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/blob/master/ImagesForWiki/Tutoiral%202/image%202.png?raw=true)
+
 We don't need the models of the raspberry pi and some of the other things that come in the scene so lets disable them in the Inspector window by unchecking the top box of [Breadboard, Raspberrry Pi, and Billboard_Poly_byGoogle.
 
+![](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/blob/master/ImagesForWiki/Tutoiral%202/image%203.png?raw=true)
+
 The next thing i found useful was to create a new box I names paper box, to be the base of the paper you are holding. I made it. 3, 1.3, 01 and position it at -.9,0,0
+
+![](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/blob/master/ImagesForWiki/Tutoiral%202/image%204.png?raw=true)
 
 ### Now it is time to import the animation example
 
@@ -85,6 +91,8 @@ after making the script.
 drag the cakePrefab from the prefab folder onto the cake prefrab object variable on the script
 then set the z impluse to 300
 and the x impluse to 1200
+
+![](https://github.com/jamestichenor/CIIDIDP2018_Unity_Event_Tutorial/blob/master/ImagesForWiki/Tutoiral%202/image%205.png?raw=true)
 
 ### test it out
 
