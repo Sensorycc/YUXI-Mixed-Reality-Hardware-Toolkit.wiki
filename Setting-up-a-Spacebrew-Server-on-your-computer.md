@@ -1,3 +1,11 @@
+# Desktop Client
+
+One of the easiest way to setups Spacebrew is with the desktop client. You can download it below,  unzip it and it makes an app that opens a Spacebrew admin interface and starts a server on your machine. You will need to know the local ip address of your machine for the client apps to point to it.
+
+https://www.dropbox.com/s/4ecu8mv4rbjp707/spacebrew-desktop-darwin-x64-0.4.1.zip?dl=0
+
+# Full Server
+
 Setting up your own space brew server is easy and fun and it can make it much easier when you are making things to connect lines without having to find your publishers and subscribers among so many and you can set one up so you can work on Spacebrew where ever you go without connecting to the public sandbox.
 
 ### 1. Download the files
