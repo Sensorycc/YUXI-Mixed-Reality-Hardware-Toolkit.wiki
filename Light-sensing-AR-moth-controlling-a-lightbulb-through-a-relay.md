@@ -134,7 +134,8 @@ finally:
 ### STEP 3: Software on "Holy ghost"
 The following python script is run to control the relay. It is based on "YUXI_LightsButtons.py". Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
 
-`import sys
+```
+import sys
 import time
 from pySpacebrew.spacebrew import Spacebrew
 
@@ -177,7 +178,7 @@ try:
 finally:
     GPIO.cleanup()
     brew.stop()
-`
+```
 
 ### STEP 4: Unity scene
 The unity scene is based on YUXI's "BaseBoARd_LightsButtons" scene. 
@@ -193,7 +194,7 @@ To reproduce our project:
 In SpacebrewEvents.cs:
 Change the function "OnSpacebrewEvent" where "flipLight" messages are handled to:
 
-`
+```
 // Look for messages to turn the virtual lamp light on
 if (_msg.name == "flipLight") {
 	if (_msg.value == "true") {
@@ -227,11 +228,12 @@ public IEnumerator switchLightOffWithDelay() {
 	yield return new WaitForSeconds(0.3F);
 	GameObject go = GameObject.Find("BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20");
 	go.gameObject.SetActive(lightState);
-}`
+}
+```
 
 For the collision trigger we add a script called "FiducialTriggers" (FiducialTriggers.cs) with the following code:
 
-`
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -257,7 +259,7 @@ public class FiducialTriggers : MonoBehaviour {
 		StartCoroutine(spacebrew.GetComponent<SpacebrewEvents> ().switchLightOffWithDelay ());
 	}			
 }
-`
+```
 
 Once you've added this script to "FiducialObjects" in your scene graph, make sure that the public variable "spacebrew" refers to "SpacebrewObject" (path: BaseBoARd/Spacebrew/SpacebrewObject).
 
