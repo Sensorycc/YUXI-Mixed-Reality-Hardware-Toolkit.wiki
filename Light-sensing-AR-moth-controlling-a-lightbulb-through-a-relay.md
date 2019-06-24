@@ -53,33 +53,19 @@ ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect f
 ### STEP 2: Software on "Devil's switch"
 The following python script is run. It is based on the script "YUXI-SenseHat.py". Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through "switchState":
 
-`#!/usr/bin/env python
-#Never mix tabs and spaces.
-
-##############################################################
-# YUXI SenseHat Example
-# This script uses the SenseHat for Raspberry Pi to subscribe 
-# to letters which it displays on the LED Matrix. It is also
-# wired to publish the joystick events on Spacebrew. 
-# Joystick: up, down, left, right
-##############################################################
-
-
-import sys
+`import sys
 import time
 from pySpacebrew.spacebrew import Spacebrew
 from sense_hat import SenseHat
 
 switchOn = False
 
-# Setup Spacebrew with Publishers and Subscribers
 brew = Spacebrew("Holy Ghost", description="Oye",  server="192.168.1.191", port=9000)
 brew.addSubscriber("letters", "string")
 brew.addSubscriber("switchState", "boolean")
 brew.addPublisher("joystick", "string")
 brew.addPublisher("switch", "boolean")
 
-# Setup SenseHat for animation on LED array
 sense = SenseHat()
 sense.set_rotation(180)
 
@@ -89,7 +75,6 @@ current_rate = 1.0
 sense.clear()
 
 def handleString(value):
-    # grab only the first letter sent regardless of how long the string is
     letter = value[0]
     print(letter)
     sense.show_letter(letter)
@@ -114,10 +99,8 @@ try:
 
     while True:
         for event in sense.stick.get_events():
-            # Check if the joystick was pressed
             if event.action == "pressed":
 
-                # Check which direction
                 if event.direction == "up":
                     sense.show_letter("U")      # Up arrow
                 elif event.direction == "down":
@@ -131,7 +114,6 @@ try:
                 
                 switchOn = not switchOn
 
-                # publish the joystick press to Spacebrew
                 brew.publish('joystick', event.direction)
 
                 brew.publish('switch', "true")
@@ -141,7 +123,6 @@ try:
                 else:
                     brew.publish('switch', "false")
 
-                # Wait a while and then clear the screen
                 time.sleep(0.5)
                 sense.clear()
 
@@ -152,16 +133,12 @@ finally:
 ### STEP 3: Software on "Holy ghost"
 The following python script is run to control the relay. It is based on "YUXI_LightsButtons.py". Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
 
-`#!/usr/bin/env python
-# Never mix tabs and spaces.
-
-import sys
+`import sys
 import time
 from pySpacebrew.spacebrew import Spacebrew
 
 import RPi.GPIO as GPIO
 
-# Setup Spacebrew with Publishers and Subscribers
 brew = Spacebrew("Devil's Switch", description="Python Light control", server="192.168.1.191", port=9000)
 brew.addSubscriber("flipLight", "boolean")
 
@@ -172,9 +149,8 @@ GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BCM) # GPIO Numbers instead of board numbers
  
 RELAIS_1_GPIO = 21
-GPIO.setup(RELAIS_1_GPIO, GPIO.OUT) # GPIO Assign mode
-GPIO.output(RELAIS_1_GPIO, GPIO.HIGH) # set to off mode when initializing
-# GPIO.output(RELAIS_1_GPIO, GPIO.LOW) # on
+GPIO.setup(RELAIS_1_GPIO, GPIO.OUT)
+GPIO.output(RELAIS_1_GPIO, GPIO.HIGH)
 
 lightOn = False 
 alreadySent = False # to 'debounce' the button
@@ -188,7 +164,6 @@ def handleBoolean(value):
     else:
         lightOn = False
 
-# for handling messages coming through spacebrew 
 brew.subscribe("flipLight", handleBoolean)
 
 try:
@@ -198,7 +173,6 @@ try:
         GPIO.output(RELAIS_1_GPIO, not lightOn)
         time.sleep(CHECK_FREQ)
 
-    
 finally:
     GPIO.cleanup()
     brew.stop()
