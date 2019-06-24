@@ -175,3 +175,13 @@ Insights about other projects:
 2.Virtual layer can be used to trick the brain to feel in a certain way. 
 3.Micro interactions have a huge impact on how the overall  experience and the user behaviour is going to be.
 
+
+### Shailee
+1. Understand the components you are working with better before you get started with building a project, specially understand its limitations.
+2. Place the fiducial into the project in a more ‘natural’ way so that it does not stick out and cause people to wonder about its functionality (especially if you don’t want people to focus on it).
+3.Leverage more than one sense: Building in sound or haptic feedback in a project is a good practice and is likely to lead to more engaging interactions.
+
+Insights from other projects:
+4.    Framing matters: The way the various parts of the project are placed is very important. The placement of the fiducial, physical controls and virtual components of the projects need to be thought out and arranged in a way that is easy for the user to comprehend. This seems to be especially important when it comes to Mixed Reality as users don’t really have any established patterns/mental models to fall back on.
+5.    Weave in and out of the physical and virtual: Instead of having a unidirectional flow of cause and effect, it might be more interesting to have something start in the physical world, flow into the virtual and then back to the physical or vice versa.
+6.    Build a story: Having a back story for the interaction being experienced by the user makes mixed reality a more magical experience (e.g.: butterflies acting as the guardians of switches in your house).
