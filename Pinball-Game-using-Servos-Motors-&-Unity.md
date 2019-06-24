@@ -2,4 +2,3 @@
 * Hardware Needed
 * Software Needed
 * STEP1: Connect Raspberry Pi
-* 
