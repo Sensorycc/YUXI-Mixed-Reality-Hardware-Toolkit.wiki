@@ -158,3 +158,20 @@ Insights about other projects:
 1. Interacting with size and movement of the fiducial opens up a lot of possibilities
 2. Playing with the physical sensations like the solenoid combined with what you are seeing visually adds to the experience
 3. The digital world and humans interacting with the same physical object (button) is quite "magical"
+
+### Amit
+Insights about my project:
+1. Establishing the cause and effect relationship: 
+When the user performed the activity in the real world, the feedback in the virtual world needs to be aligned in a way that the user sees it immediately. 
+
+2.The setup: 
+The setup dictates the narration and the flow of the installation and should be thought in a way that it does not lead to any confusion (should be self explanatory ) 
+
+3.Creating user delight:  
+The installation could create a negative or a positive emotional behavior, this becomes much better if this is pre-thought off 
+
+Insights about other projects:
+1.The fiducial can be used in many different ways to make the invisible virtual layer visible. 
+2.Virtual layer can be used to trick the brain to feel in a certain way. 
+3.Micro interactions have a huge impact on how the overall  experience and the user behaviour is going to be.
+
