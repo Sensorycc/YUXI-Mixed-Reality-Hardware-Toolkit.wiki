@@ -128,7 +128,7 @@ Insights about any project:
 
 ### Minatsu Homma
 Insights about your project:  
-1. Know user's conventional interactive expectation towards an object and design to exceed it by adding some surprising moment. Most users already has set of expectation for pinball game, and just replacing the component with physical object is not enough to create immersive experience.
+1. Know user's conventional interactive expectation towards an object and design to exceed it by adding some surprising moment. Most users already have set of expectation for pinball game, and just replacing the component with physical object is not enough to create an immersive experience.
 2. It is important to design do-feel-know loop and user journey when designing the immersive experience. We should discuss what feeling the object will bring to the users for what and how. 
 3. When you choose a physical component, make sure you can prepare supported all software environment. (e.g. Python 2 vs 3)
  
