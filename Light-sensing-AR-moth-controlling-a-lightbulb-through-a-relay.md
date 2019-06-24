@@ -22,7 +22,7 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
 ## Software and Frameworks Needed:
 * For the Raspis: Current distro with [Python](https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working
 * For the AR scene: Unity 2017.3.0f3 with Vuforia and the YUXI examples
-* One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at 192.168.1.191)
+* One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at `192.168.1.191`)
 
 ## Unity assets: 
 * For the "moth": [Butterfly (animated)](https://assetstore.unity.com/packages/3d/characters/animals/butterfly-animated-58355)
@@ -39,9 +39,9 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
 There are two parts: 
 
 **a) From the 2 Relay module connect to the breadboard**
-* Connect GND to GND
-* Connect IN1 to GPIO PIN 21
-* Connect VCC to +5V
+* Connect `GND` to `GND`
+* Connect `IN1` to GPIO pin `21`
+* Connect `VCC` to `+5V`
 
 
 **b) From the lamp to the relay**
@@ -51,7 +51,7 @@ Split the wiring of the lamp so that one wire runs through the relay as shown be
 ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect from the mains. Do not touch exposed wires. Use only connectors and cables that are rated for 220 volts. Make sure that all the parts are in a shielded casing that is properly attached to a solid structure. 
 
 ### STEP 2: Software on "Devil's switch"
-The following python script is run. It is based on the script "YUXI-SenseHat.py". Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through "switchState":
+The following python script is run. It is based on the script "YUXI-SenseHat.py". Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through `switchState`:
 
 ```
 import sys
@@ -132,7 +132,7 @@ finally:
 ```
 
 ### STEP 3: Software on "Holy ghost"
-The following python script is run to control the relay. It is based on "YUXI_LightsButtons.py". Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
+The following python script is run to control the relay. It is based on `YUXI_LightsButtons.py`. Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
 
 ```
 import sys
@@ -181,7 +181,7 @@ finally:
 ```
 
 ### STEP 4: Unity scene
-The unity scene is based on YUXI's "BaseBoARd_LightsButtons" scene. 
+The unity scene is based on YUXI's `BaseBoARd_LightsButtons` scene. 
 To reproduce our project:
 * Move all assets out of sight except for the "FiducialObjects"
 * Setup Spacebrew client's name (server address and client name need to be changed accordingly)
