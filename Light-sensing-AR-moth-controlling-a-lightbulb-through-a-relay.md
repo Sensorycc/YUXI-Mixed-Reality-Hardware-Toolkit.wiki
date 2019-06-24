@@ -8,7 +8,7 @@ In this mini-project we adapt Bill Verplank's Do-Feel-Know-loop that underpins i
 
 ![Bill Verplank's Do-Feel-Know-loop](https://marcraum.files.wordpress.com/2019/01/verplank-do_feel_know.png?strip=all&w=458)
 
-The metaphor is that mooths are attracted by light. What could that mean for an AR moth? Can it sense light in the conventional reality? - The answer for this project was "No". Though we exploit the well understood light switch concept to make it interact with the AR moth: A human's triggering of a real light switch triggers a change it the virtual world that the AR mooth senses. Whenever the real light goes on, a virtual light sitting on top of the light switch is activated. The AR mooth then acts as virtual light switch. Whenever it touches the virtual light, the real light goes off. 
+The metaphor is that moths are attracted by light. What could that mean for an AR moth? Can it sense light in the conventional reality? - The answer for this project was "No". Though we exploit the well understood light switch concept to make it interact with the AR moth: A human's triggering of a real light switch triggers a change it the virtual world that the AR moth senses. Whenever the real light goes on, a virtual light sitting on top of the light switch is activated. The AR moth then acts as virtual light switch. Whenever it touches the virtual light, the real light goes off. 
  
 ## Hardware Needed
 * 2x [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
