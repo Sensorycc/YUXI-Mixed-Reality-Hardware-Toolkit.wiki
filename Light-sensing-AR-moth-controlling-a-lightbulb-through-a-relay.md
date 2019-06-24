@@ -37,12 +37,12 @@ The metaphor is that mooths are attracted by light. What could that mean for an 
 ### STEP 1: Wiring "Devil's switch"
 
 There are two parts: 
+
 **a) From the 2 Relay module connect to the breadboard**
 * Connect GND to GND
 * Connect IN1 to GPIO PIN 21
 * Connect VCC to +5V
 
-![Connected Relay](https://github.com/MarconGit/CIID/blob/master/relay.jpg)
 
 **b) From the lamp to the relay**
 Split the wiring of the lamp so that one wire runs through the relay as shown below:
