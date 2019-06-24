@@ -137,7 +137,7 @@ Insights about any project:
 2. Physical interaction can create 'wilder' feedback compared to the digital one. (Tick-tock sound of knife game) 
 3. When physical and digital feedback are aligned well, it can create perceptual illusion ('painful' moment from knife game)
 
-###Aakash Aggarwal
+### Aakash Aggarwal
 Insights about my project:
 1. ‘Flocking algorithms’ can be used to make so many cool installations with birds, butterflies, fishes etc. if done correctly.
 2. While creating AR simulations inspired by nature, a lot of focus needs to be given on minute details (response time, the direction of movement) to make the entire experience feel more organic rather than robotic
