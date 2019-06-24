@@ -51,7 +51,7 @@ Split the wiring of the lamp so that one wire runs through the relay as shown be
 ATTENTION: 220 voltage! Before handling the AC-Powered cable please disconnect from the mains. Do not touch exposed wires. Use only connectors and cables that are rated for 220 volts. Make sure that all the parts are in a shielded casing that is properly attached to a solid structure. 
 
 ### STEP 2: Software on "Devil's switch"
-The following python script is run. It is based on the script "YUXI-SenseHat.py". Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through `switchState`:
+The following python script is run. It is based on the script `YUXI-SenseHat.py`. Minor changes were made for sending the button presses through Spacebrew (search for "switch" in the declaration-part and in the While-True-loop). Also, to synchronize the light-switch-state, the script reads the state messages through `switchState`:
 
 ```
 import sys
@@ -183,16 +183,16 @@ finally:
 ### STEP 4: Unity scene
 The unity scene is based on YUXI's `BaseBoARd_LightsButtons` scene. 
 To reproduce our project:
-* Move all assets out of sight except for the "FiducialObjects"
+* Move all assets out of sight except for the `FiducialObjects`
 * Setup Spacebrew client's name (server address and client name need to be changed accordingly)
-* Add the assets listed above under path "BaseBoARd/YourObjectsGoHere"
+* Add the assets listed above under path `BaseBoARd/YourObjectsGoHere`
 * The butterfly animation is set not to play automatically. 
-* The red glow around the Vive object is deactivated, path: "BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20"
-* The "FiducialObjects" is given a Rigidbody component for the OnTrigger events but with "Use gravity" turned off
-* Add a sphere collider to Butterfly/butterfly_gruppe/koerper. Center is X: 0, Y: -2, Z: -4 with a radius = 10. The collider is set up with "Is Trigger" checked (we use OnTrigger events)
+* The red glow around the Vive object is deactivated, path: `BaseBoARd/YourObjectsGoHere/ViveRed/HTCVIVE20`
+* The `FiducialObjects` is given a Rigidbody component for the OnTrigger events but with `Use gravity` turned off
+* Add a sphere collider to `Butterfly/butterfly_gruppe/koerper`. Center is X: 0, Y: -2, Z: -4 with a radius = 10. The collider is set up with `Is Trigger` checked (we use OnTrigger events)
 
 In SpacebrewEvents.cs:
-Change the function "OnSpacebrewEvent" where "flipLight" messages are handled to:
+Change the function `OnSpacebrewEvent` where `flipLight` messages are handled to:
 
 ```
 // Look for messages to turn the virtual lamp light on
@@ -204,7 +204,7 @@ if (_msg.name == "flipLight") {
 }
 `
 
-We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the microinteractions feel more plausible.
+We use a Coroutine - a kind of program part that runs in a non-blocking way in parallel - to add delays to make the micro-interactions feel more plausible.
 
 Also, we add a couple of functions for the light control:
 
@@ -231,7 +231,7 @@ public IEnumerator switchLightOffWithDelay() {
 }
 ```
 
-For the collision trigger we add a script called "FiducialTriggers" (FiducialTriggers.cs) with the following code:
+For the collision trigger we add a script called `FiducialTriggers` (`FiducialTriggers.cs`) with the following code:
 
 ```
 using System.Collections;
@@ -261,7 +261,7 @@ public class FiducialTriggers : MonoBehaviour {
 }
 ```
 
-Once you've added this script to "FiducialObjects" in your scene graph, make sure that the public variable "spacebrew" refers to "SpacebrewObject" (path: BaseBoARd/Spacebrew/SpacebrewObject).
+Once you've added this script to "FiducialObjects" in your scene graph, make sure that the public variable `spacebrew` refers to `SpacebrewObject` (path: `BaseBoARd/Spacebrew/SpacebrewObject`).
 
 ### STEP 5: Spacebrew configuration
 Prerequisites: 
@@ -269,9 +269,9 @@ Prerequisites:
 * Make sure that the unity scene is running
 
 Then:
-* Connect Devil's switch "flipLight" to Holy Ghost's "switch"
-* Connect Devil's switch "flipLight" to Flying Spaghetti Monster's "buttonPress"
-* Connect Flying Spaghetti Monster's "buttonPress" to HolyGhost's "switchState"
+* Connect Devil's switch `flipLight` to Holy Ghost's `switch`
+* Connect Devil's switch `flipLight` to Flying Spaghetti Monster's `buttonPress`
+* Connect Flying Spaghetti Monster's `buttonPress` to HolyGhost's `switchState`
 
 (cf. the system overview above)
 
