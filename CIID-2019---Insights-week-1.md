@@ -126,3 +126,14 @@ Insights about any project:
 2. The element of surprise, aligning with the real world the expectations can really push a "wow" effect! It's all about timing (Water on crystals, Finger-knife game, Lamp-butterfly...).
 3. Microinteractions + a good story is the key.
 
+### Minatsu Homma
+Insights about your project:  
+1. Know user's conventional interactive expectation towards an object and design to exceed it by adding some surprising moment. Most users already has set of expectation for pinball game, and just replacing the component with physical object is not enough to create immersive experience.
+2. It is important to design do-feel-know loop and user journey when designing the immersive experience. We should discuss what feeling the object will bring to the users for what and how. 
+3. When you choose a physical component, make sure you can prepare supported all software environment. (e.g. Python 2 vs 3)
+ 
+Insights about any project:  
+1. MR can create an emotional attachment to the experience which would be annoying without MR (butterfly switch)
+2. Physical interaction can create 'wilder' feedback compared to the digital one. (Tick-tock sound of knife game) 
+3. When physical and digital feedback are aligned well, it can create perceptual illusion ('painful' moment from knife game)   
+  
