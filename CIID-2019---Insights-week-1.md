@@ -135,5 +135,17 @@ Insights about your project:
 Insights about any project:  
 1. MR can create an emotional attachment to the experience which would be annoying without MR (butterfly switch)
 2. Physical interaction can create 'wilder' feedback compared to the digital one. (Tick-tock sound of knife game) 
-3. When physical and digital feedback are aligned well, it can create perceptual illusion ('painful' moment from knife game)   
+3. When physical and digital feedback are aligned well, it can create perceptual illusion ('painful' moment from knife game)
+
+###Aakash Aggarwal
+Insights about my project:
+1. ‘Flocking algorithms’ can be used to make so many cool installations with birds, butterflies, fishes etc. if done correctly.
+2. While creating AR simulations inspired by nature, a lot of focus needs to be given on minute details (response time, the direction of movement) to make the entire experience feel more organic rather than robotic
+3. Water switches were not the best input; in our case, if we had used some other sensors for detecting the touch of the user it would have prevented us from putting water into compartments
+
+Insights about other projects:
+1. AR can bring out extremely real emotions and make people feel something is happening while actually nothing is happening
+2. AR as 3D Storytelling: Putting fiducial on a person opens up a lot of possibilities of storytelling in the 3D space
+3.  Mixed reality can be a very powerful way to explain concepts that are hard to visualize. Eg: Structure of Atom, Bonding in Crystalline Solids
+ 
   
