@@ -2,10 +2,8 @@
 
 ### Suniti Thapa
 Insights about your project:  
-1.Spatial immersion: What could have been done to better achieve spatial immersion for the project?  After noticing a couple of other projects, the issue of spatial immersion for our project felt pertinent
-
+1. Spatial immersion: What could have been done to better achieve spatial immersion for the project?  After noticing a couple of other projects, the issue of spatial immersion for our project felt pertinent
 2. Movement of the fish flock – Disconnect in how the fish flock organized themselves while moving towards a direction vs. while moving in their destination grid. 
-
 3. Water as an input medium – After seeing hesitation among the guests to dip fingers in the water containers, I questioned whether water was the right medium? What else could have been done/used for input interactions? 
  
 Insights about any project:  
