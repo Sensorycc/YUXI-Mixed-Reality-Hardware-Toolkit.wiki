@@ -6,7 +6,7 @@ In this example we will create a mixed reality application that uses a physical 
 In this mini-project we adapt Bill Verplank's Do-Feel-Know-loop that underpins interaction design for AR.
 
 ![Bill Verplank's Do-Feel-Know-loop](https://marcraum.files.wordpress.com/2019/01/verplank-ixd_framework-1.png?strip=all&w=458)
-
+``
 The metaphor is that mooths are attracted by light. What could that mean for an AR moth? Can it sense light in the conventional reality? - The answer for this project was "No". Though we exploit the well understood light switch concept to make it interact with the AR moth: A human's triggering of a real light switch triggers a change it the virtual world that the AR mooth senses. Whenever the real light goes on, a virtual light sitting on top of the light switch is activated. The AR mooth then acts as virtual light switch. Whenever it touches the virtual light, the real light goes off. 
  
 ## Hardware Needed:
@@ -132,7 +132,7 @@ finally:
 ```
 
 ### STEP 3: Software on "Holy ghost"
-The following python script is run to control the relay. It is based on `YUXI_LightsButtons.py`. Important is that the relay is controlled through GPIO pin 21 - this has to match STEP 1 above:
+The following python script is run to control the relay. It is based on `YUXI_LightsButtons.py`. Important is that the relay is controlled through GPIO pin `21` - this has to match STEP 1 above:
 
 ```
 import sys
@@ -191,7 +191,7 @@ To reproduce our project:
 * The `FiducialObjects` is given a Rigidbody component for the OnTrigger events but with `Use gravity` turned off
 * Add a sphere collider to `Butterfly/butterfly_gruppe/koerper`. Center is X: 0, Y: -2, Z: -4 with a radius = 10. The collider is set up with `Is Trigger` checked (we use OnTrigger events)
 
-In SpacebrewEvents.cs:
+In `SpacebrewEvents.cs`:
 Change the function `OnSpacebrewEvent` where `flipLight` messages are handled to:
 
 ```
@@ -262,7 +262,7 @@ public class FiducialTriggers : MonoBehaviour {
 }
 ```
 
-Once you've added this script to "FiducialObjects" in your scene graph, make sure that the public variable `spacebrew` refers to `SpacebrewObject` (path: `BaseBoARd/Spacebrew/SpacebrewObject`).
+Once you've added this script to `FiducialObjects` in your scene graph, make sure that the public variable `spacebrew` refers to `SpacebrewObject` (path: `BaseBoARd/Spacebrew/SpacebrewObject`).
 
 ### STEP 5: Spacebrew configuration
 Prerequisites: 
