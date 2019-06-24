@@ -7,10 +7,8 @@ Insights about your project:
 3. Water as an input medium – After seeing hesitation among the guests to dip fingers in the water containers, I questioned whether water was the right medium? What else could have been done/used for input interactions? 
  
 Insights about any project:  
-1. Circular interaction loop – Is it possible to complete the virtual to physical and physical to virtual loop? What kind of conflict in the immersion would this lead to? 
-
+1. Circular interaction loop: Is it possible to complete the virtual to physical and physical to virtual loop? What kind of conflict in the immersion would this lead to? 
 2. Think about the journey: What happens to the game objects at the end of their journey? How do they end? People are curious to see the ending if looking for complete immersion. 
-
 3. Accessibility use cases: After reflecting on the projects exhibited, I realized that the discussion around accessibility was completely missing. Is it because that the mixed reality is an emerging field and we are busy just focusing on the tech aspect of it?  
   
 
