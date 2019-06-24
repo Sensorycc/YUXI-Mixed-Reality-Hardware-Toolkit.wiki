@@ -46,6 +46,7 @@ There are two parts:
 
 
 **b) From the lamp to the relay**
+
 Split the wiring of the lamp so that one wire runs through the relay as shown below:
 ![Relay connected to a lightbulb ((c) by howtomechatronics.com)](https://github.com/MarconGit/CIID/blob/master/Relay-Module-Circuit-Diagram.png)
 
