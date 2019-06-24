@@ -1,6 +1,6 @@
 In this example we will create a mixed reality application that uses a physical button to turn on an AC-powered lightbulb and a digital button to turn it off using a relay. Once the light is on, a digital moth emerges from a flower and turns the light off. 
 
-![](https://github.com/MarconGit/CIID/blob/master/AR%20moth.mp4)
+https://github.com/MarconGit/CIID/blob/master/AR-moth.gif
 
 ## Concept
 In this mini-project we adapt Bill Verplank's Do-Feel-Know-loop that underpins interaction design for AR.
