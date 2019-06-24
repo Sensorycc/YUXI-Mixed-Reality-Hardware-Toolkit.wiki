@@ -28,8 +28,11 @@ The next thing i found useful was to create a new box I names paper box, to be t
 
 ### Now it is time to import the animation example
 
+Download the package from dropbox and save it where you can find it on your computer.
+https://www.dropbox.com/s/pi0mquxq3pmou9t/ClownExport.unitypackage?dl=0
+
 Go to Assets -> Import Package -> Custom Package
-and find the clown export package
+and find where you downloaded the package to.
 
 ### Add the CakeFromCamera Script to your camera
 
