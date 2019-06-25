@@ -196,7 +196,7 @@ To reproduce our project:
 In `SpacebrewEvents.cs`:
 Change the function `OnSpacebrewEvent` where `flipLight` messages are handled to:
 
-```
+```cs
 // Look for messages to turn the virtual lamp light on
 if (_msg.name == "flipLight") {
 	if (_msg.value == "true") {
@@ -210,7 +210,7 @@ We use a [Coroutine](https://en.wikipedia.org/wiki/Coroutine) - a kind of progra
 
 Also, we add a couple of functions for the light control:
 
-```
+```cs
 public void switchLightOff() {
 	lightState = false;
 	sbClient.sendMessage ("buttonPress", "boolean", "false");
@@ -236,7 +236,7 @@ public IEnumerator switchLightOffWithDelay() {
 
 For the collision trigger we add a script called `FiducialTriggers` (`FiducialTriggers.cs`) with the following code:
 
-```
+```cs
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
