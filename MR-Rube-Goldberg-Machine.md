@@ -2,7 +2,13 @@
 We have taken inspiration from Rube Goldberg Machine. The bouncing ball in unity when falls on the plane, triggers the relay switch which turns on the fan. The fan which is part of the physical space then blows air to rotate the wings of paper, which create music. This in turn while rotating hits a ball which falls into the cup.
 
 # Image
+![](https://github.com/yanglimdp/Private/blob/master/11.gif)
 
+Virtual ball hits plane and triggers the fan to move
+
+![](https://github.com/yanglimdp/Private/blob/master/2.gif)
+
+Physical fan moves the artifact to kick the ball in the spoon
 # Technical Set Up
 ## Power Relay
 
