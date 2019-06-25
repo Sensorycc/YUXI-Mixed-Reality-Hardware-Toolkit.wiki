@@ -53,7 +53,7 @@ Using the terminal:
 
 8. Copy and paste the following into the new file:
 
-@
+
 {
       "listen": [null, 7890],
       "verbose": true,
@@ -79,7 +79,8 @@ Using the terminal:
               
       
 }
-@
+
+
 
 Notes:
 Replace “X” with the number of LEDs your NeoPixel strip contains. 
