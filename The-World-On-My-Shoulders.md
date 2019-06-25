@@ -92,10 +92,64 @@ Locate serial number by connecting our Fadecandy board to a USB port. A message 
 
 **System Architecture**
 
-
+[image]
 
 Processing is a hub that communicates between the Spacebrew and Fadecandy servers. When a collision event is triggered in Unity, Unity publishes a value which is sent to the Fadecandy server through Processing (via the Spacebrew server, Processing and our Pi), thereby lighting up an LED. The Spacebrew server also has a “Slider Range Control Example” that allows for manual manipulation of the LEDs. 
 
 Fadecandy is connected with the Raspberry Pi to operate as a controller of the LEDs.
 
 Spacebrew is a platform that allows communication between Processing and Unity and external controllers (e.g., Slider Range Example).  
+
+**Getting Processing to talk with Spacebrew:**
+ 
+1. Import the code below into Processing:
+
+[code]
+
+2. In a new tab under the same sketch, import the following for the OPC:
+
+[code] 
+
+**Building a virtual environment in Unity:**
+
+1. Create a GameObject in the form of a sphere (“Sphere”) .
+
+2. Create a second GameObject in the form of a cube (“Cube”) and transform it to obtain properties of a floor, for the sphere to collide against.
+
+3. Copy and paste the following code under our Cube by adding a new script under new component, named CollisionEvents:
+
+[code] 
+
+Note: Do not change the title “CollisionEvents”. Otherwise, the code will not work. 
+
+[screenshot]
+
+4. When “OnCollisionExit” (the “Event”) is triggered in Unity (e.g., where the sphere exits the plane), a signal is sent to Spacebrew with a value of 9 which translates to 1 LED light.
+
+
+5. Using 30 LED lights, the equivalent of 1 LED light in the range 0-1023 is 36. 
+
+
+6. Due to the physics engine, the Event is triggered 4 times while the GameObject rolls outside of the plane.  
+
+
+7. To give physics to the Sphere and the Cube, add a new component titled Rigidbody.  
+
+
+8. Create an empty object named “Cloner”.
+
+
+9. Copy and paste the following code under our Cloner object by adding a new script under new component, named AddElements:
+
+[code]
+
+Note: Do not change the title “AddElements”. Otherwise, the code will not work. 
+
+10. Under the Add Elements script, drag Cloner to the StartGo box and Sphere to the CopyGo box. 
+
+**System Diagram**
+
+[Image] 
+
+[GIFs & Images] 
+
