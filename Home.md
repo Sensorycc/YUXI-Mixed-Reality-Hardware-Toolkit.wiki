@@ -18,6 +18,9 @@ Each group should make their tutorial on their own wiki page for **End of day Mo
 
 [Tutorial on Physics Events in Unity](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Tutorial-on-Physics-Events-in-Unity.)
 
+[Tutorial on Animation in Unity](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Animation-Tutorial)
+
+
 [Setting up Spacebrew server on your computer](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Setting-up-a-Spacebrew-Server-on-your-computer)
 
 [Useful Code Snippets](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Useful-Code-Snippets)
