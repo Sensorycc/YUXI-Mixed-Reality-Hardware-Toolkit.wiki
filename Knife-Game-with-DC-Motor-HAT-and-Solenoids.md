@@ -1,0 +1,54 @@
+# Summary
+A mixed reality application of the knife game (https://en.wikipedia.org/wiki/Knife_game), demonstrating the impact of visual & audio perception on tactile perception. 
+
+## Concept
+The user puts their left hand's index finger in the case, and the experience starts. On the screen, the user can see an image of a virtual hand, with a virtual knife stabbing to the left and right of the virtual index finger. This is accompanied by an audible "tock...tock...tock", accompanied by the slight vibrations felt by the physical hand. 
+Suddenly the knife on the screen stabs into the virtual finger, releasing virtual blood. At the same time the user feels a stab on the user's physical finger. 
+
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/4.jpg)
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/5.jpg)
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/6.jpg)
+GIF of working prototype
+
+## Technical Setup
+<<Description of how it works>>
+
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/3.jpg)
+
+# Instructions
+## Pre-Requisites
+### Hardware
+1x Raspberry Pi incl. Power Cable
+1x [Stepper & DC Motor HAT](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all)
+3x [Solenoids](https://www.adafruit.com/product/2776)
+3x Male-Male Jumper Wires (to connect to ground)
+3x Male-Male Jumper Wires (to connect to power)
+External Web Cam
+MDF to build case
+
+### Software
+Raspberry Pi 2.x
+Spacebrew (local version on computer)
+Unity 2017.3.0f3
+Python 2.7 (NOT 3)
+
+## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/1.jpg)
+![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/2.jpg)
+
+Use example code
+https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all
+
+## Step 2: Write Python scripts to control solenoids
+
+
+## Step 3: Unity
+Search for virtual hand and virtual knife on Google Poly (https://poly.google.com/)
+Animate the virtual knife by adding an Animator Component. Add an animation clip: record an animation clip of the knife going back-and-forth between the virtual hand's index finger, by recording in the Animation window and manually adjusting the knife's Position in the x, y, and z axis on the Animation record window (https://www.youtube.com/watch?v=JeZkctmoBPw) 
+
+Adjust the animation script, by using the animation event to trigger the respective solenoids.
+
+## Step 4: Build set-up in the physical world
+Laser cut MDF to fit three solenoids in an MDF box, which can fit a finger. 
+Use black foam to block the casing entrance, to ensure that the index finger can only fit under the center solenoid. 
+For best effect, cover the entire setup such that the user cannot see their hands after putting it into the casing. 
