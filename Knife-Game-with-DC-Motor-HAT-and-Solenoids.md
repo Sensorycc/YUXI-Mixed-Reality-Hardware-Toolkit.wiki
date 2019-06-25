@@ -46,9 +46,12 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?vi
 Search for virtual hand and virtual knife on Google Poly (https://poly.google.com/)
 Animate the virtual knife by adding an Animator Component. Add an animation clip: record an animation clip of the knife going back-and-forth between the virtual hand's index finger, by recording in the Animation window and manually adjusting the knife's Position in the x, y, and z axis on the Animation record window (https://www.youtube.com/watch?v=JeZkctmoBPw) 
 
-Adjust the animation script, by using the animation event to trigger the respective solenoids.
+Adjust the solenoid script, by using the animation event to trigger the respective solenoids.
+
+You will need to hard code the position (x,y and z coordinates) of the virtual assets (virtual hand and virtual knife). Do note there is a glitch: when Unity isn't played, the position of the virtual assets is not the same as when the Unity file is played. 
 
 ## Step 4: Build set-up in the physical world
 Laser cut MDF to fit three solenoids in an MDF box, which can fit a finger. 
 Use black foam to block the casing entrance, to ensure that the index finger can only fit under the center solenoid. 
+Ensure that the fiducial is visible to the webcam. 
 For best effect, cover the entire setup such that the user cannot see their hands after putting it into the casing. 
