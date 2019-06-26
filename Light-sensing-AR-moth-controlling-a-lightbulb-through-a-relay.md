@@ -21,7 +21,7 @@ The metaphor is that moths are attracted by light. What could that mean for an A
 * GPIO Ribbon Cable 
 
 ## Software and Frameworks Needed
-* For the Raspis: Current distro with [Python](https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working
+* For the Raspis: Current distro with [Python 2.7](https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working
 * For the AR scene: Unity 2017.3.0f3 with Vuforia and the YUXI examples
 * One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at `192.168.1.191`)
 
