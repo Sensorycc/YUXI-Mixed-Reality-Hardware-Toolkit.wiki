@@ -31,6 +31,7 @@ Raspberry Pi 2.x
 Spacebrew (local version on computer)
 Unity 2017.3.0f3
 Python 2.7 (NOT 3)
+Adafruit Motor HAT driver https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library (documentation here: https://buildmedia.readthedocs.org/media/pdf/adafruit-motor-hat/latest/adafruit-motor-hat.pdf) 
 
 ## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/1.jpg)
