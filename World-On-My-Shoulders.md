@@ -94,7 +94,7 @@ Locate serial number by connecting our Fadecandy board to a USB port. A message 
 
 ## System Architecture
 
-[image]
+![](https://github.com/feikwok/CIID/blob/master/Systems%20Diagram.png)
 
 Processing is a hub that communicates between the Spacebrew and Fadecandy servers. When a collision event is triggered in Unity, Unity publishes a value which is sent to the Fadecandy server through Processing (via the Spacebrew server, Processing and our Pi), thereby lighting up an LED. The Spacebrew server also has a “Slider Range Control Example” that allows for manual manipulation of the LEDs. 
 
