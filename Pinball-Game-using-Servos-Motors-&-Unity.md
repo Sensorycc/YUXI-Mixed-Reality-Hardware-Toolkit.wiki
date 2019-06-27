@@ -549,8 +549,9 @@ Required:
 Then:
 * Connect the left and right buttons (Raspberry) to their equivalent flipper (Unity).  
 
-## Documentation
-- [Set-up + behind the scenes] (https://github.com/roboLea/Ciid_Immersive_week1/blob/master/Pinball_gameDemo_BehindTheScenes.gif)
+## Documentation: Set-up + behind the scenes 
+![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/Pinball_gameDemo_BehindTheScenes.gif)
+
 
 
 
