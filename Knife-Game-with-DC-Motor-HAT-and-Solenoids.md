@@ -8,7 +8,9 @@ Suddenly the knife on the screen stabs into the virtual finger, releasing virtua
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/4.jpg)
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/5.jpg)
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/6.jpg)
-GIF of working prototype
+
+This is a slow motion GIF of the solenoids working.
+![Working solenoids](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-21---Moving-solenoids.gif?raw=true)
 
 ## Technical Setup
 This interaction has an animation happening on screen triggering something in the physical world. Because of this, Unity first connects to a Spacebrew server on the same laptop it is running on. This decision was taken in order to reduce the latency between the animation and the haptic feedback from the solenoids.
@@ -63,7 +65,7 @@ On SpacebrewObject, you have to adjust the IP address of the server you're conne
 
 It is important to pay attention to the names of the functions and the publishers. If you change the name of the publisher, make sure you also change the name that is being called by the function.
 
-/
+
 ## Step 4: Build set-up in the physical world
 Laser cut MDF to fit three solenoids in an MDF box, which can fit a finger. 
 Use black foam to block the casing entrance, to ensure that the index finger can only fit under the center solenoid. 
