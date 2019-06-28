@@ -11,8 +11,10 @@ Suddenly the knife on the screen stabs into the virtual finger, releasing virtua
 GIF of working prototype
 
 ## Technical Setup
-<<Description of how it works>>
-
+This interaction has an animation happening on screen triggering something in the physical world. Because of this, Unity first connects to a Spacebrew server on the same laptop it is running on. This decision was taken in order to reduce the latency between the animation and the haptic feedback from the solenoids.
+Spacebrew communicates with the Raspberry Pi which is connected to the same network as the laptop. 
+Finally, the Raspberry Pi triggers the solenoid every time it receives the appropriate message from Spacebrew.
+ 
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/3.jpg)
 
 # Instructions
@@ -44,13 +46,13 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?vi
 
 
 ## Step 3: Unity
-Search for virtual hand and virtual knife on Google Poly (https://poly.google.com/)
+Search for virtual hand and virtual knife on Google Poly (https://poly.google.com/).
 Animate the virtual knife by adding an Animator Component. Add an animation clip: record an animation clip of the knife going back-and-forth between the virtual hand's index finger, by recording in the Animation window and manually adjusting the knife's Position in the x, y, and z axis on the Animation record window (https://www.youtube.com/watch?v=JeZkctmoBPw) 
 
-Adjust the solenoid script, by using the animation event to trigger the respective solenoids.
+You will need to hard code the position (x,y and z coordinates) of the virtual assets (virtual hand and virtual knife). Do note there is a glitch: when Unity isn't played, the position of the virtual assets is not the same as when the Unity file is played. Because of this positioning discrepancy, we moved away from triggering the solenoids through collision detection on Unity and instead decided for triggering the solenoids via the animation itself, as shown below.
 
-You will need to hard code the position (x,y and z coordinates) of the virtual assets (virtual hand and virtual knife). Do note there is a glitch: when Unity isn't played, the position of the virtual assets is not the same as when the Unity file is played. 
 
+/
 ## Step 4: Build set-up in the physical world
 Laser cut MDF to fit three solenoids in an MDF box, which can fit a finger. 
 Use black foam to block the casing entrance, to ensure that the index finger can only fit under the center solenoid. 
