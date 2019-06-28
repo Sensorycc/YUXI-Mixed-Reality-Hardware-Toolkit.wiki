@@ -182,7 +182,7 @@ GPIO.cleanup()
 
 ### STEP 3:  Unity scene 
 
-**To fill up with Unity code
+
 
 ### STEP 4: Spacebrew final connections
 
