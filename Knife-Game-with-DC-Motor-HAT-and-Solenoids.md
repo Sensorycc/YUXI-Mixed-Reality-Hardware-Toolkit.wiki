@@ -51,6 +51,18 @@ Animate the virtual knife by adding an Animator Component. Add an animation clip
 
 You will need to hard code the position (x,y and z coordinates) of the virtual assets (virtual hand and virtual knife). Do note there is a glitch: when Unity isn't played, the position of the virtual assets is not the same as when the Unity file is played. Because of this positioning discrepancy, we moved away from triggering the solenoids through collision detection on Unity and instead decided for triggering the solenoids via the animation itself, as shown below.
 ![Unity animation events setup](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28%20-%20Unity%20animation%20event.jpg?raw=true)
+
+The code you are calling at each animation event is written on a script attached to the knife object. The code, described below, calls a function on the SpacebrewObject's Event script.
+![Code on the knife](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28%20-%20Code%20on%20the%20knife.jpg?raw=true)
+
+On the SpacebrewEvents script, attached to the SpacebrewObject, you add these functions, which are called by the previous animation.
+![Code on SpacebrewEvents](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28%20-%20Code%20on%20the%20Spacebrew%20events.jpg?raw=true)
+
+On SpacebrewObject, you have to adjust the IP address of the server you're connecting to and create 3 publishers, one for each solenoid that you are activating.
+![SpacebrewObject setup](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28%20-%20Spacebrew%20setup.jpg?raw=true)
+
+It is important to pay attention to the names of the functions and the publishers. If you change the name of the publisher, make sure you also change the name that is being called by the function.
+
 /
 ## Step 4: Build set-up in the physical world
 Laser cut MDF to fit three solenoids in an MDF box, which can fit a finger. 
