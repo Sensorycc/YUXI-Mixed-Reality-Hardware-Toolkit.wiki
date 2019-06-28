@@ -2,7 +2,7 @@ This tutorial explains how to build an immersive installation where virtual bugs
 
 ## Concept
 
- - Main GIF (to place after we record footage at presentation 
+![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/preview.gif)
 
 ## Hardware Needed
 * 2x [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
