@@ -34,8 +34,10 @@ This tutorial explains how to build a Pinball machine using augmented reality wi
 ### STEP 2: Wire up the 2 servos and the 2 buttons to the Raspberry PI 
 ![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/Wiring.JPG)
 
--Get the two servos to move ![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/Servos1.gif)
--Get one servo to move the other one ![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/ControlledServos_sm.gif)
+* Get the two servos to move                          
+ ![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/Servos1.gif)
+* Get one servo to move the other one ([see last year's tutorial for this step](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Virtual-Wheel-of-Items-with-a-Physical-Knob-using-Servos-Motors))
+![](https://github.com/roboLea/Ciid_Immersive_week1/blob/master/ControlledServos_sm.gif)
 
 ### STEP 3: Connect the Raspberry Pi to Spacebrew 
 
