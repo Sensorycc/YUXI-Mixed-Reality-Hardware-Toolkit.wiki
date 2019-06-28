@@ -1,5 +1,5 @@
 ### Group 1
-# Insight : Consent and Safety
+# Insight Consent and Safety
 Hiroki
 Zuyi
 PJ
