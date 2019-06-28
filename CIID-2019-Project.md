@@ -7,7 +7,7 @@ _Insight : Virtual Agency_
 Students : Joseph, Zoe, Silvia
 
 # Group 3
-_Insight : Multiuser_  
+_Insight : Multiuser Social_  
 Students : Byron, Aakash, Fei, Jacob
 
 # Group 4  
