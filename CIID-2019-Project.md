@@ -1,45 +1,27 @@
 # Group 1 
-_Insight : Consent and Safety_  
-Hiroki
-Zuyi
-PJ
-Suniti
+_Insight : Vunerability_  
+Students : Hiroki, Zuyi, PJ, Suniti
 
 # Group 2  
-_Insight : What is reality  _
-Joseph
-Zoe
-Silvia
+_Insight : Virtual Agency _  
+Students : Joseph, Zoe, Silvia
 
 # Group 3
-Insight : Multiuser
-Byron
-Aakash
-Fei
-Jacob
+_Insight : Multiuser_
+Students : Byron, Aakash, Fei, Jacob
 
-##Group 4
-# Insight : Surprise
-Laurin
-Aditi
-Minatsu
+# Group 4  
+_Insight : Surprise_
+Students : Laurin, Aditi, Minatsu
 
-#Group 5
-## Insight : Physical Framing
-Marc
-Sophia
-Lea
-Siddarth
+# Group 5
+_Insight : Physical Framing_
+Students : Marc, Sophia, Lea, Siddarth
 
-#Group 6
-## Insight : Microinteractions
-Mitsu
-Pooja
-Gaana
+# Group 6
+_Insight : Microinteractions_
+Students : Mitsu, Pooja, Gaana
 
-#Group 7
-## Insight : 
-Davi
-Amit
-Yang
-Shailee
+# Group 7
+_Insight : Physical I/O_
+Students : Davi, Amit, Yang, Shailee
