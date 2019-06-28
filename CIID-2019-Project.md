@@ -1,18 +1,18 @@
-### Group 1
-# Insight Consent and Safety
+Group 1
+Insight Consent and Safety
 Hiroki
 Zuyi
 PJ
 Suniti
 
-### Group 2
-# Insight : What is reality
+Group 2
+Insight : What is reality
 Joseph
 Zoe
 Silvia
 
-###Group 3
-# Insight : Multiuser
+Group 3
+Insight : Multiuser
 Byron
 Aakash
 Fei
