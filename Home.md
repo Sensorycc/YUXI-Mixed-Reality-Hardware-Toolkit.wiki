@@ -51,3 +51,7 @@ Each group should make their tutorial on their own wiki page
 ## Projects 2018:
 
 [Immersive 18 IDP Projects](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects)
+
+## Projects 2019:
+
+[Immersive 18 IDP Projects](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Immersive-18-IDP--Projects)
