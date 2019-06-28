@@ -35,7 +35,150 @@ This tutorial explains how to build an immersive installation where virtual bugs
 
 ### STEP 2: Connect the Raspberry Pi to Spacebrew 
 
-**To fill up with Python code
+To connect to Spacebrew
+
+```python
+#!/usr/bin/env python
+import sys
+import time
+import subprocess
+from pySpacebrew.spacebrew import Spacebrew
+
+
+CHECK_FREQ = 0.1 # How often to check the hardware
+
+
+def servoFirstMove():
+  print("Calling python3...")
+  subprocess.call(["python3", "servoBrew-4.py"])
+  print("Call done.")
+
+def servoOtherMove():
+  print("Calling python3...")
+  subprocess.call(["python3", "servoBrew-5.py"])
+  print("Call done.")
+
+
+# Setup Spacebrew with Publishers and Subscribers
+brew = Spacebrew("Salvador's Hands", description="",  server="192.168.1.182", port=9000)
+brew.addSubscriber("Salvadore's move", "boolean")
+brew.addSubscriber("Another trick up his sleeve", "boolean")
+
+
+firstMoveOn = False 
+otherMoveOn = False
+
+def handleFirstMove(value):
+    global firstMoveOn
+    print("Received *first* move: "+str(value))
+    if (value == 'true' or str(value) == 'True'):
+      firstMoveOn = True
+
+def handleOtherMove(value):
+    global otherMoveOn
+    print("Received *other* move: "+str(value))
+    if (value == 'true' or str(value) == 'True'):
+      otherMoveOn = True
+
+
+# for handling messages coming through spacebrew 
+brew.subscribe("Salvadore's move", handleFirstMove)
+brew.subscribe("Another trick up his sleeve", handleOtherMove)
+
+try:
+    brew.start()
+    print("Press Ctrl-C to quit.")
+    while True:
+      if (firstMoveOn):
+        servoFirstMove()
+        firstMoveOn = False
+
+      if (otherMoveOn):
+        print("Doint the *OTHER* move")
+        servoOtherMove()
+        otherMoveOn = False
+
+      time.sleep(CHECK_FREQ)
+      
+    
+finally:
+  print("Goodbye :-)")
+
+```
+Calling/moving servo no 1. 
+
+```python
+#!/usr/bin/env python
+import RPi.GPIO as GPIO
+import sys
+import time
+from pySpacebrew.spacebrew import Spacebrew
+
+from adafruit_servokit import ServoKit
+kit = ServoKit(channels=16)
+
+print("Servo positions initialized.")
+
+def moveServos():
+  kit.servo[0].angle = 180
+  kit.servo[7].angle = 180
+  time.sleep(0.5)
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 0
+
+  print("I did Salvadore's other trick that he has up his sleeve. Nice, isn't it?")
+  
+moveServos()
+
+
+GPIO.cleanup()
+```
+
+Calling/moving servo no 2. 
+
+```python
+#!/usr/bin/env python
+import RPi.GPIO as GPIO
+import sys
+import time
+from pySpacebrew.spacebrew import Spacebrew
+
+from adafruit_servokit import ServoKit
+kit = ServoKit(channels=16)
+
+print("Servo positions initialized.")
+
+def moveServos():
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 0
+  #time.sleep(0.5)
+  kit.servo[0].angle = 30
+  time.sleep(1)
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 30
+  time.sleep(0.5)
+  kit.servo[0].angle = 30
+  kit.servo[7].angle = 0
+  time.sleep(1.5)
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 30
+  time.sleep(0.5)
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 0
+  time.sleep(0.5)
+  kit.servo[0].angle = 180
+  kit.servo[7].angle = 180
+  time.sleep(2.0)
+  kit.servo[0].angle = 0
+  kit.servo[7].angle = 0
+
+  print("I did Salvadore's moves. Nice, isn't it?")
+  
+moveServos()
+
+
+GPIO.cleanup()
+```
 
 ### STEP 3:  Unity scene 
 
@@ -48,6 +191,7 @@ This tutorial explains how to build an immersive installation where virtual bugs
 
 Then:
 * Connect the servos (Unity) with the switches (MakeyMakey) 
+![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/Spacebrew-Config.png)
 
 ### Some of our process: 
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto1.gif)
