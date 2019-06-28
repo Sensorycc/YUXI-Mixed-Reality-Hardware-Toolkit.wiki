@@ -9,7 +9,10 @@ Suddenly the knife on the screen stabs into the virtual finger, releasing virtua
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/5.jpg)
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/6.jpg)
 
-This is a slow motion GIF of the solenoids working.
+Here is a GIF of what the setup looked like in motion.
+![GIF of the setup in motion](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28---Knife-moving-on-screen.gif?raw=true)
+
+And here is a slow motion GIF of the solenoids working (they are too fast for a regular motion recording!).
 ![Working solenoids](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-21---Moving-solenoids.gif?raw=true)
 
 ## Technical Setup
