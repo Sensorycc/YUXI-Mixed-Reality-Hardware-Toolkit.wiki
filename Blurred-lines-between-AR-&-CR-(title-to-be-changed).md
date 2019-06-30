@@ -340,10 +340,15 @@ Then:
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/Spacebrew-Config.png)
 
 ### Some of our process: 
+1. Bodystorming        
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto1.gif)
+2. Physical prototype 1: Chips movement + Electronics        
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto2.gif)
+2. Physical prototype 2: Chips movement + Electronics       
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto3.gif)
+3. Physical prototype 3: Chips movement + Electronics  
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto4.gif)
+4. Prototype 4
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto5.gif)
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto5.1.gif)
 
