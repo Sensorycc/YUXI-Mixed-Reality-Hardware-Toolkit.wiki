@@ -18,6 +18,8 @@ Students : Laurin, Aditi, Minatsu
 _Insight : Physical Framing_  
 Students : Marc, Sophia, Lea, Siddarth
 
+* [Blurred lines AR CR: Watch out for your snacks](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Blurred-lines-AR-CR:-Watch-out-for-your-snacks)
+
 # Group 6
 _Insight : Microinteractions_  
 Students : Mitsu, Pooja, Gaana
