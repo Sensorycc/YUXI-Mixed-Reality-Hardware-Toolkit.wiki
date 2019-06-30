@@ -182,7 +182,153 @@ GPIO.cleanup()
 
 ### STEP 3:  Unity scene 
 
+1. For controlling the bug's movements:
+```cs
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.AI;
 
+
+public class InsectMovement_New : MonoBehaviour {
+
+	//	public GameObject myPrefab;
+	NavMeshAgent agent;
+	public Transform hotspot1;
+	public Transform hotspot2;
+	public Transform hotspot3;
+	public Transform origin;
+	bool moveRandom = false;
+	AudioSource crawlingSound;
+	bool isAtOrigin = true;
+
+	//	Animator anim;
+
+	// Use this for initialization
+	void Start () {
+		agent = GetComponent<NavMeshAgent>();
+		crawlingSound = GetComponent<AudioSource> ();
+		//		anim = GetComponent<Animator>();
+
+	}
+
+
+	// Update is called once per frame
+	void Update () {
+
+		isAtOrigin = Instantiate_New.atOrigin;
+
+		if (Input.GetKey ("space")) {
+
+			Vector3 destPos = new Vector3 (hotspot1.position.x, 0.1f, hotspot1.position.z);
+			agent.SetDestination (destPos);
+//			Debug.Log (destPos);
+		
+		} else if (Input.GetKey (KeyCode.UpArrow)) {
+		
+			Vector3 destPos2 = new Vector3 (hotspot2.position.x, 0.1f, hotspot2.position.z);
+			agent.SetDestination (destPos2);
+//			Debug.Log (destPos2);
+		}
+
+		else if (Input.GetKey (KeyCode.DownArrow)) {
+
+			Vector3 destPos3 = new Vector3 (hotspot3.position.x, 0.1f, hotspot3.position.z);
+			agent.SetDestination (destPos3);
+//			Debug.Log (destPos3);
+		}
+
+
+		if (agent.remainingDistance < 0.1f) {
+			moveRandom = true;
+		}
+		else {
+			moveRandom = false;
+			crawlingSound.Play(0);
+		}
+
+
+		if (agent.remainingDistance == 0 || agent.remainingDistance > 9000)
+			moveRandom = true;
+
+
+//		Debug.Log ("Distance remaining: " + agent.remainingDistance);
+//		Debug.Log ("moving randomly: " + moveRandom);
+
+		if(moveRandom && !isAtOrigin) {
+//			Debug.Log ("random");
+			Vector3 newPos2 = RandomNavSphere (transform.position, 2, -1);
+			agent.SetDestination (newPos2);
+		}
+			
+	}
+
+	public static Vector3 RandomNavSphere(Vector3 origin, float dist, int layermask) {
+		Vector3 randDirection = Random.insideUnitSphere * dist;
+
+		randDirection += origin;
+
+		NavMeshHit navHit;
+
+		NavMesh.SamplePosition (randDirection, out navHit, dist, layermask);
+
+		return navHit.position;
+	}
+
+	public void moveToOrigin(){
+		moveRandom = false;
+		agent.SetDestination (origin.transform.position);
+		Debug.Log ("moving to origin");
+
+	}
+}
+```
+2. Events sending data to spacebrew:
+```cs
+using UnityEngine;
+using System.Collections;
+
+public class SpacebrewEvents : MonoBehaviour {
+
+	SpacebrewClient sbClient;
+
+	// Use this for initialization
+	void Start () {
+		GameObject go = GameObject.Find ("SpacebrewObject"); // the name of your client object
+		sbClient = go.GetComponent <SpacebrewClient> ();
+
+		// register an event with the client and a callback function here.
+		// COMMON GOTCHA: THIS MUST MATCH THE NAME VALUE YOU TYPED IN THE EDITOR!!
+		sbClient.addEventListener (this.gameObject, "mystring");
+	}
+
+	// Update is called once per frame
+	void Update () {
+	}
+
+	public void OnSpacebrewEvent(SpacebrewClient.SpacebrewMessage _msg) {
+		print ("Received Spacebrew Message");
+		print (_msg.value);
+	}
+
+	public void SlowServoMsg(){
+		print ("Sending Spacebrew Message");
+		sbClient.sendMessage("slowServo", "boolean", "true");
+	}
+
+	public void FastServoMsg(){
+		print ("Sending Spacebrew Message");
+		sbClient.sendMessage("fastServo", "boolean", "true");
+	}
+		
+
+	public IEnumerator FastServoWithDelayMsg() {
+		yield return new WaitForSeconds(3.0F);
+		SlowServoMsg ();
+	}
+
+}
+```
 
 ### STEP 4: Spacebrew final connections
 
