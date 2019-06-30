@@ -50,7 +50,6 @@ Each group should make their tutorial on their own wiki page
 * [Pinball Game using Servos Motors & Unity](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Pinball-Game-using-Servos-Motors-%26-Unity/_edit)
 * [Blurred lines AR CR: Watch out for your snacks](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Blurred-lines-AR-CR:-Watch-out-for-your-snacks)
 
-https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Blurred-lines-between-AR-%26-CR-%28title-to-be-changed%29/_edit
 
 ## Projects 2018:
 
