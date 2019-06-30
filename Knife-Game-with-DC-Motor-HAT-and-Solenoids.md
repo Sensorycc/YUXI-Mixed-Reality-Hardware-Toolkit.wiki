@@ -52,8 +52,10 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?vi
 
 
 ## Step 3: Unity
+The scene was built on top of the base scene on the YUXI examples to take advantage of the Spacebrew connectivity.
+
 Search for virtual hand and virtual knife on Google Poly (https://poly.google.com/).
-Animate the virtual knife by adding an Animator Component. Add an animation clip: record an animation clip of the knife going back-and-forth between the virtual hand's index finger, by recording in the Animation window and manually adjusting the knife's Position in the x, y, and z axis on the Animation record window (https://www.youtube.com/watch?v=JeZkctmoBPw) 
+Animate the virtual knife by adding an Animator Component. Add an animation clip: record an animation clip of the knife going back-and-forth between the virtual hand's index finger, by recording in the Animation window and manually adjusting the knife's Position in the x, y, and z-axis on the Animation record window (https://www.youtube.com/watch?v=JeZkctmoBPw) 
 
 You will need to hard code the position (x,y and z coordinates) of the virtual assets (virtual hand and virtual knife). Do note there is a glitch: when Unity isn't played, the position of the virtual assets is not the same as when the Unity file is played. Because of this positioning discrepancy, we moved away from triggering the solenoids through collision detection on Unity and instead decided for triggering the solenoids via the animation itself, as shown below.
 ![Unity animation events setup](https://github.com/davimag/ImmersiveExperiencesWeek1/blob/master/2019-06-28%20-%20Unity%20animation%20event.jpg?raw=true)
