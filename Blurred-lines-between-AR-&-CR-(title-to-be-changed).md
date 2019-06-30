@@ -344,11 +344,12 @@ Then:
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto1.gif)
 2. Physical prototype 1: Chips movement + Electronics        
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto2.gif)
-2. Physical prototype 2: Chips movement + Electronics       
+3. Physical prototype 2: Chips movement + Electronics       
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto3.gif)
-3. Physical prototype 3: Chips movement + Electronics  
+4. Physical prototype 3: Chips movement + Electronics  
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto4.gif)
-4. Prototype 4
+5. Physical prototype 4:
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto5.gif)
+6. Unity prototype 1:
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto5.1.gif)
 
