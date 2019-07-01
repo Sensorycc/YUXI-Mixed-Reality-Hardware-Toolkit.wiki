@@ -339,6 +339,8 @@ Then:
 * Connect the servos (Unity) with the switches (MakeyMakey) 
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/Spacebrew-Config.png)
 
+(Note: Frida and Miro are for test / debugging purposes only and not required to run the installation.)
+ 
 ### Some of our process: 
 1. Bodystorming        
 ![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/CIID_Immersive_Team6_Proto1.gif)
