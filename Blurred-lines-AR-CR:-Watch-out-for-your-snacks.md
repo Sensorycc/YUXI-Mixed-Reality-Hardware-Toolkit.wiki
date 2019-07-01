@@ -15,9 +15,9 @@ This tutorial explains how to build an immersive installation where virtual bugs
 * Projector 
 
 ## Software and Frameworks
-* For the Raspberry Pis: Current distro with [Python 2.7](https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working
+* For the Raspberry Pis: Current distro with [Python 2.7] for SpaceBrew and [Python 3] for the Adafruit ServoHAT (https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working; the Servo HAT needs some libraries and configuration to work - work through the [Adafruit tutorial](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/using-the-python-library) 
 * For the AR scene: Unity 2017.3.0f3 with Vuforia and the YUXI examples
-* One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at `192.168.1.191`)
+* One [Spacebrew](http://docs.spacebrew.cc/) server (we had a local instance running at `192.168.1.182`)
 
 ## Unity assets
 * For the insects: [Set of 7 arthropods](https://assetstore.unity.com/packages/3d/characters/animals/arthropod-pack-77655)
