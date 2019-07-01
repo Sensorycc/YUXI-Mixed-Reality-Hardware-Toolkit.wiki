@@ -23,7 +23,7 @@ This tutorial explains how to build an immersive installation where virtual bugs
 * For the insects: [Set of 7 arthropods](https://assetstore.unity.com/packages/3d/characters/animals/arthropod-pack-77655)
 
 ## System Overview
-![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/connectiondiagram.png)
+![](https://github.com/roboLea/Ciid_Immersive_week2/blob/master/diagram-Connections.png)
 
 ## Creating the scene
 
