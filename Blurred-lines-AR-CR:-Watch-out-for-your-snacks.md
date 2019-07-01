@@ -6,13 +6,13 @@ This tutorial explains how to build an immersive installation where virtual bugs
 
 ## Hardware Needed
 * 2x [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
-* 1x [PWM Pi Hat](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview) 
+* 1x [Adafruit Servo HAT](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/using-the-python-library) 
 * 2x [180 degree Servo Motor](https://www.adafruit.com/product/155)
 * 1x [PowerBank stick](https://www.postquam.com/en/generic/2684-power-bank-stick-usb.html)
 * Breadboard
 * Jumper wires
 * [Makey Makey board kit](https://makeymakey.com/)
-* Projector 
+* Projector (1280x720)
 
 ## Software and Frameworks
 * For the Raspberry Pis: Current distro with [Python 2.7] for SpaceBrew and [Python 3] for the Adafruit ServoHAT (https://www.python.org/) and Spacebrew, WiFi/network is assumed to be working; the Servo HAT needs some libraries and configuration to work - work through the [Adafruit tutorial](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/using-the-python-library) 
