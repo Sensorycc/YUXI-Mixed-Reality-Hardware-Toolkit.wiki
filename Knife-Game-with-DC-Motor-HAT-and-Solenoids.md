@@ -50,112 +50,95 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?vi
 
 ## Step 2: Write Python scripts to control solenoids
 See the Python script below. Documentation in comments (preceded by #). This script needs to be installed in the Pi (with the Motor HAT). To do that, we copied the script in our computer's compiler, logged into the Raspberry Pi (via Terminal, using ssh pi@_Pi's IP address_), used the nano command to create a new Python file (e.g. "nano TestScript.py"), pasted the script into the new file, and ran the script using the python command (e.g. "python TestScript.py")
-> import sys
-> import time
-> from pySpacebrew.spacebrew import Spacebrew
-> import RPi.GPIO as GPIO
 
-> #Setup Motor Hat
-> from Adafruit_MotorHAT import Adafruit_MotorHAT, Adafruit_DCMotor
-> import atexit
+`import sys`
+`import time`
+`from pySpacebrew.spacebrew import Spacebrew`
+`import RPi.GPIO as GPIO`
 
-> # create a default object, no changes to I2C address or frequency
-> mh = Adafruit_MotorHAT(addr=0x60)
+`#Setup Motor Hat`
+`from Adafruit_MotorHAT import Adafruit_MotorHAT, Adafruit_DCMotor`
+`import atexit`
 
-> # recommended for auto-disabling motors on shutdown!
-> def turnOffMotors():
->     mh.getMotor(1).run(Adafruit_MotorHAT.RELEASE)
->     mh.getMotor(2).run(Adafruit_MotorHAT.RELEASE)
->     mh.getMotor(3).run(Adafruit_MotorHAT.RELEASE)
+`# create a default object, no changes to I2C address or frequency`
+`mh = Adafruit_MotorHAT(addr=0x60)`
 
-> atexit.register(turnOffMotors)
+`# recommended for auto-disabling motors on shutdown!`
+`def turnOffMotors():`
+    `mh.getMotor(1).run(Adafruit_MotorHAT.RELEASE)`
+    `mh.getMotor(2).run(Adafruit_MotorHAT.RELEASE)`
+    `mh.getMotor(3).run(Adafruit_MotorHAT.RELEASE)`
 
-> #Declare motors connected to the Motor Hat
-> myMotorLeft = mh.getMotor(1)
-> myMotorCenter = mh.getMotor(2)
-> myMotorRight = mh.getMotor(3)
-> myMotorLeft.setSpeed(150)
-> myMotorCenter.setSpeed(255)
-> myMotorRight.setSpeed(150)
+`atexit.register(turnOffMotors)`
 
-> # Setup Spacebrew with Publishers and Subscribers
-> brew = Spacebrew("D&S-YUXI_Solenoid", description="Python Solenoid Motor Hat", server="192.168.1.244", port=9000)
-> #You can choose the IP address of your computer running Unity. Feel free to choose a new name. 
-> brew.addSubscriber("flipMotorLeft", "boolean")
-> brew.addSubscriber("flipMotorCenter", "boolean")
-> brew.addSubscriber("flipMotorRight", "boolean")
+`#Declare motors connected to the Motor Hat`
+`myMotorLeft = mh.getMotor(1)`
+`myMotorCenter = mh.getMotor(2)`
+`myMotorRight = mh.getMotor(3)`
+`myMotorLeft.setSpeed(150)`
+`myMotorCenter.setSpeed(255)`
+`myMotorRight.setSpeed(150)`
 
-> GPIO.setwarnings(False)
-> GPIO.setmode(GPIO.BCM)
-> GPIO.setup(18, GPIO.IN) #down is False
-> alreadySent = False # to 'debounce' the button
+`# Setup Spacebrew with Publishers and Subscribers`
+`brew = Spacebrew("D&S-YUXI_Solenoid", description="Python Solenoid Motor Hat", $`
+`brew.addSubscriber("flipMotorLeft", "boolean")`
+`brew.addSubscriber("flipMotorCenter", "boolean")`
+`brew.addSubscriber("flipMotorRight", "boolean")`
 
-> def handleBooleanLeft(value):
->     print("Received: "+str(value))
->     if (value == 'true' or str(value) == 'True'):
->         ActivateMotorLeft()
+`GPIO.setwarnings(False)`
+`GPIO.setmode(GPIO.BCM)`
+`GPIO.setup(18, GPIO.IN) #down is False`
+`alreadySent = False # to 'debounce' the button`
 
-> def handleBooleanCenter(value):
->     print("Received: "+str(value))
->     if (value == 'true' or str(value) == 'True'):
->         ActivateMotorCenter()
+`def handleBooleanLeft(value):`
+    `print("Received: "+str(value))`
+    `if (value == 'true' or str(value) == 'True'):`
+        `ActivateMotorLeft()`
 
-> def handleBooleanRight(value):
->     print("Received: "+str(value))
->     if (value == 'true' or str(value) == 'True'):
->         ActivateMotorRight()
+`def handleBooleanCenter(value):`
+    `print("Received: "+str(value))`
+    `if (value == 'true' or str(value) == 'True'):`
+        `ActivateMotorCenter()`
 
-> def ActivateMotorLeft():
->     print("Forward Left! ")
->     myMotorLeft.run(Adafruit_MotorHAT.BACKWARD)
->     print("Backward Left! ")
-> 	myMotorLeft.run(Adafruit_MotorHAT.RELEASE)
->     print("Sleeping Left")
+`def handleBooleanRight(value):`
+    `print("Received: "+str(value))`
+    `if (value == 'true' or str(value) == 'True'):`
+        `ActivateMotorRight()`
 
-> def ActivateMotorCenter():
->     print("Forward Center! ")
->     myMotorCenter.run(Adafruit_MotorHAT.BACKWARD)
->     print("Backward Center! ")
->     myMotorCenter.run(Adafruit_MotorHAT.RELEASE)
->     print("Sleeping Center")
+`def ActivateMotorLeft():`
+    `print("Forward Left! ")`
+    `myMotorLeft.run(Adafruit_MotorHAT.BACKWARD)`
+    `print("Backward Left! ")`
+	`myMotorLeft.run(Adafruit_MotorHAT.RELEASE)`
+    `print("Sleeping Left")`
 
-> def ActivateMotorRight():
->     print("Forward Right! ")
->     myMotorRight.run(Adafruit_MotorHAT.BACKWARD)
->     print("Backward Right! ")
->     myMotorRight.run(Adafruit_MotorHAT.RELEASE)
->     print("Sleeping Right")
+`def ActivateMotorCenter():`
+    `print("Forward Center! ")`
+    `myMotorCenter.run(Adafruit_MotorHAT.BACKWARD)`
+    `print("Backward Center! ")`
+    `myMotorCenter.run(Adafruit_MotorHAT.RELEASE)`
+    `print("Sleeping Center")`
 
-> # for handling messages coming through spacebrew
-> brew.subscribe("flipMotorLeft", handleBooleanLeft)
-> brew.subscribe("flipMotorCenter", handleBooleanCenter)
-> brew.subscribe("flipMotorRight", handleBooleanRight)
+`def ActivateMotorRight():`
+    `print("Forward Right! ")`
+    `myMotorRight.run(Adafruit_MotorHAT.BACKWARD)`
+    `print("Backward Right! ")`
+    `myMotorRight.run(Adafruit_MotorHAT.RELEASE)`
+    `print("Sleeping Right")`
 
-> try:
->     brew.start()
->     while True:
->         print("Staying alive")
->         time.sleep(0.1)
+`# for handling messages coming through spacebrew`
+`brew.subscribe("flipMotorLeft", handleBooleanLeft)`
+`brew.subscribe("flipMotorCenter", handleBooleanCenter)`
+`brew.subscribe("flipMotorRight", handleBooleanRight)`
 
-> finally:
->     brew.stop()
+`try:`
+    `brew.start()`
+    `while True:`
+        `print("Staying alive")`
+        `time.sleep(0.1)`
 
-
-
-4. Declare motors attached to the Motor Hat. For this project, there are three motors. 
-> myMotorRight = mh.getMotor(1)
-> myMotorLeft = mh.getMotor(2)
-> myMotorCenter = mh.getMotor(3)
-
-5. Use "setSpeed" to set the "strength" of the solenoid. The maximum speed value is 255 (similar to RGB values). 
-> myMotorRight.setSpeed(255)
-> myMotorLeft.setSpeed(255)
-> myMotorCenter.setSpeed(255)
-
-6. Declare a variable to store the Boolean connected to each solenoid. This variable is later called 
-> CentreBoolean='false'
-> LeftBoolean='false'
-> RightBoolean='false'
+`finally:`
+    `brew.stop()`
 
 
 ## Step 3: Unity
