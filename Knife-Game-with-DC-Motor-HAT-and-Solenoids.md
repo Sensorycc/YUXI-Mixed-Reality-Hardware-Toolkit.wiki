@@ -26,20 +26,20 @@ Finally, the Raspberry Pi triggers the solenoid every time it receives the appro
 # Instructions
 ## Pre-Requisites
 ### Hardware
-1x Raspberry Pi incl. Power Cable
-1x [Stepper & DC Motor HAT](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all)
-3x [Solenoids](https://www.adafruit.com/product/2776)
-3x Male-Male Jumper Wires (to connect to ground)
-3x Male-Male Jumper Wires (to connect to power)
-External Web Cam
-MDF to build case
+* 1x Raspberry Pi incl. Power Cable
+* 1x [Stepper & DC Motor HAT](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all)
+* 3x [Solenoids](https://www.adafruit.com/product/2776)
+* 3x Male-Male Jumper Wires (to connect to ground)
+* 3x Male-Male Jumper Wires (to connect to power)
+* External Web Cam
+* MDF to build case
 
 ### Software
-Raspberry Pi 2.x
-Spacebrew (local version on computer)
-Unity 2017.3.0f3
-Python 2.7 (NOT 3)
-Adafruit Motor HAT driver https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library (documentation here: https://buildmedia.readthedocs.org/media/pdf/adafruit-motor-hat/latest/adafruit-motor-hat.pdf) 
+* Raspberry Pi 2.x
+* Spacebrew (local version on computer)
+* Unity 2017.3.0f3
+* Python 2.7 (NOT 3)
+* Adafruit Motor HAT driver https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library (documentation here: https://buildmedia.readthedocs.org/media/pdf/adafruit-motor-hat/latest/adafruit-motor-hat.pdf) 
 
 ## Step 1: Connecting Stepper & DC Motor HAT with Raspberry Pi to control solenoids easily
 ![](https://github.com/SophiaH1988/Pictures_ImmersiveExperiences/blob/master/1.jpg)
@@ -49,6 +49,113 @@ Use example code
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?view=all
 
 ## Step 2: Write Python scripts to control solenoids
+See the Python script below. Documentation in comments (preceded by #). This script needs to be installed in the Pi (with the Motor HAT). To do that, we copied the script in our computer's compiler, logged into the Raspberry Pi (via Terminal, using ssh pi@_Pi's IP address_), used the nano command to create a new Python file (e.g. "nano TestScript.py"), pasted the script into the new file, and ran the script using the python command (e.g. "python TestScript.py")
+> import sys
+> import time
+> from pySpacebrew.spacebrew import Spacebrew
+> import RPi.GPIO as GPIO
+
+> #Setup Motor Hat
+> from Adafruit_MotorHAT import Adafruit_MotorHAT, Adafruit_DCMotor
+> import atexit
+
+> # create a default object, no changes to I2C address or frequency
+> mh = Adafruit_MotorHAT(addr=0x60)
+
+> # recommended for auto-disabling motors on shutdown!
+> def turnOffMotors():
+>     mh.getMotor(1).run(Adafruit_MotorHAT.RELEASE)
+>     mh.getMotor(2).run(Adafruit_MotorHAT.RELEASE)
+>     mh.getMotor(3).run(Adafruit_MotorHAT.RELEASE)
+
+> atexit.register(turnOffMotors)
+
+> #Declare motors connected to the Motor Hat
+> myMotorLeft = mh.getMotor(1)
+> myMotorCenter = mh.getMotor(2)
+> myMotorRight = mh.getMotor(3)
+> myMotorLeft.setSpeed(150)
+> myMotorCenter.setSpeed(255)
+> myMotorRight.setSpeed(150)
+
+> # Setup Spacebrew with Publishers and Subscribers
+> brew = Spacebrew("D&S-YUXI_Solenoid", description="Python Solenoid Motor Hat", server="192.168.1.244", port=9000)
+> #You can choose the IP address of your computer running Unity. Feel free to choose a new name. 
+> brew.addSubscriber("flipMotorLeft", "boolean")
+> brew.addSubscriber("flipMotorCenter", "boolean")
+> brew.addSubscriber("flipMotorRight", "boolean")
+
+> GPIO.setwarnings(False)
+> GPIO.setmode(GPIO.BCM)
+> GPIO.setup(18, GPIO.IN) #down is False
+> alreadySent = False # to 'debounce' the button
+
+> def handleBooleanLeft(value):
+>     print("Received: "+str(value))
+>     if (value == 'true' or str(value) == 'True'):
+>         ActivateMotorLeft()
+
+> def handleBooleanCenter(value):
+>     print("Received: "+str(value))
+>     if (value == 'true' or str(value) == 'True'):
+>         ActivateMotorCenter()
+
+> def handleBooleanRight(value):
+>     print("Received: "+str(value))
+>     if (value == 'true' or str(value) == 'True'):
+>         ActivateMotorRight()
+
+> def ActivateMotorLeft():
+>     print("Forward Left! ")
+>     myMotorLeft.run(Adafruit_MotorHAT.BACKWARD)
+>     print("Backward Left! ")
+> 	myMotorLeft.run(Adafruit_MotorHAT.RELEASE)
+>     print("Sleeping Left")
+
+> def ActivateMotorCenter():
+>     print("Forward Center! ")
+>     myMotorCenter.run(Adafruit_MotorHAT.BACKWARD)
+>     print("Backward Center! ")
+>     myMotorCenter.run(Adafruit_MotorHAT.RELEASE)
+>     print("Sleeping Center")
+
+> def ActivateMotorRight():
+>     print("Forward Right! ")
+>     myMotorRight.run(Adafruit_MotorHAT.BACKWARD)
+>     print("Backward Right! ")
+>     myMotorRight.run(Adafruit_MotorHAT.RELEASE)
+>     print("Sleeping Right")
+
+> # for handling messages coming through spacebrew
+> brew.subscribe("flipMotorLeft", handleBooleanLeft)
+> brew.subscribe("flipMotorCenter", handleBooleanCenter)
+> brew.subscribe("flipMotorRight", handleBooleanRight)
+
+> try:
+>     brew.start()
+>     while True:
+>         print("Staying alive")
+>         time.sleep(0.1)
+
+> finally:
+>     brew.stop()
+
+
+
+4. Declare motors attached to the Motor Hat. For this project, there are three motors. 
+> myMotorRight = mh.getMotor(1)
+> myMotorLeft = mh.getMotor(2)
+> myMotorCenter = mh.getMotor(3)
+
+5. Use "setSpeed" to set the "strength" of the solenoid. The maximum speed value is 255 (similar to RGB values). 
+> myMotorRight.setSpeed(255)
+> myMotorLeft.setSpeed(255)
+> myMotorCenter.setSpeed(255)
+
+6. Declare a variable to store the Boolean connected to each solenoid. This variable is later called 
+> CentreBoolean='false'
+> LeftBoolean='false'
+> RightBoolean='false'
 
 
 ## Step 3: Unity
