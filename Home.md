@@ -48,6 +48,7 @@ Each group should make their tutorial on their own wiki page
 * [Knife Game with DC Motor HAT and Solenoids](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Knife-Game-with-DC-Motor-HAT-and-Solenoids)
 * [Light sensing AR moth controlling a lightbulb through a relay](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Light-sensing-AR-moth-controlling-a-lightbulb-through-a-relay)
 * [Pinball Game using Servos Motors & Unity](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/Pinball-Game-using-Servos-Motors-%26-Unity/_edit)
+* [LED Waterfall using a SenseHat](https://github.com/Sensorycc/YUXI-Mixed-Reality-Hardware-Toolkit/wiki/LED-Waterfall)
 
 
 
