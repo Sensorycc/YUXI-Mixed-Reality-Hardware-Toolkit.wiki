@@ -50,6 +50,7 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi?vi
 
 ## Step 2: Write Python scripts to control solenoids
 See the Python script below. Documentation in comments (preceded by #). This script needs to be installed in the Pi (with the Motor HAT). To do that, we copied the script in our computer's compiler, logged into the Raspberry Pi (via Terminal, using ssh pi@_Pi's IP address_), used the nano command to create a new Python file (e.g. "nano TestScript.py"), pasted the script into the new file, and ran the script using the python command (e.g. "python TestScript.py")
+**Note: please note that space and line indents are a critical part of Python's syntax. The code below will need to be refactored and formatted to properly compile.**
 
 `import sys`
 `import time`
