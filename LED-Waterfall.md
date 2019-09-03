@@ -1,4 +1,6 @@
 # LED Waterfall
+This was a project created in the first week of Immersive Experiences at CIID IDP '19 by Siddharth Ahuja and Mitsu Shah.
+
 ## Introduction
 Collect your LED crystals and keep them a secret!
 We used the LEDs and gyroscope in the Sense HAT to ‘pour’ light crystals into a container. The magic- you will only be able to see how many LED crystals you have poured into the container in the augmented world. 
@@ -28,7 +30,7 @@ This tutorial guides you through the process of sending a LED output on Sense HA
 #### 4. Log in to our Pi using the terminal via: ssh pi@[address our Pi received from wifi router]  
 #### 5. We want the Spacebrew python script in the MRHKLib (Python folder)	
 a. We can create a new Python script and edit in our terminal<br/>
-OR<br/>
+or<br/>
 b. We can upload the script written in the text editor on our computer<br/>
 
 ## Python Script for Sense HAT LEDs		
